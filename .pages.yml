@@ -1,0 +1,1087 @@
+# Pages CMS: админка для правки текстов сайта «Минянда» без кода.
+# Редактируется файл content.json; после сохранения Pages CMS делает коммит в GitHub,
+# а Netlify автоматически публикует обновлённый сайт.
+content:
+  - name: site_content
+    label: "Сайт «Минянда» — тексты и контакты"
+    type: file
+    path: content.json
+    format: json
+    operations: false
+    fields:
+      - name: contacts
+        label: "Контакты"
+        type: object
+        fields:
+          - { name: phone_display, label: "Телефон, как показывать на сайте", type: string, required: true }
+          - { name: phone_digits, label: "Телефон цифрами для WhatsApp и Telegram (без + и пробелов)", type: string, required: true }
+          - { name: wechat_id, label: "WeChat ID или номер для поиска в WeChat", type: string, required: true }
+      - name: brands
+        label: "Марки техники"
+        type: object
+        fields:
+          - { name: bus, label: "Марки автобусов", type: string, list: true }
+          - { name: cars, label: "Марки легковых автомобилей", type: string, list: true }
+      - name: cities
+        label: "Города доставки в форме заявки"
+        description: "value — значение, которое придёт в заявке; country_key и city_key — ключи названий страны и города из текстов ниже (например uz и tashkent)."
+        type: object
+        list: true
+        fields:
+          - { name: value, label: "Значение в заявке (страна — город по-английски)", type: string, required: true }
+          - { name: country_key, label: "Ключ страны", type: string, required: true }
+          - { name: city_key, label: "Ключ города", type: string, required: true }
+      - name: texts
+        label: "Тексты сайта по языкам"
+        type: object
+        fields:
+          - name: ru
+            label: "Русский"
+            type: object
+            fields:
+              - name: site
+                label: "Сайт и подвал"
+                type: object
+                fields:
+                  - { name: title, label: "Заголовок вкладки браузера", type: string }
+                  - { name: brand, label: "Название компании", type: string }
+                  - { name: tag, label: "Подпись под названием", type: string }
+                  - { name: footer, label: "Текст в подвале", type: text }
+                  - { name: contacts, label: "Заголовок «Контакты»", type: string }
+              - name: nav
+                label: "Меню"
+                type: object
+                fields:
+                  - { name: nav_bus, label: "Меню: автобусы", type: string }
+                  - { name: nav_parts, label: "Меню: категории", type: string }
+                  - { name: nav_cars, label: "Меню: легковые", type: string }
+                  - { name: nav_wholesale, label: "Меню: оптовикам", type: string }
+                  - { name: nav_cities, label: "Меню: города", type: string }
+                  - { name: nav_pay, label: "Меню: оплата", type: string }
+                  - { name: nav_faq, label: "Меню: вопросы", type: string }
+                  - { name: cta, label: "Кнопка «Оставить заявку»", type: string }
+              - name: hero
+                label: "Первый экран"
+                type: object
+                fields:
+                  - { name: hero_k, label: "Плашка над заголовком", type: string }
+                  - { name: hero_h, label: "Главный заголовок", type: string }
+                  - { name: hero_p, label: "Текст под заголовком", type: text }
+                  - { name: hero_b1, label: "Кнопка заявки", type: string }
+                  - { name: hero_b2, label: "Кнопка WhatsApp", type: string }
+                  - { name: stat1, label: "Цифра 1", type: string }
+                  - { name: stat1t, label: "Подпись к цифре 1", type: string }
+                  - { name: stat2, label: "Цифра 2", type: string }
+                  - { name: stat2t, label: "Подпись к цифре 2", type: string }
+                  - { name: stat3, label: "Цифра 3", type: string }
+                  - { name: stat3t, label: "Подпись к цифре 3", type: string }
+              - name: buses
+                label: "Автобусы"
+                type: object
+                fields:
+                  - { name: bus_h, label: "Заголовок раздела автобусов", type: string }
+                  - { name: bus_p, label: "Текст раздела автобусов", type: text }
+                  - { name: length, label: "Длина автобуса", type: string }
+                  - { name: drive, label: "Привод", type: string }
+                  - { name: purpose, label: "Назначение", type: string }
+                  - { name: len8, label: "8 метров", type: string }
+                  - { name: len12, label: "12 метров", type: string }
+                  - { name: len_other, label: "Другая длина", type: string }
+                  - { name: electric, label: "Электрический", type: string }
+                  - { name: diesel, label: "Дизель", type: string }
+                  - { name: gas, label: "Газ", type: string }
+                  - { name: hybrid, label: "Гибрид", type: string }
+                  - { name: city, label: "Городской", type: string }
+                  - { name: intercity, label: "Междугородний", type: string }
+                  - { name: international, label: "Международный", type: string }
+                  - { name: tourist, label: "Туристический", type: string }
+                  - { name: brands, label: "Заголовок списка марок", type: string }
+              - name: parts
+                label: "Категории запчастей"
+                type: object
+                fields:
+                  - { name: parts_h, label: "Заголовок категорий", type: string }
+                  - { name: parts_p, label: "Текст категорий", type: text }
+                  - { name: cat1, label: "Категория 1", type: string }
+                  - { name: cat2, label: "Категория 2", type: string }
+                  - { name: cat3, label: "Категория 3", type: string }
+                  - { name: cat4, label: "Категория 4", type: string }
+                  - { name: cat5, label: "Категория 5", type: string }
+                  - { name: cat6, label: "Категория 6", type: string }
+                  - { name: cat7, label: "Категория 7", type: string }
+                  - { name: cat8, label: "Категория 8", type: string }
+                  - { name: cat9, label: "Категория 9", type: string }
+                  - { name: cat10, label: "Категория 10", type: string }
+              - name: cars
+                label: "Легковые автомобили"
+                type: object
+                fields:
+                  - { name: cars_h, label: "Заголовок раздела легковых", type: string }
+                  - { name: cars_p, label: "Текст раздела легковых", type: text }
+              - name: wholesale
+                label: "Оптовикам"
+                type: object
+                fields:
+                  - { name: wholesale_h, label: "Заголовок «Оптовикам»", type: string }
+                  - { name: wholesale_p, label: "Текст «Оптовикам»", type: text }
+                  - { name: w1, label: "Преимущество для оптовиков 1", type: string }
+                  - { name: w2, label: "Преимущество для оптовиков 2", type: string }
+                  - { name: w3, label: "Преимущество для оптовиков 3", type: string }
+                  - { name: w4, label: "Преимущество для оптовиков 4", type: string }
+              - name: cities
+                label: "Города доставки"
+                type: object
+                fields:
+                  - { name: cities_h, label: "Заголовок городов доставки", type: string }
+                  - { name: cities_p, label: "Текст городов доставки", type: string }
+                  - { name: uz, label: "Узбекистан", type: string }
+                  - { name: tj, label: "Таджикистан", type: string }
+                  - { name: kz, label: "Казахстан", type: string }
+                  - { name: ru_c, label: "Россия", type: string }
+                  - { name: tashkent, label: "Ташкент", type: string }
+                  - { name: dushanbe, label: "Душанбе", type: string }
+                  - { name: almaty, label: "Алматы", type: string }
+                  - { name: astana, label: "Астана", type: string }
+                  - { name: moscow, label: "Москва", type: string }
+              - name: payment
+                label: "Оплата и документы"
+                type: object
+                fields:
+                  - { name: pay_h, label: "Заголовок оплаты", type: string }
+                  - { name: pay_p, label: "Текст оплаты", type: text }
+                  - { name: pay1, label: "Пункт оплаты 1", type: string }
+                  - { name: pay2, label: "Пункт оплаты 2", type: string }
+                  - { name: pay3, label: "Пункт оплаты 3", type: string }
+                  - { name: pay4, label: "Пункт оплаты 4", type: string }
+              - name: steps
+                label: "Шаги заказа"
+                type: object
+                fields:
+                  - { name: steps_h, label: "Заголовок шагов заказа", type: string }
+                  - { name: s1t, label: "Шаг 1: заголовок", type: string }
+                  - { name: s1p, label: "Шаг 1: текст", type: string }
+                  - { name: s2t, label: "Шаг 2: заголовок", type: string }
+                  - { name: s2p, label: "Шаг 2: текст", type: string }
+                  - { name: s3t, label: "Шаг 3: заголовок", type: string }
+                  - { name: s3p, label: "Шаг 3: текст", type: string }
+                  - { name: s4t, label: "Шаг 4: заголовок", type: string }
+                  - { name: s4p, label: "Шаг 4: текст", type: string }
+              - name: faq
+                label: "Вопросы и ответы"
+                type: object
+                fields:
+                  - { name: faq_h, label: "Заголовок вопросов", type: string }
+                  - { name: q1, label: "Вопрос 1", type: string }
+                  - { name: a1, label: "Ответ 1", type: text }
+                  - { name: q2, label: "Вопрос 2", type: string }
+                  - { name: a2, label: "Ответ 2", type: string }
+                  - { name: q3, label: "Вопрос 3", type: string }
+                  - { name: a3, label: "Ответ 3", type: string }
+                  - { name: q4, label: "Вопрос 4", type: string }
+                  - { name: a4, label: "Ответ 4", type: text }
+                  - { name: q5, label: "Вопрос 5", type: string }
+                  - { name: a5, label: "Ответ 5", type: string }
+              - name: form
+                label: "Форма заявки и сообщения"
+                type: object
+                fields:
+                  - { name: form_h, label: "Заголовок формы", type: string }
+                  - { name: form_p, label: "Текст формы", type: text }
+                  - { name: company, label: "Поле: компания", type: string }
+                  - { name: contact, label: "Поле: контакт", type: string }
+                  - { name: city_label, label: "Поле: страна и город", type: string }
+                  - { name: vehicle, label: "Поле: тип техники", type: string }
+                  - { name: bus, label: "Автобус", type: string }
+                  - { name: car, label: "Легковой автомобиль", type: string }
+                  - { name: brand_model, label: "Поле: марка и модель", type: string }
+                  - { name: brand_ph, label: "Подсказка: марка и модель", type: string }
+                  - { name: parts_list, label: "Поле: список деталей", type: string }
+                  - { name: parts_ph, label: "Подсказка: список деталей", type: string }
+                  - { name: volume, label: "Поле: объём заказа", type: string }
+                  - { name: volume_ph, label: "Подсказка: объём заказа", type: string }
+                  - { name: comment, label: "Поле: комментарий", type: string }
+                  - { name: submit, label: "Кнопка отправки заявки", type: string }
+                  - { name: send_wa, label: "Кнопка WhatsApp в форме", type: string }
+                  - { name: send_tg, label: "Кнопка Telegram в форме", type: string }
+                  - { name: copy_tg, label: "Сообщение: текст скопирован для Telegram", type: string }
+                  - { name: wechat, label: "WeChat", type: string }
+                  - { name: wechat_copied, label: "Сообщение: номер WeChat скопирован", type: string }
+                  - { name: success, label: "Сообщение: заявка отправлена", type: string }
+                  - { name: error, label: "Сообщение: ошибка отправки", type: text }
+                  - { name: required, label: "Сообщение: заполните обязательные поля", type: text }
+                  - { name: msg_title, label: "Заголовок сообщения в мессенджер", type: string }
+          - name: uz
+            label: "Узбекский (Oʻzbekcha)"
+            type: object
+            fields:
+              - name: site
+                label: "Сайт и подвал"
+                type: object
+                fields:
+                  - { name: title, label: "Заголовок вкладки браузера", type: string }
+                  - { name: brand, label: "Название компании", type: string }
+                  - { name: tag, label: "Подпись под названием", type: string }
+                  - { name: footer, label: "Текст в подвале", type: text }
+                  - { name: contacts, label: "Заголовок «Контакты»", type: string }
+              - name: nav
+                label: "Меню"
+                type: object
+                fields:
+                  - { name: nav_bus, label: "Меню: автобусы", type: string }
+                  - { name: nav_parts, label: "Меню: категории", type: string }
+                  - { name: nav_cars, label: "Меню: легковые", type: string }
+                  - { name: nav_wholesale, label: "Меню: оптовикам", type: string }
+                  - { name: nav_cities, label: "Меню: города", type: string }
+                  - { name: nav_pay, label: "Меню: оплата", type: string }
+                  - { name: nav_faq, label: "Меню: вопросы", type: string }
+                  - { name: cta, label: "Кнопка «Оставить заявку»", type: string }
+              - name: hero
+                label: "Первый экран"
+                type: object
+                fields:
+                  - { name: hero_k, label: "Плашка над заголовком", type: string }
+                  - { name: hero_h, label: "Главный заголовок", type: string }
+                  - { name: hero_p, label: "Текст под заголовком", type: text }
+                  - { name: hero_b1, label: "Кнопка заявки", type: string }
+                  - { name: hero_b2, label: "Кнопка WhatsApp", type: string }
+                  - { name: stat1, label: "Цифра 1", type: string }
+                  - { name: stat1t, label: "Подпись к цифре 1", type: string }
+                  - { name: stat2, label: "Цифра 2", type: string }
+                  - { name: stat2t, label: "Подпись к цифре 2", type: string }
+                  - { name: stat3, label: "Цифра 3", type: string }
+                  - { name: stat3t, label: "Подпись к цифре 3", type: string }
+              - name: buses
+                label: "Автобусы"
+                type: object
+                fields:
+                  - { name: bus_h, label: "Заголовок раздела автобусов", type: string }
+                  - { name: bus_p, label: "Текст раздела автобусов", type: text }
+                  - { name: length, label: "Длина автобуса", type: string }
+                  - { name: drive, label: "Привод", type: string }
+                  - { name: purpose, label: "Назначение", type: string }
+                  - { name: len8, label: "8 метров", type: string }
+                  - { name: len12, label: "12 метров", type: string }
+                  - { name: len_other, label: "Другая длина", type: string }
+                  - { name: electric, label: "Электрический", type: string }
+                  - { name: diesel, label: "Дизель", type: string }
+                  - { name: gas, label: "Газ", type: string }
+                  - { name: hybrid, label: "Гибрид", type: string }
+                  - { name: city, label: "Городской", type: string }
+                  - { name: intercity, label: "Междугородний", type: string }
+                  - { name: international, label: "Международный", type: string }
+                  - { name: tourist, label: "Туристический", type: string }
+                  - { name: brands, label: "Заголовок списка марок", type: string }
+              - name: parts
+                label: "Категории запчастей"
+                type: object
+                fields:
+                  - { name: parts_h, label: "Заголовок категорий", type: string }
+                  - { name: parts_p, label: "Текст категорий", type: text }
+                  - { name: cat1, label: "Категория 1", type: string }
+                  - { name: cat2, label: "Категория 2", type: string }
+                  - { name: cat3, label: "Категория 3", type: string }
+                  - { name: cat4, label: "Категория 4", type: string }
+                  - { name: cat5, label: "Категория 5", type: string }
+                  - { name: cat6, label: "Категория 6", type: string }
+                  - { name: cat7, label: "Категория 7", type: string }
+                  - { name: cat8, label: "Категория 8", type: string }
+                  - { name: cat9, label: "Категория 9", type: string }
+                  - { name: cat10, label: "Категория 10", type: string }
+              - name: cars
+                label: "Легковые автомобили"
+                type: object
+                fields:
+                  - { name: cars_h, label: "Заголовок раздела легковых", type: string }
+                  - { name: cars_p, label: "Текст раздела легковых", type: text }
+              - name: wholesale
+                label: "Оптовикам"
+                type: object
+                fields:
+                  - { name: wholesale_h, label: "Заголовок «Оптовикам»", type: string }
+                  - { name: wholesale_p, label: "Текст «Оптовикам»", type: text }
+                  - { name: w1, label: "Преимущество для оптовиков 1", type: string }
+                  - { name: w2, label: "Преимущество для оптовиков 2", type: string }
+                  - { name: w3, label: "Преимущество для оптовиков 3", type: string }
+                  - { name: w4, label: "Преимущество для оптовиков 4", type: string }
+              - name: cities
+                label: "Города доставки"
+                type: object
+                fields:
+                  - { name: cities_h, label: "Заголовок городов доставки", type: string }
+                  - { name: cities_p, label: "Текст городов доставки", type: string }
+                  - { name: uz, label: "Узбекистан", type: string }
+                  - { name: tj, label: "Таджикистан", type: string }
+                  - { name: kz, label: "Казахстан", type: string }
+                  - { name: ru_c, label: "Россия", type: string }
+                  - { name: tashkent, label: "Ташкент", type: string }
+                  - { name: dushanbe, label: "Душанбе", type: string }
+                  - { name: almaty, label: "Алматы", type: string }
+                  - { name: astana, label: "Астана", type: string }
+                  - { name: moscow, label: "Москва", type: string }
+              - name: payment
+                label: "Оплата и документы"
+                type: object
+                fields:
+                  - { name: pay_h, label: "Заголовок оплаты", type: string }
+                  - { name: pay_p, label: "Текст оплаты", type: text }
+                  - { name: pay1, label: "Пункт оплаты 1", type: string }
+                  - { name: pay2, label: "Пункт оплаты 2", type: string }
+                  - { name: pay3, label: "Пункт оплаты 3", type: string }
+                  - { name: pay4, label: "Пункт оплаты 4", type: string }
+              - name: steps
+                label: "Шаги заказа"
+                type: object
+                fields:
+                  - { name: steps_h, label: "Заголовок шагов заказа", type: string }
+                  - { name: s1t, label: "Шаг 1: заголовок", type: string }
+                  - { name: s1p, label: "Шаг 1: текст", type: string }
+                  - { name: s2t, label: "Шаг 2: заголовок", type: string }
+                  - { name: s2p, label: "Шаг 2: текст", type: string }
+                  - { name: s3t, label: "Шаг 3: заголовок", type: string }
+                  - { name: s3p, label: "Шаг 3: текст", type: string }
+                  - { name: s4t, label: "Шаг 4: заголовок", type: string }
+                  - { name: s4p, label: "Шаг 4: текст", type: string }
+              - name: faq
+                label: "Вопросы и ответы"
+                type: object
+                fields:
+                  - { name: faq_h, label: "Заголовок вопросов", type: string }
+                  - { name: q1, label: "Вопрос 1", type: string }
+                  - { name: a1, label: "Ответ 1", type: text }
+                  - { name: q2, label: "Вопрос 2", type: string }
+                  - { name: a2, label: "Ответ 2", type: string }
+                  - { name: q3, label: "Вопрос 3", type: string }
+                  - { name: a3, label: "Ответ 3", type: string }
+                  - { name: q4, label: "Вопрос 4", type: string }
+                  - { name: a4, label: "Ответ 4", type: text }
+                  - { name: q5, label: "Вопрос 5", type: string }
+                  - { name: a5, label: "Ответ 5", type: string }
+              - name: form
+                label: "Форма заявки и сообщения"
+                type: object
+                fields:
+                  - { name: form_h, label: "Заголовок формы", type: string }
+                  - { name: form_p, label: "Текст формы", type: text }
+                  - { name: company, label: "Поле: компания", type: string }
+                  - { name: contact, label: "Поле: контакт", type: string }
+                  - { name: city_label, label: "Поле: страна и город", type: string }
+                  - { name: vehicle, label: "Поле: тип техники", type: string }
+                  - { name: bus, label: "Автобус", type: string }
+                  - { name: car, label: "Легковой автомобиль", type: string }
+                  - { name: brand_model, label: "Поле: марка и модель", type: string }
+                  - { name: brand_ph, label: "Подсказка: марка и модель", type: string }
+                  - { name: parts_list, label: "Поле: список деталей", type: string }
+                  - { name: parts_ph, label: "Подсказка: список деталей", type: string }
+                  - { name: volume, label: "Поле: объём заказа", type: string }
+                  - { name: volume_ph, label: "Подсказка: объём заказа", type: string }
+                  - { name: comment, label: "Поле: комментарий", type: string }
+                  - { name: submit, label: "Кнопка отправки заявки", type: string }
+                  - { name: send_wa, label: "Кнопка WhatsApp в форме", type: string }
+                  - { name: send_tg, label: "Кнопка Telegram в форме", type: string }
+                  - { name: copy_tg, label: "Сообщение: текст скопирован для Telegram", type: string }
+                  - { name: wechat, label: "WeChat", type: string }
+                  - { name: wechat_copied, label: "Сообщение: номер WeChat скопирован", type: string }
+                  - { name: success, label: "Сообщение: заявка отправлена", type: string }
+                  - { name: error, label: "Сообщение: ошибка отправки", type: text }
+                  - { name: required, label: "Сообщение: заполните обязательные поля", type: text }
+                  - { name: msg_title, label: "Заголовок сообщения в мессенджер", type: string }
+          - name: kk
+            label: "Казахский (Қазақша)"
+            type: object
+            fields:
+              - name: site
+                label: "Сайт и подвал"
+                type: object
+                fields:
+                  - { name: title, label: "Заголовок вкладки браузера", type: string }
+                  - { name: brand, label: "Название компании", type: string }
+                  - { name: tag, label: "Подпись под названием", type: string }
+                  - { name: footer, label: "Текст в подвале", type: text }
+                  - { name: contacts, label: "Заголовок «Контакты»", type: string }
+              - name: nav
+                label: "Меню"
+                type: object
+                fields:
+                  - { name: nav_bus, label: "Меню: автобусы", type: string }
+                  - { name: nav_parts, label: "Меню: категории", type: string }
+                  - { name: nav_cars, label: "Меню: легковые", type: string }
+                  - { name: nav_wholesale, label: "Меню: оптовикам", type: string }
+                  - { name: nav_cities, label: "Меню: города", type: string }
+                  - { name: nav_pay, label: "Меню: оплата", type: string }
+                  - { name: nav_faq, label: "Меню: вопросы", type: string }
+                  - { name: cta, label: "Кнопка «Оставить заявку»", type: string }
+              - name: hero
+                label: "Первый экран"
+                type: object
+                fields:
+                  - { name: hero_k, label: "Плашка над заголовком", type: string }
+                  - { name: hero_h, label: "Главный заголовок", type: string }
+                  - { name: hero_p, label: "Текст под заголовком", type: text }
+                  - { name: hero_b1, label: "Кнопка заявки", type: string }
+                  - { name: hero_b2, label: "Кнопка WhatsApp", type: string }
+                  - { name: stat1, label: "Цифра 1", type: string }
+                  - { name: stat1t, label: "Подпись к цифре 1", type: string }
+                  - { name: stat2, label: "Цифра 2", type: string }
+                  - { name: stat2t, label: "Подпись к цифре 2", type: string }
+                  - { name: stat3, label: "Цифра 3", type: string }
+                  - { name: stat3t, label: "Подпись к цифре 3", type: string }
+              - name: buses
+                label: "Автобусы"
+                type: object
+                fields:
+                  - { name: bus_h, label: "Заголовок раздела автобусов", type: string }
+                  - { name: bus_p, label: "Текст раздела автобусов", type: text }
+                  - { name: length, label: "Длина автобуса", type: string }
+                  - { name: drive, label: "Привод", type: string }
+                  - { name: purpose, label: "Назначение", type: string }
+                  - { name: len8, label: "8 метров", type: string }
+                  - { name: len12, label: "12 метров", type: string }
+                  - { name: len_other, label: "Другая длина", type: string }
+                  - { name: electric, label: "Электрический", type: string }
+                  - { name: diesel, label: "Дизель", type: string }
+                  - { name: gas, label: "Газ", type: string }
+                  - { name: hybrid, label: "Гибрид", type: string }
+                  - { name: city, label: "Городской", type: string }
+                  - { name: intercity, label: "Междугородний", type: string }
+                  - { name: international, label: "Международный", type: string }
+                  - { name: tourist, label: "Туристический", type: string }
+                  - { name: brands, label: "Заголовок списка марок", type: string }
+              - name: parts
+                label: "Категории запчастей"
+                type: object
+                fields:
+                  - { name: parts_h, label: "Заголовок категорий", type: string }
+                  - { name: parts_p, label: "Текст категорий", type: text }
+                  - { name: cat1, label: "Категория 1", type: string }
+                  - { name: cat2, label: "Категория 2", type: string }
+                  - { name: cat3, label: "Категория 3", type: string }
+                  - { name: cat4, label: "Категория 4", type: string }
+                  - { name: cat5, label: "Категория 5", type: string }
+                  - { name: cat6, label: "Категория 6", type: string }
+                  - { name: cat7, label: "Категория 7", type: string }
+                  - { name: cat8, label: "Категория 8", type: string }
+                  - { name: cat9, label: "Категория 9", type: string }
+                  - { name: cat10, label: "Категория 10", type: string }
+              - name: cars
+                label: "Легковые автомобили"
+                type: object
+                fields:
+                  - { name: cars_h, label: "Заголовок раздела легковых", type: string }
+                  - { name: cars_p, label: "Текст раздела легковых", type: text }
+              - name: wholesale
+                label: "Оптовикам"
+                type: object
+                fields:
+                  - { name: wholesale_h, label: "Заголовок «Оптовикам»", type: string }
+                  - { name: wholesale_p, label: "Текст «Оптовикам»", type: text }
+                  - { name: w1, label: "Преимущество для оптовиков 1", type: string }
+                  - { name: w2, label: "Преимущество для оптовиков 2", type: string }
+                  - { name: w3, label: "Преимущество для оптовиков 3", type: string }
+                  - { name: w4, label: "Преимущество для оптовиков 4", type: string }
+              - name: cities
+                label: "Города доставки"
+                type: object
+                fields:
+                  - { name: cities_h, label: "Заголовок городов доставки", type: string }
+                  - { name: cities_p, label: "Текст городов доставки", type: string }
+                  - { name: uz, label: "Узбекистан", type: string }
+                  - { name: tj, label: "Таджикистан", type: string }
+                  - { name: kz, label: "Казахстан", type: string }
+                  - { name: ru_c, label: "Россия", type: string }
+                  - { name: tashkent, label: "Ташкент", type: string }
+                  - { name: dushanbe, label: "Душанбе", type: string }
+                  - { name: almaty, label: "Алматы", type: string }
+                  - { name: astana, label: "Астана", type: string }
+                  - { name: moscow, label: "Москва", type: string }
+              - name: payment
+                label: "Оплата и документы"
+                type: object
+                fields:
+                  - { name: pay_h, label: "Заголовок оплаты", type: string }
+                  - { name: pay_p, label: "Текст оплаты", type: text }
+                  - { name: pay1, label: "Пункт оплаты 1", type: string }
+                  - { name: pay2, label: "Пункт оплаты 2", type: string }
+                  - { name: pay3, label: "Пункт оплаты 3", type: string }
+                  - { name: pay4, label: "Пункт оплаты 4", type: string }
+              - name: steps
+                label: "Шаги заказа"
+                type: object
+                fields:
+                  - { name: steps_h, label: "Заголовок шагов заказа", type: string }
+                  - { name: s1t, label: "Шаг 1: заголовок", type: string }
+                  - { name: s1p, label: "Шаг 1: текст", type: string }
+                  - { name: s2t, label: "Шаг 2: заголовок", type: string }
+                  - { name: s2p, label: "Шаг 2: текст", type: string }
+                  - { name: s3t, label: "Шаг 3: заголовок", type: string }
+                  - { name: s3p, label: "Шаг 3: текст", type: string }
+                  - { name: s4t, label: "Шаг 4: заголовок", type: string }
+                  - { name: s4p, label: "Шаг 4: текст", type: string }
+              - name: faq
+                label: "Вопросы и ответы"
+                type: object
+                fields:
+                  - { name: faq_h, label: "Заголовок вопросов", type: string }
+                  - { name: q1, label: "Вопрос 1", type: string }
+                  - { name: a1, label: "Ответ 1", type: text }
+                  - { name: q2, label: "Вопрос 2", type: string }
+                  - { name: a2, label: "Ответ 2", type: string }
+                  - { name: q3, label: "Вопрос 3", type: string }
+                  - { name: a3, label: "Ответ 3", type: string }
+                  - { name: q4, label: "Вопрос 4", type: string }
+                  - { name: a4, label: "Ответ 4", type: text }
+                  - { name: q5, label: "Вопрос 5", type: string }
+                  - { name: a5, label: "Ответ 5", type: string }
+              - name: form
+                label: "Форма заявки и сообщения"
+                type: object
+                fields:
+                  - { name: form_h, label: "Заголовок формы", type: string }
+                  - { name: form_p, label: "Текст формы", type: text }
+                  - { name: company, label: "Поле: компания", type: string }
+                  - { name: contact, label: "Поле: контакт", type: string }
+                  - { name: city_label, label: "Поле: страна и город", type: string }
+                  - { name: vehicle, label: "Поле: тип техники", type: string }
+                  - { name: bus, label: "Автобус", type: string }
+                  - { name: car, label: "Легковой автомобиль", type: string }
+                  - { name: brand_model, label: "Поле: марка и модель", type: string }
+                  - { name: brand_ph, label: "Подсказка: марка и модель", type: string }
+                  - { name: parts_list, label: "Поле: список деталей", type: string }
+                  - { name: parts_ph, label: "Подсказка: список деталей", type: string }
+                  - { name: volume, label: "Поле: объём заказа", type: string }
+                  - { name: volume_ph, label: "Подсказка: объём заказа", type: string }
+                  - { name: comment, label: "Поле: комментарий", type: string }
+                  - { name: submit, label: "Кнопка отправки заявки", type: string }
+                  - { name: send_wa, label: "Кнопка WhatsApp в форме", type: string }
+                  - { name: send_tg, label: "Кнопка Telegram в форме", type: string }
+                  - { name: copy_tg, label: "Сообщение: текст скопирован для Telegram", type: string }
+                  - { name: wechat, label: "WeChat", type: string }
+                  - { name: wechat_copied, label: "Сообщение: номер WeChat скопирован", type: string }
+                  - { name: success, label: "Сообщение: заявка отправлена", type: string }
+                  - { name: error, label: "Сообщение: ошибка отправки", type: text }
+                  - { name: required, label: "Сообщение: заполните обязательные поля", type: text }
+                  - { name: msg_title, label: "Заголовок сообщения в мессенджер", type: string }
+          - name: tg
+            label: "Таджикский (Тоҷикӣ)"
+            type: object
+            fields:
+              - name: site
+                label: "Сайт и подвал"
+                type: object
+                fields:
+                  - { name: title, label: "Заголовок вкладки браузера", type: string }
+                  - { name: brand, label: "Название компании", type: string }
+                  - { name: tag, label: "Подпись под названием", type: string }
+                  - { name: footer, label: "Текст в подвале", type: text }
+                  - { name: contacts, label: "Заголовок «Контакты»", type: string }
+              - name: nav
+                label: "Меню"
+                type: object
+                fields:
+                  - { name: nav_bus, label: "Меню: автобусы", type: string }
+                  - { name: nav_parts, label: "Меню: категории", type: string }
+                  - { name: nav_cars, label: "Меню: легковые", type: string }
+                  - { name: nav_wholesale, label: "Меню: оптовикам", type: string }
+                  - { name: nav_cities, label: "Меню: города", type: string }
+                  - { name: nav_pay, label: "Меню: оплата", type: string }
+                  - { name: nav_faq, label: "Меню: вопросы", type: string }
+                  - { name: cta, label: "Кнопка «Оставить заявку»", type: string }
+              - name: hero
+                label: "Первый экран"
+                type: object
+                fields:
+                  - { name: hero_k, label: "Плашка над заголовком", type: string }
+                  - { name: hero_h, label: "Главный заголовок", type: string }
+                  - { name: hero_p, label: "Текст под заголовком", type: text }
+                  - { name: hero_b1, label: "Кнопка заявки", type: string }
+                  - { name: hero_b2, label: "Кнопка WhatsApp", type: string }
+                  - { name: stat1, label: "Цифра 1", type: string }
+                  - { name: stat1t, label: "Подпись к цифре 1", type: string }
+                  - { name: stat2, label: "Цифра 2", type: string }
+                  - { name: stat2t, label: "Подпись к цифре 2", type: string }
+                  - { name: stat3, label: "Цифра 3", type: string }
+                  - { name: stat3t, label: "Подпись к цифре 3", type: string }
+              - name: buses
+                label: "Автобусы"
+                type: object
+                fields:
+                  - { name: bus_h, label: "Заголовок раздела автобусов", type: string }
+                  - { name: bus_p, label: "Текст раздела автобусов", type: text }
+                  - { name: length, label: "Длина автобуса", type: string }
+                  - { name: drive, label: "Привод", type: string }
+                  - { name: purpose, label: "Назначение", type: string }
+                  - { name: len8, label: "8 метров", type: string }
+                  - { name: len12, label: "12 метров", type: string }
+                  - { name: len_other, label: "Другая длина", type: string }
+                  - { name: electric, label: "Электрический", type: string }
+                  - { name: diesel, label: "Дизель", type: string }
+                  - { name: gas, label: "Газ", type: string }
+                  - { name: hybrid, label: "Гибрид", type: string }
+                  - { name: city, label: "Городской", type: string }
+                  - { name: intercity, label: "Междугородний", type: string }
+                  - { name: international, label: "Международный", type: string }
+                  - { name: tourist, label: "Туристический", type: string }
+                  - { name: brands, label: "Заголовок списка марок", type: string }
+              - name: parts
+                label: "Категории запчастей"
+                type: object
+                fields:
+                  - { name: parts_h, label: "Заголовок категорий", type: string }
+                  - { name: parts_p, label: "Текст категорий", type: text }
+                  - { name: cat1, label: "Категория 1", type: string }
+                  - { name: cat2, label: "Категория 2", type: string }
+                  - { name: cat3, label: "Категория 3", type: string }
+                  - { name: cat4, label: "Категория 4", type: string }
+                  - { name: cat5, label: "Категория 5", type: string }
+                  - { name: cat6, label: "Категория 6", type: string }
+                  - { name: cat7, label: "Категория 7", type: string }
+                  - { name: cat8, label: "Категория 8", type: string }
+                  - { name: cat9, label: "Категория 9", type: string }
+                  - { name: cat10, label: "Категория 10", type: string }
+              - name: cars
+                label: "Легковые автомобили"
+                type: object
+                fields:
+                  - { name: cars_h, label: "Заголовок раздела легковых", type: string }
+                  - { name: cars_p, label: "Текст раздела легковых", type: text }
+              - name: wholesale
+                label: "Оптовикам"
+                type: object
+                fields:
+                  - { name: wholesale_h, label: "Заголовок «Оптовикам»", type: string }
+                  - { name: wholesale_p, label: "Текст «Оптовикам»", type: text }
+                  - { name: w1, label: "Преимущество для оптовиков 1", type: string }
+                  - { name: w2, label: "Преимущество для оптовиков 2", type: string }
+                  - { name: w3, label: "Преимущество для оптовиков 3", type: string }
+                  - { name: w4, label: "Преимущество для оптовиков 4", type: string }
+              - name: cities
+                label: "Города доставки"
+                type: object
+                fields:
+                  - { name: cities_h, label: "Заголовок городов доставки", type: string }
+                  - { name: cities_p, label: "Текст городов доставки", type: string }
+                  - { name: uz, label: "Узбекистан", type: string }
+                  - { name: tj, label: "Таджикистан", type: string }
+                  - { name: kz, label: "Казахстан", type: string }
+                  - { name: ru_c, label: "Россия", type: string }
+                  - { name: tashkent, label: "Ташкент", type: string }
+                  - { name: dushanbe, label: "Душанбе", type: string }
+                  - { name: almaty, label: "Алматы", type: string }
+                  - { name: astana, label: "Астана", type: string }
+                  - { name: moscow, label: "Москва", type: string }
+              - name: payment
+                label: "Оплата и документы"
+                type: object
+                fields:
+                  - { name: pay_h, label: "Заголовок оплаты", type: string }
+                  - { name: pay_p, label: "Текст оплаты", type: text }
+                  - { name: pay1, label: "Пункт оплаты 1", type: string }
+                  - { name: pay2, label: "Пункт оплаты 2", type: string }
+                  - { name: pay3, label: "Пункт оплаты 3", type: string }
+                  - { name: pay4, label: "Пункт оплаты 4", type: string }
+              - name: steps
+                label: "Шаги заказа"
+                type: object
+                fields:
+                  - { name: steps_h, label: "Заголовок шагов заказа", type: string }
+                  - { name: s1t, label: "Шаг 1: заголовок", type: string }
+                  - { name: s1p, label: "Шаг 1: текст", type: string }
+                  - { name: s2t, label: "Шаг 2: заголовок", type: string }
+                  - { name: s2p, label: "Шаг 2: текст", type: string }
+                  - { name: s3t, label: "Шаг 3: заголовок", type: string }
+                  - { name: s3p, label: "Шаг 3: текст", type: string }
+                  - { name: s4t, label: "Шаг 4: заголовок", type: string }
+                  - { name: s4p, label: "Шаг 4: текст", type: string }
+              - name: faq
+                label: "Вопросы и ответы"
+                type: object
+                fields:
+                  - { name: faq_h, label: "Заголовок вопросов", type: string }
+                  - { name: q1, label: "Вопрос 1", type: string }
+                  - { name: a1, label: "Ответ 1", type: text }
+                  - { name: q2, label: "Вопрос 2", type: string }
+                  - { name: a2, label: "Ответ 2", type: string }
+                  - { name: q3, label: "Вопрос 3", type: string }
+                  - { name: a3, label: "Ответ 3", type: string }
+                  - { name: q4, label: "Вопрос 4", type: string }
+                  - { name: a4, label: "Ответ 4", type: text }
+                  - { name: q5, label: "Вопрос 5", type: string }
+                  - { name: a5, label: "Ответ 5", type: string }
+              - name: form
+                label: "Форма заявки и сообщения"
+                type: object
+                fields:
+                  - { name: form_h, label: "Заголовок формы", type: string }
+                  - { name: form_p, label: "Текст формы", type: text }
+                  - { name: company, label: "Поле: компания", type: string }
+                  - { name: contact, label: "Поле: контакт", type: string }
+                  - { name: city_label, label: "Поле: страна и город", type: string }
+                  - { name: vehicle, label: "Поле: тип техники", type: string }
+                  - { name: bus, label: "Автобус", type: string }
+                  - { name: car, label: "Легковой автомобиль", type: string }
+                  - { name: brand_model, label: "Поле: марка и модель", type: string }
+                  - { name: brand_ph, label: "Подсказка: марка и модель", type: string }
+                  - { name: parts_list, label: "Поле: список деталей", type: string }
+                  - { name: parts_ph, label: "Подсказка: список деталей", type: string }
+                  - { name: volume, label: "Поле: объём заказа", type: string }
+                  - { name: volume_ph, label: "Подсказка: объём заказа", type: string }
+                  - { name: comment, label: "Поле: комментарий", type: string }
+                  - { name: submit, label: "Кнопка отправки заявки", type: string }
+                  - { name: send_wa, label: "Кнопка WhatsApp в форме", type: string }
+                  - { name: send_tg, label: "Кнопка Telegram в форме", type: string }
+                  - { name: copy_tg, label: "Сообщение: текст скопирован для Telegram", type: string }
+                  - { name: wechat, label: "WeChat", type: string }
+                  - { name: wechat_copied, label: "Сообщение: номер WeChat скопирован", type: string }
+                  - { name: success, label: "Сообщение: заявка отправлена", type: string }
+                  - { name: error, label: "Сообщение: ошибка отправки", type: text }
+                  - { name: required, label: "Сообщение: заполните обязательные поля", type: text }
+                  - { name: msg_title, label: "Заголовок сообщения в мессенджер", type: string }
+          - name: en
+            label: "Английский (English)"
+            type: object
+            fields:
+              - name: site
+                label: "Сайт и подвал"
+                type: object
+                fields:
+                  - { name: title, label: "Заголовок вкладки браузера", type: string }
+                  - { name: brand, label: "Название компании", type: string }
+                  - { name: tag, label: "Подпись под названием", type: string }
+                  - { name: footer, label: "Текст в подвале", type: text }
+                  - { name: contacts, label: "Заголовок «Контакты»", type: string }
+              - name: nav
+                label: "Меню"
+                type: object
+                fields:
+                  - { name: nav_bus, label: "Меню: автобусы", type: string }
+                  - { name: nav_parts, label: "Меню: категории", type: string }
+                  - { name: nav_cars, label: "Меню: легковые", type: string }
+                  - { name: nav_wholesale, label: "Меню: оптовикам", type: string }
+                  - { name: nav_cities, label: "Меню: города", type: string }
+                  - { name: nav_pay, label: "Меню: оплата", type: string }
+                  - { name: nav_faq, label: "Меню: вопросы", type: string }
+                  - { name: cta, label: "Кнопка «Оставить заявку»", type: string }
+              - name: hero
+                label: "Первый экран"
+                type: object
+                fields:
+                  - { name: hero_k, label: "Плашка над заголовком", type: string }
+                  - { name: hero_h, label: "Главный заголовок", type: string }
+                  - { name: hero_p, label: "Текст под заголовком", type: text }
+                  - { name: hero_b1, label: "Кнопка заявки", type: string }
+                  - { name: hero_b2, label: "Кнопка WhatsApp", type: string }
+                  - { name: stat1, label: "Цифра 1", type: string }
+                  - { name: stat1t, label: "Подпись к цифре 1", type: string }
+                  - { name: stat2, label: "Цифра 2", type: string }
+                  - { name: stat2t, label: "Подпись к цифре 2", type: string }
+                  - { name: stat3, label: "Цифра 3", type: string }
+                  - { name: stat3t, label: "Подпись к цифре 3", type: string }
+              - name: buses
+                label: "Автобусы"
+                type: object
+                fields:
+                  - { name: bus_h, label: "Заголовок раздела автобусов", type: string }
+                  - { name: bus_p, label: "Текст раздела автобусов", type: text }
+                  - { name: length, label: "Длина автобуса", type: string }
+                  - { name: drive, label: "Привод", type: string }
+                  - { name: purpose, label: "Назначение", type: string }
+                  - { name: len8, label: "8 метров", type: string }
+                  - { name: len12, label: "12 метров", type: string }
+                  - { name: len_other, label: "Другая длина", type: string }
+                  - { name: electric, label: "Электрический", type: string }
+                  - { name: diesel, label: "Дизель", type: string }
+                  - { name: gas, label: "Газ", type: string }
+                  - { name: hybrid, label: "Гибрид", type: string }
+                  - { name: city, label: "Городской", type: string }
+                  - { name: intercity, label: "Междугородний", type: string }
+                  - { name: international, label: "Международный", type: string }
+                  - { name: tourist, label: "Туристический", type: string }
+                  - { name: brands, label: "Заголовок списка марок", type: string }
+              - name: parts
+                label: "Категории запчастей"
+                type: object
+                fields:
+                  - { name: parts_h, label: "Заголовок категорий", type: string }
+                  - { name: parts_p, label: "Текст категорий", type: text }
+                  - { name: cat1, label: "Категория 1", type: string }
+                  - { name: cat2, label: "Категория 2", type: string }
+                  - { name: cat3, label: "Категория 3", type: string }
+                  - { name: cat4, label: "Категория 4", type: string }
+                  - { name: cat5, label: "Категория 5", type: string }
+                  - { name: cat6, label: "Категория 6", type: string }
+                  - { name: cat7, label: "Категория 7", type: string }
+                  - { name: cat8, label: "Категория 8", type: string }
+                  - { name: cat9, label: "Категория 9", type: string }
+                  - { name: cat10, label: "Категория 10", type: string }
+              - name: cars
+                label: "Легковые автомобили"
+                type: object
+                fields:
+                  - { name: cars_h, label: "Заголовок раздела легковых", type: string }
+                  - { name: cars_p, label: "Текст раздела легковых", type: text }
+              - name: wholesale
+                label: "Оптовикам"
+                type: object
+                fields:
+                  - { name: wholesale_h, label: "Заголовок «Оптовикам»", type: string }
+                  - { name: wholesale_p, label: "Текст «Оптовикам»", type: text }
+                  - { name: w1, label: "Преимущество для оптовиков 1", type: string }
+                  - { name: w2, label: "Преимущество для оптовиков 2", type: string }
+                  - { name: w3, label: "Преимущество для оптовиков 3", type: string }
+                  - { name: w4, label: "Преимущество для оптовиков 4", type: string }
+              - name: cities
+                label: "Города доставки"
+                type: object
+                fields:
+                  - { name: cities_h, label: "Заголовок городов доставки", type: string }
+                  - { name: cities_p, label: "Текст городов доставки", type: string }
+                  - { name: uz, label: "Узбекистан", type: string }
+                  - { name: tj, label: "Таджикистан", type: string }
+                  - { name: kz, label: "Казахстан", type: string }
+                  - { name: ru_c, label: "Россия", type: string }
+                  - { name: tashkent, label: "Ташкент", type: string }
+                  - { name: dushanbe, label: "Душанбе", type: string }
+                  - { name: almaty, label: "Алматы", type: string }
+                  - { name: astana, label: "Астана", type: string }
+                  - { name: moscow, label: "Москва", type: string }
+              - name: payment
+                label: "Оплата и документы"
+                type: object
+                fields:
+                  - { name: pay_h, label: "Заголовок оплаты", type: string }
+                  - { name: pay_p, label: "Текст оплаты", type: text }
+                  - { name: pay1, label: "Пункт оплаты 1", type: string }
+                  - { name: pay2, label: "Пункт оплаты 2", type: string }
+                  - { name: pay3, label: "Пункт оплаты 3", type: string }
+                  - { name: pay4, label: "Пункт оплаты 4", type: string }
+              - name: steps
+                label: "Шаги заказа"
+                type: object
+                fields:
+                  - { name: steps_h, label: "Заголовок шагов заказа", type: string }
+                  - { name: s1t, label: "Шаг 1: заголовок", type: string }
+                  - { name: s1p, label: "Шаг 1: текст", type: string }
+                  - { name: s2t, label: "Шаг 2: заголовок", type: string }
+                  - { name: s2p, label: "Шаг 2: текст", type: string }
+                  - { name: s3t, label: "Шаг 3: заголовок", type: string }
+                  - { name: s3p, label: "Шаг 3: текст", type: string }
+                  - { name: s4t, label: "Шаг 4: заголовок", type: string }
+                  - { name: s4p, label: "Шаг 4: текст", type: string }
+              - name: faq
+                label: "Вопросы и ответы"
+                type: object
+                fields:
+                  - { name: faq_h, label: "Заголовок вопросов", type: string }
+                  - { name: q1, label: "Вопрос 1", type: string }
+                  - { name: a1, label: "Ответ 1", type: text }
+                  - { name: q2, label: "Вопрос 2", type: string }
+                  - { name: a2, label: "Ответ 2", type: string }
+                  - { name: q3, label: "Вопрос 3", type: string }
+                  - { name: a3, label: "Ответ 3", type: string }
+                  - { name: q4, label: "Вопрос 4", type: string }
+                  - { name: a4, label: "Ответ 4", type: text }
+                  - { name: q5, label: "Вопрос 5", type: string }
+                  - { name: a5, label: "Ответ 5", type: string }
+              - name: form
+                label: "Форма заявки и сообщения"
+                type: object
+                fields:
+                  - { name: form_h, label: "Заголовок формы", type: string }
+                  - { name: form_p, label: "Текст формы", type: text }
+                  - { name: company, label: "Поле: компания", type: string }
+                  - { name: contact, label: "Поле: контакт", type: string }
+                  - { name: city_label, label: "Поле: страна и город", type: string }
+                  - { name: vehicle, label: "Поле: тип техники", type: string }
+                  - { name: bus, label: "Автобус", type: string }
+                  - { name: car, label: "Легковой автомобиль", type: string }
+                  - { name: brand_model, label: "Поле: марка и модель", type: string }
+                  - { name: brand_ph, label: "Подсказка: марка и модель", type: string }
+                  - { name: parts_list, label: "Поле: список деталей", type: string }
+                  - { name: parts_ph, label: "Подсказка: список деталей", type: string }
+                  - { name: volume, label: "Поле: объём заказа", type: string }
+                  - { name: volume_ph, label: "Подсказка: объём заказа", type: string }
+                  - { name: comment, label: "Поле: комментарий", type: string }
+                  - { name: submit, label: "Кнопка отправки заявки", type: string }
+                  - { name: send_wa, label: "Кнопка WhatsApp в форме", type: string }
+                  - { name: send_tg, label: "Кнопка Telegram в форме", type: string }
+                  - { name: copy_tg, label: "Сообщение: текст скопирован для Telegram", type: string }
+                  - { name: wechat, label: "WeChat", type: string }
+                  - { name: wechat_copied, label: "Сообщение: номер WeChat скопирован", type: string }
+                  - { name: success, label: "Сообщение: заявка отправлена", type: string }
+                  - { name: error, label: "Сообщение: ошибка отправки", type: text }
+                  - { name: required, label: "Сообщение: заполните обязательные поля", type: text }
+                  - { name: msg_title, label: "Заголовок сообщения в мессенджер", type: string }
+          - name: tr
+            label: "Турецкий (Türkçe)"
+            type: object
+            fields:
+              - name: site
+                label: "Сайт и подвал"
+                type: object
+                fields:
+                  - { name: title, label: "Заголовок вкладки браузера", type: string }
+                  - { name: brand, label: "Название компании", type: string }
+                  - { name: tag, label: "Подпись под названием", type: string }
+                  - { name: footer, label: "Текст в подвале", type: text }
+                  - { name: contacts, label: "Заголовок «Контакты»", type: string }
+              - name: nav
+                label: "Меню"
+                type: object
+                fields:
+                  - { name: nav_bus, label: "Меню: автобусы", type: string }
+                  - { name: nav_parts, label: "Меню: категории", type: string }
+                  - { name: nav_cars, label: "Меню: легковые", type: string }
+                  - { name: nav_wholesale, label: "Меню: оптовикам", type: string }
+                  - { name: nav_cities, label: "Меню: города", type: string }
+                  - { name: nav_pay, label: "Меню: оплата", type: string }
+                  - { name: nav_faq, label: "Меню: вопросы", type: string }
+                  - { name: cta, label: "Кнопка «Оставить заявку»", type: string }
+              - name: hero
+                label: "Первый экран"
+                type: object
+                fields:
+                  - { name: hero_k, label: "Плашка над заголовком", type: string }
+                  - { name: hero_h, label: "Главный заголовок", type: string }
+                  - { name: hero_p, label: "Текст под заголовком", type: text }
+                  - { name: hero_b1, label: "Кнопка заявки", type: string }
+                  - { name: hero_b2, label: "Кнопка WhatsApp", type: string }
+                  - { name: stat1, label: "Цифра 1", type: string }
+                  - { name: stat1t, label: "Подпись к цифре 1", type: string }
+                  - { name: stat2, label: "Цифра 2", type: string }
+                  - { name: stat2t, label: "Подпись к цифре 2", type: string }
+                  - { name: stat3, label: "Цифра 3", type: string }
+                  - { name: stat3t, label: "Подпись к цифре 3", type: string }
+              - name: buses
+                label: "Автобусы"
+                type: object
+                fields:
+                  - { name: bus_h, label: "Заголовок раздела автобусов", type: string }
+                  - { name: bus_p, label: "Текст раздела автобусов", type: text }
+                  - { name: length, label: "Длина автобуса", type: string }
+                  - { name: drive, label: "Привод", type: string }
+                  - { name: purpose, label: "Назначение", type: string }
+                  - { name: len8, label: "8 метров", type: string }
+                  - { name: len12, label: "12 метров", type: string }
+                  - { name: len_other, label: "Другая длина", type: string }
+                  - { name: electric, label: "Электрический", type: string }
+                  - { name: diesel, label: "Дизель", type: string }
+                  - { name: gas, label: "Газ", type: string }
+                  - { name: hybrid, label: "Гибрид", type: string }
+                  - { name: city, label: "Городской", type: string }
+                  - { name: intercity, label: "Междугородний", type: string }
+                  - { name: international, label: "Международный", type: string }
+                  - { name: tourist, label: "Туристический", type: string }
+                  - { name: brands, label: "Заголовок списка марок", type: string }
+              - name: parts
+                label: "Категории запчастей"
+                type: object
+                fields:
+                  - { name: parts_h, label: "Заголовок категорий", type: string }
+                  - { name: parts_p, label: "Текст категорий", type: text }
+                  - { name: cat1, label: "Категория 1", type: string }
+                  - { name: cat2, label: "Категория 2", type: string }
+                  - { name: cat3, label: "Категория 3", type: string }
+                  - { name: cat4, label: "Категория 4", type: string }
+                  - { name: cat5, label: "Категория 5", type: string }
+                  - { name: cat6, label: "Категория 6", type: string }
+                  - { name: cat7, label: "Категория 7", type: string }
+                  - { name: cat8, label: "Категория 8", type: string }
+                  - { name: cat9, label: "Категория 9", type: string }
+                  - { name: cat10, label: "Категория 10", type: string }
+              - name: cars
+                label: "Легковые автомобили"
+                type: object
+                fields:
+                  - { name: cars_h, label: "Заголовок раздела легковых", type: string }
+                  - { name: cars_p, label: "Текст раздела легковых", type: text }
+              - name: wholesale
+                label: "Оптовикам"
+                type: object
+                fields:
+                  - { name: wholesale_h, label: "Заголовок «Оптовикам»", type: string }
+                  - { name: wholesale_p, label: "Текст «Оптовикам»", type: text }
+                  - { name: w1, label: "Преимущество для оптовиков 1", type: string }
+                  - { name: w2, label: "Преимущество для оптовиков 2", type: string }
+                  - { name: w3, label: "Преимущество для оптовиков 3", type: string }
+                  - { name: w4, label: "Преимущество для оптовиков 4", type: string }
+              - name: cities
+                label: "Города доставки"
+                type: object
+                fields:
+                  - { name: cities_h, label: "Заголовок городов доставки", type: string }
+                  - { name: cities_p, label: "Текст городов доставки", type: string }
+                  - { name: uz, label: "Узбекистан", type: string }
+                  - { name: tj, label: "Таджикистан", type: string }
+                  - { name: kz, label: "Казахстан", type: string }
+                  - { name: ru_c, label: "Россия", type: string }
+                  - { name: tashkent, label: "Ташкент", type: string }
+                  - { name: dushanbe, label: "Душанбе", type: string }
+                  - { name: almaty, label: "Алматы", type: string }
+                  - { name: astana, label: "Астана", type: string }
+                  - { name: moscow, label: "Москва", type: string }
+              - name: payment
+                label: "Оплата и документы"
+                type: object
+                fields:
+                  - { name: pay_h, label: "Заголовок оплаты", type: string }
+                  - { name: pay_p, label: "Текст оплаты", type: text }
+                  - { name: pay1, label: "Пункт оплаты 1", type: string }
+                  - { name: pay2, label: "Пункт оплаты 2", type: string }
+                  - { name: pay3, label: "Пункт оплаты 3", type: string }
+                  - { name: pay4, label: "Пункт оплаты 4", type: string }
+              - name: steps
+                label: "Шаги заказа"
+                type: object
+                fields:
+                  - { name: steps_h, label: "Заголовок шагов заказа", type: string }
+                  - { name: s1t, label: "Шаг 1: заголовок", type: string }
+                  - { name: s1p, label: "Шаг 1: текст", type: string }
+                  - { name: s2t, label: "Шаг 2: заголовок", type: string }
+                  - { name: s2p, label: "Шаг 2: текст", type: string }
+                  - { name: s3t, label: "Шаг 3: заголовок", type: string }
+                  - { name: s3p, label: "Шаг 3: текст", type: string }
+                  - { name: s4t, label: "Шаг 4: заголовок", type: string }
+                  - { name: s4p, label: "Шаг 4: текст", type: string }
+              - name: faq
+                label: "Вопросы и ответы"
+                type: object
+                fields:
+                  - { name: faq_h, label: "Заголовок вопросов", type: string }
+                  - { name: q1, label: "Вопрос 1", type: string }
+                  - { name: a1, label: "Ответ 1", type: text }
+                  - { name: q2, label: "Вопрос 2", type: string }
+                  - { name: a2, label: "Ответ 2", type: string }
+                  - { name: q3, label: "Вопрос 3", type: string }
+                  - { name: a3, label: "Ответ 3", type: string }
+                  - { name: q4, label: "Вопрос 4", type: string }
+                  - { name: a4, label: "Ответ 4", type: text }
+                  - { name: q5, label: "Вопрос 5", type: string }
+                  - { name: a5, label: "Ответ 5", type: string }
+              - name: form
+                label: "Форма заявки и сообщения"
+                type: object
+                fields:
+                  - { name: form_h, label: "Заголовок формы", type: string }
+                  - { name: form_p, label: "Текст формы", type: text }
+                  - { name: company, label: "Поле: компания", type: string }
+                  - { name: contact, label: "Поле: контакт", type: string }
+                  - { name: city_label, label: "Поле: страна и город", type: string }
+                  - { name: vehicle, label: "Поле: тип техники", type: string }
+                  - { name: bus, label: "Автобус", type: string }
+                  - { name: car, label: "Легковой автомобиль", type: string }
+                  - { name: brand_model, label: "Поле: марка и модель", type: string }
+                  - { name: brand_ph, label: "Подсказка: марка и модель", type: string }
+                  - { name: parts_list, label: "Поле: список деталей", type: string }
+                  - { name: parts_ph, label: "Подсказка: список деталей", type: string }
+                  - { name: volume, label: "Поле: объём заказа", type: string }
+                  - { name: volume_ph, label: "Подсказка: объём заказа", type: string }
+                  - { name: comment, label: "Поле: комментарий", type: string }
+                  - { name: submit, label: "Кнопка отправки заявки", type: string }
+                  - { name: send_wa, label: "Кнопка WhatsApp в форме", type: string }
+                  - { name: send_tg, label: "Кнопка Telegram в форме", type: string }
+                  - { name: copy_tg, label: "Сообщение: текст скопирован для Telegram", type: string }
+                  - { name: wechat, label: "WeChat", type: string }
+                  - { name: wechat_copied, label: "Сообщение: номер WeChat скопирован", type: string }
+                  - { name: success, label: "Сообщение: заявка отправлена", type: string }
+                  - { name: error, label: "Сообщение: ошибка отправки", type: text }
+                  - { name: required, label: "Сообщение: заполните обязательные поля", type: text }
+                  - { name: msg_title, label: "Заголовок сообщения в мессенджер", type: string }
