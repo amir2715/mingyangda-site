@@ -56,7 +56,7 @@
       "nav": {
         "nav_bus": "Автобусы 6–18 м",
         "nav_parts": "Категории",
-        "nav_cars": "Легковые",
+        "nav_cars": "Легковые авто",
         "nav_wholesale": "Оптовикам",
         "nav_cities": "Города доставки",
         "nav_pay": "Оплата · SWIFT",
@@ -66,21 +66,21 @@
         "nav_vin": "Проверка по VIN"
       },
       "hero": {
-        "hero_k": "Только для оптовиков · розница не принимается",
+        "hero_k": "Только для оптовиков · розничные заказы не принимаем",
         "hero_h": "Запчасти для автобусов из Китая — только для оптовиков",
-        "hero_p": "Главное направление — пассажирские автобусы 8 и 12 метров, также 6–7, 9–10, 11, 13–14 и 18-метровые сочленённые: городские, междугородные, международные и туристические. Электрические, дизельные, газовые и гибридные. Цены и сроки назовём в ответе на вашу заявку.",
+        "hero_p": "Главное направление — пассажирские автобусы 8 и 12 метров; также работаем с автобусами 6–7, 9–10, 11, 13–14 и 18 метров (сочленёнными): городскими, междугородными, международными и туристическими. Электрические, дизельные, газовые и гибридные. Цены и сроки назовём в ответе на вашу заявку.",
         "hero_b1": "Запросить цену по списку",
         "hero_b2": "Написать в WhatsApp",
         "stat1": "6–18 м",
         "stat1t": "главное — 8 и 12 м",
-        "stat2": "4 страны",
-        "stat2t": "Узбекистан, Таджикистан, Казахстан, Россия",
+        "stat2": "По VIN",
+        "stat2t": "проверка по номеру детали",
         "stat3": "SWIFT",
         "stat3t": "работа по договору"
       },
       "buses": {
         "bus_h": "Автобусы — главное направление",
-        "bus_p": "Главное — автобусы 8 и 12 метров, также работаем с размерами 6–7, 9–10, 11, 13–14 и 18 метров (сочленённые). Подбираем запчасти по марке, модели, VIN и списку позиций для автобусных парков, перевозчиков, магазинов запчастей и СТО.",
+        "bus_p": "Основные размеры — 8 и 12 метров; также подбираем запчасти для автобусов 6–7, 9–10, 11, 13–14 и 18 метров (сочленённых). Работаем по марке, модели, VIN и списку позиций для автобусных парков, перевозчиков, магазинов запчастей и СТО.",
         "length": "Длина",
         "drive": "Привод",
         "purpose": "Назначение",
@@ -102,8 +102,8 @@
         "len13_14": "13–14 метров",
         "len18": "18 метров (сочленённый)",
         "sz_midi_d": "Миди-автобусы для города и пригорода",
-        "sz8_d": "Главный размер: городские и пригородные",
-        "sz12_d": "Главный размер: междугородные и туристические",
+        "sz8_d": "Основной размер: городские и пригородные",
+        "sz12_d": "Основной размер: междугородные и туристические",
         "sz13_d": "Большая вместимость, дальние маршруты",
         "sz18_d": "Сочленённые городские автобусы и BRT",
         "akia_note": "AKIA Avesto — автобусы таджикского производства: 12-метровый Ultra LF12, 8-метровый Ultra LE8 (Akia Oriyo) и электробус Akia Neru. Все необходимые комплектующие и запчасти для них поставляем напрямую из Китая — оптом, по списку и по VIN.",
@@ -164,7 +164,7 @@
       },
       "cities": {
         "cities_h": "Города доставки",
-        "cities_p": "Доставляем в Ташкент, Душанбе, Алматы, Астану и Москву.",
+        "cities_p": "Основные города доставки — Ташкент, Душанбе, Алматы, Астана и Москва. Доставку в другие города и страны обсудим по вашей заявке.",
         "uz": "Узбекистан",
         "tj": "Таджикистан",
         "kz": "Казахстан",
@@ -177,16 +177,16 @@
       },
       "payment": {
         "pay_h": "Оплата и документы",
-        "pay_p": "Работаем по договору. Оплату по SWIFT принимаем, документы для таможни предоставляем. Варианты оплаты и логистики под вашу страну обсудим индивидуально.",
+        "pay_p": "Работаем по договору, принимаем оплату по SWIFT и предоставляем документы для таможни. Варианты оплаты и логистики под вашу страну обсудим индивидуально.",
         "pay1": "Работа по договору",
         "pay2": "Оплата по SWIFT",
         "pay3": "Документы для таможни",
-        "pay4": "Логистика по стране покупателя"
+        "pay4": "Логистика под страну покупателя"
       },
       "steps": {
         "steps_h": "Как сделать заказ",
         "s1t": "Заявка со списком",
-        "s1p": "Компания, город доставки, техника и список деталей с объёмом заказа.",
+        "s1p": "Компания, город доставки, тип техники, список деталей и объём заказа.",
         "s2t": "Проверка по VIN и номерам",
         "s2p": "Проверяем применимость, наличие, цены и сроки по каждой позиции.",
         "s3t": "Счёт и оплата SWIFT",
@@ -194,15 +194,15 @@
         "s4t": "Закупка и фотоотчёт",
         "s4p": "Собираем заказ и присылаем фото позиций перед упаковкой.",
         "s5t": "Упаковка и отгрузка",
-        "s5p": "Маркируем коробки и паллеты и отправляем груз по маршруту.",
+        "s5p": "Маркируем коробки и паллеты, отправляем груз по маршруту.",
         "s6t": "Документы для таможни",
         "s6p": "Предоставляем документы, нужные для таможенного оформления.",
         "s7t": "Получение в городе доставки",
-        "s7p": "Груз прибывает в Ташкент, Душанбе, Алматы, Астану или Москву."
+        "s7p": "Груз прибывает в ваш город доставки."
       },
       "faq": {
         "faq_h": "Частые вопросы",
-        "q1": "Можно заказать одну деталь в розницу?",
+        "q1": "Можно ли заказать одну деталь в розницу?",
         "a1": "Нет. Мы работаем только с оптовыми покупателями и принимаем заказы по списку позиций.",
         "q2": "Где посмотреть цены и сроки?",
         "a2": "Цены и сроки назовём в ответе на заявку после проверки вашего списка.",
@@ -211,7 +211,7 @@
         "q4": "Как оплатить?",
         "a4": "Работаем по договору и принимаем оплату по SWIFT. Документы для таможни предоставляем.",
         "q5": "Куда доставляете?",
-        "a5": "Ташкент, Душанбе, Алматы, Астана и Москва."
+        "a5": "Основные города — Ташкент, Душанбе, Алматы, Астана и Москва. Другие города и страны обсудим по заявке."
       },
       "form": {
         "form_h": "Оптовая заявка",
@@ -240,7 +240,7 @@
       },
       "vin": {
         "vin_h": "Проверка по VIN и номеру детали",
-        "vin_p": "Пришлите VIN автобуса или автомобиля, номер детали или фото таблички — проверим применимость, наличие и цену по вашему списку, чтобы не ошибиться с позицией.",
+        "vin_p": "Пришлите VIN автобуса или автомобиля, номер детали или фото таблички — проверим применимость, наличие и цену по вашему списку, чтобы точно подобрать позицию.",
         "vin_b1": "Проверить деталь",
         "vin_b2": "Прислать фото в WhatsApp",
         "vin_note": "Фото детали, таблички или старого узла можно отправить в WhatsApp вместе с заявкой."
@@ -254,16 +254,16 @@
         "wh2p": "Коробки и паллеты маркируем под получателя и город доставки.",
         "wh3t": "Фотоотчёт и отгрузка",
         "wh3p": "Перед отправкой присылаем фото упакованного груза; несколько заказов можно консолидировать в одну отправку.",
-        "wh_note": "Фотографии показывают этапы работы с запчастями и грузом.",
+        "wh_note": "Фото склада, упаковки и отгрузки — реальные, с наших поставок.",
         "gal_h": "Фото поставок и склада",
         "gal_p": "Реальные фотографии запчастей, упаковки и отгрузки.",
-        "gal1": "Аккумулятор в фирменной упаковке",
+        "gal1": "Аккумулятор в упаковке",
         "gal2": "Форсунки топливной системы",
         "gal3": "Осушитель воздуха с крепежом"
       },
       "routes": {
         "routes_h": "Маршруты доставки",
-        "routes_p": "Отправляем из Гуанчжоу. Срок и стоимость рассчитываем по списку, весу, объёму и маршруту — назовём их в ответе на заявку.",
+        "routes_p": "Отправляем из Гуанчжоу. Срок и стоимость рассчитываем по списку, весу, объёму и маршруту — назовём их в ответе на заявку. Другие маршруты обсудим по заявке.",
         "route_from": "Гуанчжоу",
         "route_time": "Срок",
         "route_note": "Точный срок и стоимость подтвердим после проверки списка и веса груза.",
@@ -316,8 +316,8 @@
         "hero_b2": "WhatsAppda yozish",
         "stat1": "6–18 m",
         "stat1t": "asosiysi — 8 va 12 m",
-        "stat2": "4 davlat",
-        "stat2t": "O‘zbekiston, Tojikiston, Qozog‘iston, Rossiya",
+        "stat2": "VIN bo‘yicha",
+        "stat2t": "detal raqami bo‘yicha tekshiruv",
         "stat3": "SWIFT",
         "stat3t": "shartnoma asosida ishlaymiz"
       },
@@ -407,7 +407,7 @@
       },
       "cities": {
         "cities_h": "Yetkazib berish shaharlari",
-        "cities_p": "Toshkent, Dushanbe, Olmaota, Ostona va Moskvaga yetkazamiz.",
+        "cities_p": "Asosiy yetkazib berish shaharlari — Toshkent, Dushanbe, Olmaota, Ostona va Moskva. Boshqa shahar va davlatlarga yetkazishni arizangiz bo‘yicha kelishamiz.",
         "uz": "O‘zbekiston",
         "tj": "Tojikiston",
         "kz": "Qozog‘iston",
@@ -441,7 +441,7 @@
         "s6t": "Bojxona hujjatlari",
         "s6p": "Bojxona rasmiylashtiruvi uchun kerakli hujjatlarni beramiz.",
         "s7t": "Yetkazish shahrida qabul qilish",
-        "s7p": "Yuk Toshkent, Dushanbe, Olmaota, Ostona yoki Moskvaga yetib keladi."
+        "s7p": "Yuk yetkazib berish shahringizga yetib keladi."
       },
       "faq": {
         "faq_h": "Ko‘p beriladigan savollar",
@@ -454,7 +454,7 @@
         "q4": "Qanday to‘lash mumkin?",
         "a4": "Shartnoma asosida ishlaymiz va SWIFT orqali to‘lov qabul qilamiz. Bojxona hujjatlarini beramiz.",
         "q5": "Qayerga yetkazasiz?",
-        "a5": "Toshkent, Dushanbe, Olmaota, Ostona va Moskva."
+        "a5": "Asosiy shaharlar — Toshkent, Dushanbe, Olmaota, Ostona va Moskva. Boshqa shahar va davlatlarni ariza bo‘yicha kelishamiz."
       },
       "form": {
         "form_h": "Ulgurji ariza",
@@ -500,13 +500,13 @@
         "wh_note": "Fotolar ehtiyot qismlar va yuk bilan ishlash bosqichlarini koʻrsatadi.",
         "gal_h": "Yetkazib berish va ombor fotolari",
         "gal_p": "Ehtiyot qismlar, qadoqlash va jo‘natishning haqiqiy fotolari.",
-        "gal1": "Akkumulyator firma qadog‘ida",
+        "gal1": "Qadoqdagi akkumulyator",
         "gal2": "Yoqilg‘i tizimi forsunkalari",
         "gal3": "Mahkamlagichlar bilan havo quritgich"
       },
       "routes": {
         "routes_h": "Yetkazib berish yoʻnalishlari",
-        "routes_p": "Guangzhoudan joʻnatamiz. Muddat va narxni roʻyxat, vazn, hajm va yoʻnalish boʻyicha hisoblaymiz — arizaga javobda aytamiz.",
+        "routes_p": "Guangzhoudan jo‘natamiz. Muddat va narxni ro‘yxat, vazn, hajm va yo‘nalish bo‘yicha hisoblaymiz — arizaga javobda aytamiz. Boshqa yo‘nalishlarni ariza bo‘yicha kelishamiz.",
         "route_from": "Guangzhou",
         "route_time": "Muddat",
         "route_note": "Aniq muddat va narxni roʻyxat va yuk vaznini tekshirgandan keyin tasdiqlaymiz.",
@@ -559,8 +559,8 @@
         "hero_b2": "WhatsApp-қа жазу",
         "stat1": "6–18 м",
         "stat1t": "негізгісі — 8 және 12 м",
-        "stat2": "4 ел",
-        "stat2t": "Өзбекстан, Тәжікстан, Қазақстан, Ресей",
+        "stat2": "VIN бойынша",
+        "stat2t": "бөлшек нөмірі бойынша тексеру",
         "stat3": "SWIFT",
         "stat3t": "шарт бойынша жұмыс"
       },
@@ -650,7 +650,7 @@
       },
       "cities": {
         "cities_h": "Жеткізу қалалары",
-        "cities_p": "Ташкент, Душанбе, Алматы, Астана және Мәскеуге жеткіземіз.",
+        "cities_p": "Негізгі жеткізу қалалары — Ташкент, Душанбе, Алматы, Астана және Мәскеу. Басқа қалалар мен елдерге жеткізуді өтініміңіз бойынша келісеміз.",
         "uz": "Өзбекстан",
         "tj": "Тәжікстан",
         "kz": "Қазақстан",
@@ -684,7 +684,7 @@
         "s6t": "Кеден құжаттары",
         "s6p": "Кедендік рәсімдеуге қажет құжаттарды береміз.",
         "s7t": "Жеткізу қаласында алу",
-        "s7p": "Жүк Ташкентке, Душанбеге, Алматыға, Астанаға немесе Мәскеуге жетеді."
+        "s7p": "Жүк жеткізу қалаңызға жетеді."
       },
       "faq": {
         "faq_h": "Жиі сұрақтар",
@@ -697,7 +697,7 @@
         "q4": "Қалай төлеуге болады?",
         "a4": "Шарт бойынша жұмыс істейміз және SWIFT арқылы төлем қабылдаймыз. Кеден құжаттарын береміз.",
         "q5": "Қайда жеткізесіздер?",
-        "a5": "Ташкент, Душанбе, Алматы, Астана және Мәскеу."
+        "a5": "Негізгі қалалар — Ташкент, Душанбе, Алматы, Астана және Мәскеу. Басқа қалалар мен елдерді өтінім бойынша келісеміз."
       },
       "form": {
         "form_h": "Көтерме өтінім",
@@ -743,13 +743,13 @@
         "wh_note": "Фотосуреттер қосалқы бөлшектермен және жүкпен жұмыс кезеңдерін көрсетеді.",
         "gal_h": "Жеткізу және қойма фотосуреттері",
         "gal_p": "Қосалқы бөлшектер, қаптама және жөнелтудің нақты фотосуреттері.",
-        "gal1": "Аккумулятор фирмалық қаптамада",
+        "gal1": "Қаптамадағы аккумулятор",
         "gal2": "Отын жүйесінің форсункалары",
         "gal3": "Бекіткіштерімен ауа кептіргіш"
       },
       "routes": {
         "routes_h": "Жеткізу бағыттары",
-        "routes_p": "Гуанчжоудан жібереміз. Мерзім мен құнды тізім, салмақ, көлем және бағыт бойынша есептейміз — өтінімге жауапта айтамыз.",
+        "routes_p": "Гуанчжоудан жібереміз. Мерзім мен құнды тізім, салмақ, көлем және бағыт бойынша есептейміз — өтінімге жауапта айтамыз. Басқа бағыттарды өтінім бойынша келісеміз.",
         "route_from": "Гуанчжоу",
         "route_time": "Мерзім",
         "route_note": "Нақты мерзім мен құнды тізім мен жүк салмағын тексергеннен кейін растаймыз.",
@@ -802,8 +802,8 @@
         "hero_b2": "Дар WhatsApp навиштан",
         "stat1": "6–18 м",
         "stat1t": "асосӣ — 8 ва 12 м",
-        "stat2": "4 кишвар",
-        "stat2t": "Ӯзбекистон, Тоҷикистон, Қазоқистон, Русия",
+        "stat2": "Аз рӯи VIN",
+        "stat2t": "санҷиш аз рӯи рақами қисм",
         "stat3": "SWIFT",
         "stat3t": "кор аз рӯйи шартнома"
       },
@@ -893,7 +893,7 @@
       },
       "cities": {
         "cities_h": "Шаҳрҳои расонидан",
-        "cities_p": "Ба Тошканд, Душанбе, Алмаато, Остона ва Маскав мерасонем.",
+        "cities_p": "Шаҳрҳои асосии расонидан — Тошканд, Душанбе, Алмаато, Остона ва Маскав. Расонидан ба шаҳрҳо ва кишварҳои дигарро аз рӯи дархости шумо мувофиқа мекунем.",
         "uz": "Ӯзбекистон",
         "tj": "Тоҷикистон",
         "kz": "Қазоқистон",
@@ -927,7 +927,7 @@
         "s6t": "Ҳуҷҷатҳои гумрукӣ",
         "s6p": "Ҳуҷҷатҳои барои барасмиятдарории гумрукӣ заруриро медиҳем.",
         "s7t": "Қабул дар шаҳри расонидан",
-        "s7p": "Бор ба Тошканд, Душанбе, Алмаато, Остона ё Москва мерасад."
+        "s7p": "Бор ба шаҳри расонидани шумо мерасад."
       },
       "faq": {
         "faq_h": "Саволҳои маъмул",
@@ -940,7 +940,7 @@
         "q4": "Чӣ тавр пардохт кардан мумкин аст?",
         "a4": "Аз рӯйи шартнома кор мекунем ва пардохти SWIFT-ро қабул мекунем. Ҳуҷҷатҳои гумрукиро медиҳем.",
         "q5": "Ба куҷо мерасонед?",
-        "a5": "Тошканд, Душанбе, Алмаато, Остона ва Маскав."
+        "a5": "Шаҳрҳои асосӣ — Тошканд, Душанбе, Алмаато, Остона ва Маскав. Шаҳрҳо ва кишварҳои дигарро аз рӯи дархост мувофиқа мекунем."
       },
       "form": {
         "form_h": "Дархости яклухт",
@@ -986,13 +986,13 @@
         "wh_note": "Аксҳо марҳилаҳои кор бо қисмҳои эҳтиётӣ ва борро нишон медиҳанд.",
         "gal_h": "Аксҳои таъминот ва анбор",
         "gal_p": "Аксҳои воқеии қисмҳо, бастабандӣ ва фиристодан.",
-        "gal1": "Аккумулятор дар бастабандии фирмавӣ",
+        "gal1": "Аккумулятор дар бастабандӣ",
         "gal2": "Форсункаҳои системаи сӯзишворӣ",
         "gal3": "Хушккунаки ҳаво бо маҳкамкунакҳо"
       },
       "routes": {
         "routes_h": "Масирҳои расонидан",
-        "routes_p": "Аз Гуанчжоу мефиристем. Мӯҳлат ва арзишро аз рӯи рӯйхат, вазн, ҳаҷм ва масир ҳисоб мекунем — дар ҷавоби дархост мегӯем.",
+        "routes_p": "Аз Гуанчжоу мефиристем. Мӯҳлат ва арзишро аз рӯи рӯйхат, вазн, ҳаҷм ва масир ҳисоб мекунем — дар ҷавоби дархост мегӯем. Масирҳои дигарро аз рӯи дархост мувофиқа мекунем.",
         "route_from": "Гуанчжоу",
         "route_time": "Мӯҳлат",
         "route_note": "Мӯҳлат ва арзиши дақиқро пас аз санҷидани рӯйхат ва вазни бор тасдиқ мекунем.",
@@ -1045,8 +1045,8 @@
         "hero_b2": "Message on WhatsApp",
         "stat1": "6–18 m",
         "stat1t": "main sizes: 8 and 12 m",
-        "stat2": "4 countries",
-        "stat2t": "Uzbekistan, Tajikistan, Kazakhstan, Russia",
+        "stat2": "By VIN",
+        "stat2t": "part-number check",
         "stat3": "SWIFT",
         "stat3t": "work under contract"
       },
@@ -1136,7 +1136,7 @@
       },
       "cities": {
         "cities_h": "Delivery cities",
-        "cities_p": "We deliver to Tashkent, Dushanbe, Almaty, Astana and Moscow.",
+        "cities_p": "Our main delivery cities are Tashkent, Dushanbe, Almaty, Astana and Moscow. Delivery to other cities and countries can be discussed with your inquiry.",
         "uz": "Uzbekistan",
         "tj": "Tajikistan",
         "kz": "Kazakhstan",
@@ -1170,7 +1170,7 @@
         "s6t": "Customs documents",
         "s6p": "We provide the documents needed for customs clearance.",
         "s7t": "Delivery in your city",
-        "s7p": "The cargo arrives in Tashkent, Dushanbe, Almaty, Astana or Moscow."
+        "s7p": "The cargo arrives in your delivery city."
       },
       "faq": {
         "faq_h": "Frequently asked questions",
@@ -1183,7 +1183,7 @@
         "q4": "How can I pay?",
         "a4": "We work under contract and accept SWIFT payment. Customs documents are provided.",
         "q5": "Where do you deliver?",
-        "a5": "Tashkent, Dushanbe, Almaty, Astana and Moscow."
+        "a5": "Main cities: Tashkent, Dushanbe, Almaty, Astana and Moscow. Other cities and countries can be discussed with your inquiry."
       },
       "form": {
         "form_h": "Wholesale inquiry",
@@ -1229,13 +1229,13 @@
         "wh_note": "The photos show the stages of working with parts and cargo.",
         "gal_h": "Supply and warehouse photos",
         "gal_p": "Real photos of parts, packing and shipping.",
-        "gal1": "Battery in branded packaging",
+        "gal1": "Battery in its packaging",
         "gal2": "Fuel system injectors",
         "gal3": "Air dryer with fittings"
       },
       "routes": {
         "routes_h": "Delivery routes",
-        "routes_p": "We ship from Guangzhou. Time and cost are calculated from the list, weight, volume and route — we will give them in reply to your inquiry.",
+        "routes_p": "We ship from Guangzhou. Time and cost are calculated from the list, weight, volume and route — we will give them in reply to your inquiry. Other routes can be discussed with your inquiry.",
         "route_from": "Guangzhou",
         "route_time": "Transit time",
         "route_note": "Exact time and cost will be confirmed after checking the list and cargo weight.",
@@ -1288,8 +1288,8 @@
         "hero_b2": "WhatsApp'tan yaz",
         "stat1": "6–18 m",
         "stat1t": "ana ölçüler: 8 ve 12 m",
-        "stat2": "4 ülke",
-        "stat2t": "Özbekistan, Tacikistan, Kazakistan, Rusya",
+        "stat2": "VIN ile",
+        "stat2t": "parça numarasıyla kontrol",
         "stat3": "SWIFT",
         "stat3t": "sözleşmeli çalışma"
       },
@@ -1379,7 +1379,7 @@
       },
       "cities": {
         "cities_h": "Teslimat şehirleri",
-        "cities_p": "Taşkent, Duşanbe, Almatı, Astana ve Moskova'ya teslimat yapıyoruz.",
+        "cities_p": "Başlıca teslimat şehirlerimiz Taşkent, Duşanbe, Almatı, Astana ve Moskova. Diğer şehir ve ülkelere teslimatı talebinizle görüşebiliriz.",
         "uz": "Özbekistan",
         "tj": "Tacikistan",
         "kz": "Kazakistan",
@@ -1413,7 +1413,7 @@
         "s6t": "Gümrük belgeleri",
         "s6p": "Gümrük işlemleri için gerekli belgeleri sağlarız.",
         "s7t": "Teslimat şehrinde teslim alma",
-        "s7p": "Yük Taşkent, Duşanbe, Almatı, Astana veya Moskova'ya ulaşır."
+        "s7p": "Yük teslimat şehrinize ulaşır."
       },
       "faq": {
         "faq_h": "Sık sorulan sorular",
@@ -1426,7 +1426,7 @@
         "q4": "Nasıl ödeme yapabilirim?",
         "a4": "Sözleşmeli çalışıyoruz ve SWIFT ödemesi kabul ediyoruz. Gümrük belgeleri sağlanır.",
         "q5": "Nereye teslimat yapıyorsunuz?",
-        "a5": "Taşkent, Duşanbe, Almatı, Astana ve Moskova."
+        "a5": "Başlıca şehirler: Taşkent, Duşanbe, Almatı, Astana ve Moskova. Diğer şehir ve ülkeleri talebinizle görüşebiliriz."
       },
       "form": {
         "form_h": "Toptan talep",
@@ -1472,13 +1472,13 @@
         "wh_note": "Fotoğraflar parça ve yükle çalışma aşamalarını gösterir.",
         "gal_h": "Sevkiyat ve depo fotoğrafları",
         "gal_p": "Parçaların, paketlemenin ve sevkiyatın gerçek fotoğrafları.",
-        "gal1": "Markalı ambalajında akü",
+        "gal1": "Ambalajında akü",
         "gal2": "Yakıt sistemi enjektörleri",
         "gal3": "Bağlantı parçalarıyla hava kurutucu"
       },
       "routes": {
         "routes_h": "Teslimat rotaları",
-        "routes_p": "Guangzhou'dan gönderiyoruz. Süre ve maliyet liste, ağırlık, hacim ve rotaya göre hesaplanır — talebinize cevapta bildiririz.",
+        "routes_p": "Guangzhou'dan gönderiyoruz. Süre ve maliyet liste, ağırlık, hacim ve rotaya göre hesaplanır — talebinize cevapta bildiririz. Diğer rotaları talebinizle görüşebiliriz.",
         "route_from": "Guangzhou",
         "route_time": "Süre",
         "route_note": "Kesin süre ve maliyet, liste ve yük ağırlığı kontrol edildikten sonra onaylanır.",
