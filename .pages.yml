@@ -32,6 +32,7 @@ content:
     fields:
     - name: bus
       label: Марки автобусов
+      description: 'Jinlong — кнопка семейства: King Long, Golden Dragon и Higer раскрываются внутри неё (тексты семейства — в разделе автобусов каждого языка).'
       type: string
       list: true
     - name: cars
@@ -242,6 +243,21 @@ content:
         - name: akia_note
           label: 'AKIA Avesto: модели'
           type: text
+        - name: jinlong_family
+          label: 'Jinlong: подпись кнопки семейства'
+          type: string
+        - name: jinlong_note
+          label: 'Jinlong: пояснение про семейство (King Long / Golden Dragon / Higer)'
+          type: text
+        - name: jinlong_kinglong
+          label: 'Jinlong: строка King Long'
+          type: string
+        - name: jinlong_golden
+          label: 'Jinlong: строка Golden Dragon'
+          type: string
+        - name: jinlong_higer
+          label: 'Jinlong: строка Higer'
+          type: string
       - name: parts
         label: Категории запчастей
         type: object
@@ -877,6 +893,21 @@ content:
         - name: akia_note
           label: 'AKIA Avesto: модели'
           type: text
+        - name: jinlong_family
+          label: 'Jinlong: подпись кнопки семейства'
+          type: string
+        - name: jinlong_note
+          label: 'Jinlong: пояснение про семейство (King Long / Golden Dragon / Higer)'
+          type: text
+        - name: jinlong_kinglong
+          label: 'Jinlong: строка King Long'
+          type: string
+        - name: jinlong_golden
+          label: 'Jinlong: строка Golden Dragon'
+          type: string
+        - name: jinlong_higer
+          label: 'Jinlong: строка Higer'
+          type: string
       - name: parts
         label: Категории запчастей
         type: object
@@ -1512,6 +1543,21 @@ content:
         - name: akia_note
           label: 'AKIA Avesto: модели'
           type: text
+        - name: jinlong_family
+          label: 'Jinlong: подпись кнопки семейства'
+          type: string
+        - name: jinlong_note
+          label: 'Jinlong: пояснение про семейство (King Long / Golden Dragon / Higer)'
+          type: text
+        - name: jinlong_kinglong
+          label: 'Jinlong: строка King Long'
+          type: string
+        - name: jinlong_golden
+          label: 'Jinlong: строка Golden Dragon'
+          type: string
+        - name: jinlong_higer
+          label: 'Jinlong: строка Higer'
+          type: string
       - name: parts
         label: Категории запчастей
         type: object
@@ -2147,6 +2193,21 @@ content:
         - name: akia_note
           label: 'AKIA Avesto: модели'
           type: text
+        - name: jinlong_family
+          label: 'Jinlong: подпись кнопки семейства'
+          type: string
+        - name: jinlong_note
+          label: 'Jinlong: пояснение про семейство (King Long / Golden Dragon / Higer)'
+          type: text
+        - name: jinlong_kinglong
+          label: 'Jinlong: строка King Long'
+          type: string
+        - name: jinlong_golden
+          label: 'Jinlong: строка Golden Dragon'
+          type: string
+        - name: jinlong_higer
+          label: 'Jinlong: строка Higer'
+          type: string
       - name: parts
         label: Категории запчастей
         type: object
@@ -2782,6 +2843,21 @@ content:
         - name: akia_note
           label: 'AKIA Avesto: модели'
           type: text
+        - name: jinlong_family
+          label: 'Jinlong: подпись кнопки семейства'
+          type: string
+        - name: jinlong_note
+          label: 'Jinlong: пояснение про семейство (King Long / Golden Dragon / Higer)'
+          type: text
+        - name: jinlong_kinglong
+          label: 'Jinlong: строка King Long'
+          type: string
+        - name: jinlong_golden
+          label: 'Jinlong: строка Golden Dragon'
+          type: string
+        - name: jinlong_higer
+          label: 'Jinlong: строка Higer'
+          type: string
       - name: parts
         label: Категории запчастей
         type: object
@@ -3417,6 +3493,21 @@ content:
         - name: akia_note
           label: 'AKIA Avesto: модели'
           type: text
+        - name: jinlong_family
+          label: 'Jinlong: подпись кнопки семейства'
+          type: string
+        - name: jinlong_note
+          label: 'Jinlong: пояснение про семейство (King Long / Golden Dragon / Higer)'
+          type: text
+        - name: jinlong_kinglong
+          label: 'Jinlong: строка King Long'
+          type: string
+        - name: jinlong_golden
+          label: 'Jinlong: строка Golden Dragon'
+          type: string
+        - name: jinlong_higer
+          label: 'Jinlong: строка Higer'
+          type: string
       - name: parts
         label: Категории запчастей
         type: object
