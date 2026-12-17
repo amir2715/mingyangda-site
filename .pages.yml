@@ -86,6 +86,16 @@ content:
                   - { name: purpose, label: "Назначение", type: string }
                   - { name: len8, label: "8 метров", type: string }
                   - { name: len12, label: "12 метров", type: string }
+                  - { name: len6_7, label: "6–7 метров (миди)", type: string }
+                  - { name: len9_10, label: "9–10 метров", type: string }
+                  - { name: len11, label: "11 метров", type: string }
+                  - { name: len13_14, label: "13–14 метров", type: string }
+                  - { name: len18, label: "18 метров (сочленённый)", type: string }
+                  - { name: sz_midi_d, label: "Карточка 6–7 м: описание", type: string }
+                  - { name: sz8_d, label: "Карточка 8 м: описание", type: string }
+                  - { name: sz12_d, label: "Карточка 12 м: описание", type: string }
+                  - { name: sz13_d, label: "Карточка 13–14 м: описание", type: string }
+                  - { name: sz18_d, label: "Карточка 18 м: описание", type: string }
                   - { name: len_other, label: "Другая длина", type: string }
                   - { name: electric, label: "Электрический", type: string }
                   - { name: diesel, label: "Дизель", type: string }
@@ -261,6 +271,16 @@ content:
                   - { name: purpose, label: "Назначение", type: string }
                   - { name: len8, label: "8 метров", type: string }
                   - { name: len12, label: "12 метров", type: string }
+                  - { name: len6_7, label: "6–7 метров (миди)", type: string }
+                  - { name: len9_10, label: "9–10 метров", type: string }
+                  - { name: len11, label: "11 метров", type: string }
+                  - { name: len13_14, label: "13–14 метров", type: string }
+                  - { name: len18, label: "18 метров (сочленённый)", type: string }
+                  - { name: sz_midi_d, label: "Карточка 6–7 м: описание", type: string }
+                  - { name: sz8_d, label: "Карточка 8 м: описание", type: string }
+                  - { name: sz12_d, label: "Карточка 12 м: описание", type: string }
+                  - { name: sz13_d, label: "Карточка 13–14 м: описание", type: string }
+                  - { name: sz18_d, label: "Карточка 18 м: описание", type: string }
                   - { name: len_other, label: "Другая длина", type: string }
                   - { name: electric, label: "Электрический", type: string }
                   - { name: diesel, label: "Дизель", type: string }
@@ -436,6 +456,16 @@ content:
                   - { name: purpose, label: "Назначение", type: string }
                   - { name: len8, label: "8 метров", type: string }
                   - { name: len12, label: "12 метров", type: string }
+                  - { name: len6_7, label: "6–7 метров (миди)", type: string }
+                  - { name: len9_10, label: "9–10 метров", type: string }
+                  - { name: len11, label: "11 метров", type: string }
+                  - { name: len13_14, label: "13–14 метров", type: string }
+                  - { name: len18, label: "18 метров (сочленённый)", type: string }
+                  - { name: sz_midi_d, label: "Карточка 6–7 м: описание", type: string }
+                  - { name: sz8_d, label: "Карточка 8 м: описание", type: string }
+                  - { name: sz12_d, label: "Карточка 12 м: описание", type: string }
+                  - { name: sz13_d, label: "Карточка 13–14 м: описание", type: string }
+                  - { name: sz18_d, label: "Карточка 18 м: описание", type: string }
                   - { name: len_other, label: "Другая длина", type: string }
                   - { name: electric, label: "Электрический", type: string }
                   - { name: diesel, label: "Дизель", type: string }
@@ -611,6 +641,16 @@ content:
                   - { name: purpose, label: "Назначение", type: string }
                   - { name: len8, label: "8 метров", type: string }
                   - { name: len12, label: "12 метров", type: string }
+                  - { name: len6_7, label: "6–7 метров (миди)", type: string }
+                  - { name: len9_10, label: "9–10 метров", type: string }
+                  - { name: len11, label: "11 метров", type: string }
+                  - { name: len13_14, label: "13–14 метров", type: string }
+                  - { name: len18, label: "18 метров (сочленённый)", type: string }
+                  - { name: sz_midi_d, label: "Карточка 6–7 м: описание", type: string }
+                  - { name: sz8_d, label: "Карточка 8 м: описание", type: string }
+                  - { name: sz12_d, label: "Карточка 12 м: описание", type: string }
+                  - { name: sz13_d, label: "Карточка 13–14 м: описание", type: string }
+                  - { name: sz18_d, label: "Карточка 18 м: описание", type: string }
                   - { name: len_other, label: "Другая длина", type: string }
                   - { name: electric, label: "Электрический", type: string }
                   - { name: diesel, label: "Дизель", type: string }
@@ -786,6 +826,16 @@ content:
                   - { name: purpose, label: "Назначение", type: string }
                   - { name: len8, label: "8 метров", type: string }
                   - { name: len12, label: "12 метров", type: string }
+                  - { name: len6_7, label: "6–7 метров (миди)", type: string }
+                  - { name: len9_10, label: "9–10 метров", type: string }
+                  - { name: len11, label: "11 метров", type: string }
+                  - { name: len13_14, label: "13–14 метров", type: string }
+                  - { name: len18, label: "18 метров (сочленённый)", type: string }
+                  - { name: sz_midi_d, label: "Карточка 6–7 м: описание", type: string }
+                  - { name: sz8_d, label: "Карточка 8 м: описание", type: string }
+                  - { name: sz12_d, label: "Карточка 12 м: описание", type: string }
+                  - { name: sz13_d, label: "Карточка 13–14 м: описание", type: string }
+                  - { name: sz18_d, label: "Карточка 18 м: описание", type: string }
                   - { name: len_other, label: "Другая длина", type: string }
                   - { name: electric, label: "Электрический", type: string }
                   - { name: diesel, label: "Дизель", type: string }
@@ -961,6 +1011,16 @@ content:
                   - { name: purpose, label: "Назначение", type: string }
                   - { name: len8, label: "8 метров", type: string }
                   - { name: len12, label: "12 метров", type: string }
+                  - { name: len6_7, label: "6–7 метров (миди)", type: string }
+                  - { name: len9_10, label: "9–10 метров", type: string }
+                  - { name: len11, label: "11 метров", type: string }
+                  - { name: len13_14, label: "13–14 метров", type: string }
+                  - { name: len18, label: "18 метров (сочленённый)", type: string }
+                  - { name: sz_midi_d, label: "Карточка 6–7 м: описание", type: string }
+                  - { name: sz8_d, label: "Карточка 8 м: описание", type: string }
+                  - { name: sz12_d, label: "Карточка 12 м: описание", type: string }
+                  - { name: sz13_d, label: "Карточка 13–14 м: описание", type: string }
+                  - { name: sz18_d, label: "Карточка 18 м: описание", type: string }
                   - { name: len_other, label: "Другая длина", type: string }
                   - { name: electric, label: "Электрический", type: string }
                   - { name: diesel, label: "Дизель", type: string }

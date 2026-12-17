@@ -56,7 +56,7 @@
         "contacts": "Контакты"
       },
       "nav": {
-        "nav_bus": "Автобусы 8 и 12 м",
+        "nav_bus": "Автобусы 6–18 м",
         "nav_parts": "Категории",
         "nav_cars": "Легковые",
         "nav_wholesale": "Оптовикам",
@@ -68,11 +68,11 @@
       "hero": {
         "hero_k": "Только для оптовиков · розница не принимается",
         "hero_h": "Запчасти для автобусов из Китая — только для оптовиков",
-        "hero_p": "Пассажирские автобусы 8 и 12 метров: городские, междугородние, международные и туристические. Электрические, дизельные, газовые и гибридные. Цены и сроки назовём в ответе на вашу заявку.",
+        "hero_p": "Главное направление — пассажирские автобусы 8 и 12 метров, также 6–7, 9–10, 11, 13–14 и 18-метровые сочленённые: городские, междугородние, международные и туристические. Электрические, дизельные, газовые и гибридные. Цены и сроки назовём в ответе на вашу заявку.",
         "hero_b1": "Запросить цену по списку",
         "hero_b2": "Написать в WhatsApp",
-        "stat1": "8 и 12 м",
-        "stat1t": "пассажирские автобусы",
+        "stat1": "6–18 м",
+        "stat1t": "главное — 8 и 12 м",
         "stat2": "4 страны",
         "stat2t": "Узбекистан, Таджикистан, Казахстан, Россия",
         "stat3": "SWIFT",
@@ -80,7 +80,7 @@
       },
       "buses": {
         "bus_h": "Автобусы — главное направление",
-        "bus_p": "Подбираем запчасти по марке, модели, VIN и списку позиций для автобусных парков, перевозчиков, магазинов запчастей и СТО.",
+        "bus_p": "Главное — автобусы 8 и 12 метров, также работаем с размерами 6–7, 9–10, 11, 13–14 и 18 метров (сочленённые). Подбираем запчасти по марке, модели, VIN и списку позиций для автобусных парков, перевозчиков, магазинов запчастей и СТО.",
         "length": "Длина",
         "drive": "Привод",
         "purpose": "Назначение",
@@ -95,7 +95,17 @@
         "intercity": "Междугородний",
         "international": "Международный",
         "tourist": "Туристический",
-        "brands": "Марки автобусов"
+        "brands": "Марки автобусов",
+        "len6_7": "6–7 метров (миди)",
+        "len9_10": "9–10 метров",
+        "len11": "11 метров",
+        "len13_14": "13–14 метров",
+        "len18": "18 метров (сочленённый)",
+        "sz_midi_d": "Миди-автобусы для города и пригорода",
+        "sz8_d": "Главный размер: городские и пригородные",
+        "sz12_d": "Главный размер: междугородние и туристические",
+        "sz13_d": "Большая вместимость, дальние маршруты",
+        "sz18_d": "Сочленённые городские автобусы и BRT"
       },
       "parts": {
         "parts_h": "Категории запчастей",
@@ -205,7 +215,7 @@
         "contacts": "Aloqalar"
       },
       "nav": {
-        "nav_bus": "8 va 12 m avtobuslar",
+        "nav_bus": "6–18 m avtobuslar",
         "nav_parts": "Kategoriyalar",
         "nav_cars": "Yengil avtomobillar",
         "nav_wholesale": "Ulgurji xaridorlarga",
@@ -217,11 +227,11 @@
       "hero": {
         "hero_k": "Faqat ulgurji xaridorlar uchun · chakana savdo yo‘q",
         "hero_h": "Xitoydan avtobuslar uchun ehtiyot qismlar — faqat ulgurji",
-        "hero_p": "8 va 12 metrlik yo‘lovchi avtobuslari: shahar, shaharlararo, xalqaro va turistik. Elektr, dizel, gaz va gibrid. Narx va muddatlarni arizangizga javobda aytamiz.",
+        "hero_p": "Asosiy yo‘nalish — 8 va 12 metrlik yo‘lovchi avtobuslari, shuningdek 6–7, 9–10, 11, 13–14 va 18 metrlik bo‘g‘inli avtobuslar: shahar, shaharlararo, xalqaro va turistik. Elektr, dizel, gaz va gibrid. Narx va muddatlarni arizangizga javobda aytamiz.",
         "hero_b1": "Ro‘yxat bo‘yicha narx so‘rash",
         "hero_b2": "WhatsAppda yozish",
-        "stat1": "8 va 12 m",
-        "stat1t": "yo‘lovchi avtobuslari",
+        "stat1": "6–18 m",
+        "stat1t": "asosiysi — 8 va 12 m",
         "stat2": "4 davlat",
         "stat2t": "O‘zbekiston, Tojikiston, Qozog‘iston, Rossiya",
         "stat3": "SWIFT",
@@ -229,7 +239,7 @@
       },
       "buses": {
         "bus_h": "Avtobuslar — asosiy yo‘nalish",
-        "bus_p": "Ehtiyot qismlarni marka, model, VIN va pozitsiyalar ro‘yxati bo‘yicha avtobus parklari, tashuvchilar, ehtiyot qism do‘konlari va servislar uchun tanlaymiz.",
+        "bus_p": "Asosiysi — 8 va 12 metrlik avtobuslar, shuningdek 6–7, 9–10, 11, 13–14 va 18 metrlik (bo‘g‘inli) o‘lchamlar bilan ishlaymiz. Ehtiyot qismlarni marka, model, VIN va pozitsiyalar ro‘yxati bo‘yicha avtobus parklari, tashuvchilar, ehtiyot qism do‘konlari va servislar uchun tanlaymiz.",
         "length": "Uzunligi",
         "drive": "Yuritma",
         "purpose": "Maqsadi",
@@ -244,7 +254,17 @@
         "intercity": "Shaharlararo",
         "international": "Xalqaro",
         "tourist": "Turistik",
-        "brands": "Avtobus markalari"
+        "brands": "Avtobus markalari",
+        "len6_7": "6–7 metr (midi)",
+        "len9_10": "9–10 metr",
+        "len11": "11 metr",
+        "len13_14": "13–14 metr",
+        "len18": "18 metr (bo‘g‘inli)",
+        "sz_midi_d": "Shahar va shahar atrofi uchun midi avtobuslar",
+        "sz8_d": "Asosiy o‘lcham: shahar va shahar atrofi",
+        "sz12_d": "Asosiy o‘lcham: shaharlararo va turistik",
+        "sz13_d": "Katta sig‘im, uzoq marshrutlar",
+        "sz18_d": "Bo‘g‘inli shahar avtobuslari va BRT"
       },
       "parts": {
         "parts_h": "Ehtiyot qismlar kategoriyalari",
@@ -354,7 +374,7 @@
         "contacts": "Байланыстар"
       },
       "nav": {
-        "nav_bus": "8 және 12 м автобустар",
+        "nav_bus": "6–18 м автобустар",
         "nav_parts": "Санаттар",
         "nav_cars": "Жеңіл көліктер",
         "nav_wholesale": "Көтерме сатып алушыларға",
@@ -366,11 +386,11 @@
       "hero": {
         "hero_k": "Тек көтерме сатып алушыларға · бөлшек сауда жоқ",
         "hero_h": "Қытайдан автобустарға қосалқы бөлшектер — тек көтерме",
-        "hero_p": "8 және 12 метрлік жолаушы автобустары: қалалық, қалааралық, халықаралық және туристік. Электр, дизель, газ және гибрид. Баға мен мерзімді өтініміңізге жауапта айтамыз.",
+        "hero_p": "Негізгі бағыт — 8 және 12 метрлік жолаушы автобустары, сондай-ақ 6–7, 9–10, 11, 13–14 және 18 метрлік буынды автобустар: қалалық, қалааралық, халықаралық және туристік. Электр, дизель, газ және гибрид. Баға мен мерзімді өтініміңізге жауапта айтамыз.",
         "hero_b1": "Тізім бойынша баға сұрау",
         "hero_b2": "WhatsApp-қа жазу",
-        "stat1": "8 және 12 м",
-        "stat1t": "жолаушы автобустары",
+        "stat1": "6–18 м",
+        "stat1t": "негізгісі — 8 және 12 м",
         "stat2": "4 ел",
         "stat2t": "Өзбекстан, Тәжікстан, Қазақстан, Ресей",
         "stat3": "SWIFT",
@@ -378,7 +398,7 @@
       },
       "buses": {
         "bus_h": "Автобустар — негізгі бағыт",
-        "bus_p": "Қосалқы бөлшектерді марка, модель, VIN және позициялар тізімі бойынша автобус парктері, тасымалдаушылар, бөлшек дүкендері мен сервистер үшін іріктейміз.",
+        "bus_p": "Негізгісі — 8 және 12 метрлік автобустар, сондай-ақ 6–7, 9–10, 11, 13–14 және 18 метрлік (буынды) өлшемдермен жұмыс істейміз. Қосалқы бөлшектерді марка, модель, VIN және позициялар тізімі бойынша автобус парктері, тасымалдаушылар, бөлшек дүкендері мен сервистер үшін іріктейміз.",
         "length": "Ұзындығы",
         "drive": "Жетек",
         "purpose": "Мақсаты",
@@ -393,7 +413,17 @@
         "intercity": "Қалааралық",
         "international": "Халықаралық",
         "tourist": "Туристік",
-        "brands": "Автобус маркалары"
+        "brands": "Автобус маркалары",
+        "len6_7": "6–7 метр (миди)",
+        "len9_10": "9–10 метр",
+        "len11": "11 метр",
+        "len13_14": "13–14 метр",
+        "len18": "18 метр (буынды)",
+        "sz_midi_d": "Қала мен қала маңына арналған миди автобустар",
+        "sz8_d": "Негізгі өлшем: қалалық және қала маңы",
+        "sz12_d": "Негізгі өлшем: қалааралық және туристік",
+        "sz13_d": "Сыйымдылығы үлкен, алыс бағыттар",
+        "sz18_d": "Буынды қала автобустары және BRT"
       },
       "parts": {
         "parts_h": "Қосалқы бөлшектер санаттары",
@@ -503,7 +533,7 @@
         "contacts": "Алоқаҳо"
       },
       "nav": {
-        "nav_bus": "Автобусҳои 8 ва 12 м",
+        "nav_bus": "Автобусҳои 6–18 м",
         "nav_parts": "Категорияҳо",
         "nav_cars": "Автомобилҳои сабук",
         "nav_wholesale": "Барои харидорони яклухт",
@@ -515,11 +545,11 @@
       "hero": {
         "hero_k": "Танҳо барои харидорони яклухт · чакана қабул намешавад",
         "hero_h": "Қисмҳои эҳтиётӣ барои автобусҳо аз Чин — танҳо яклухт",
-        "hero_p": "Автобусҳои мусофирбари 8 ва 12 метрӣ: шаҳрӣ, байнишаҳрӣ, байналмилалӣ ва сайёҳӣ. Барқӣ, дизелӣ, газӣ ва гибридӣ. Нарх ва мӯҳлатро дар ҷавоби дархости шумо мегӯем.",
+        "hero_p": "Самти асосӣ — автобусҳои мусофирбари 8 ва 12 метрӣ, инчунин автобусҳои 6–7, 9–10, 11, 13–14 ва 18 метрии буғумдор: шаҳрӣ, байнишаҳрӣ, байналмилалӣ ва сайёҳӣ. Барқӣ, дизелӣ, газӣ ва гибридӣ. Нарх ва мӯҳлатро дар ҷавоби дархости шумо мегӯем.",
         "hero_b1": "Нархро аз рӯйи рӯйхат пурсидан",
         "hero_b2": "Дар WhatsApp навиштан",
-        "stat1": "8 ва 12 м",
-        "stat1t": "автобусҳои мусофирбар",
+        "stat1": "6–18 м",
+        "stat1t": "асосӣ — 8 ва 12 м",
         "stat2": "4 кишвар",
         "stat2t": "Ӯзбекистон, Тоҷикистон, Қазоқистон, Русия",
         "stat3": "SWIFT",
@@ -527,7 +557,7 @@
       },
       "buses": {
         "bus_h": "Автобусҳо — самти асосӣ",
-        "bus_p": "Қисмҳои эҳтиётиро аз рӯйи марка, модел, VIN ва рӯйхати мавқеъҳо барои паркҳои автобус, нақлиётчиён, мағозаҳои қисмҳо ва сервисҳо интихоб мекунем.",
+        "bus_p": "Асосӣ — автобусҳои 8 ва 12 метрӣ, инчунин бо андозаҳои 6–7, 9–10, 11, 13–14 ва 18 метр (буғумдор) кор мекунем. Қисмҳои эҳтиётиро аз рӯйи марка, модел, VIN ва рӯйхати мавқеъҳо барои паркҳои автобус, нақлиётчиён, мағозаҳои қисмҳо ва сервисҳо интихоб мекунем.",
         "length": "Дарозӣ",
         "drive": "Ҳаракатдиҳанда",
         "purpose": "Мақсад",
@@ -542,7 +572,17 @@
         "intercity": "Байнишаҳрӣ",
         "international": "Байналмилалӣ",
         "tourist": "Сайёҳӣ",
-        "brands": "Маркаҳои автобус"
+        "brands": "Маркаҳои автобус",
+        "len6_7": "6–7 метр (миди)",
+        "len9_10": "9–10 метр",
+        "len11": "11 метр",
+        "len13_14": "13–14 метр",
+        "len18": "18 метр (буғумдор)",
+        "sz_midi_d": "Автобусҳои миди барои шаҳр ва атрофи шаҳр",
+        "sz8_d": "Андозаи асосӣ: шаҳрӣ ва атрофи шаҳр",
+        "sz12_d": "Андозаи асосӣ: байнишаҳрӣ ва сайёҳӣ",
+        "sz13_d": "Ғунҷоиши калон, масирҳои дур",
+        "sz18_d": "Автобусҳои шаҳрии буғумдор ва BRT"
       },
       "parts": {
         "parts_h": "Категорияҳои қисмҳои эҳтиётӣ",
@@ -652,7 +692,7 @@
         "contacts": "Contacts"
       },
       "nav": {
-        "nav_bus": "8 and 12 m buses",
+        "nav_bus": "6–18 m buses",
         "nav_parts": "Categories",
         "nav_cars": "Cars",
         "nav_wholesale": "Wholesale",
@@ -664,11 +704,11 @@
       "hero": {
         "hero_k": "Wholesale buyers only · no retail orders",
         "hero_h": "Bus parts from China — wholesale only",
-        "hero_p": "8 and 12 metre passenger buses: city, intercity, international and tourist. Electric, diesel, gas and hybrid. We will quote prices and lead times in reply to your inquiry.",
+        "hero_p": "Our main focus is 8 and 12 metre passenger buses, plus 6–7, 9–10, 11, 13–14 and 18 metre articulated buses: city, intercity, international and tourist. Electric, diesel, gas and hybrid. We will quote prices and lead times in reply to your inquiry.",
         "hero_b1": "Request a quote by list",
         "hero_b2": "Message on WhatsApp",
-        "stat1": "8 and 12 m",
-        "stat1t": "passenger buses",
+        "stat1": "6–18 m",
+        "stat1t": "main sizes: 8 and 12 m",
         "stat2": "4 countries",
         "stat2t": "Uzbekistan, Tajikistan, Kazakhstan, Russia",
         "stat3": "SWIFT",
@@ -676,7 +716,7 @@
       },
       "buses": {
         "bus_h": "Buses are our main focus",
-        "bus_p": "We source parts by brand, model, VIN and item list for bus fleets, carriers, parts shops and service stations.",
+        "bus_p": "Main sizes are 8 and 12 metres; we also cover 6–7, 9–10, 11, 13–14 and 18 metre (articulated) buses. We source parts by brand, model, VIN and item list for bus fleets, carriers, parts shops and service stations.",
         "length": "Length",
         "drive": "Drive",
         "purpose": "Use",
@@ -691,7 +731,17 @@
         "intercity": "Intercity",
         "international": "International",
         "tourist": "Tourist",
-        "brands": "Bus brands"
+        "brands": "Bus brands",
+        "len6_7": "6–7 metres (midi)",
+        "len9_10": "9–10 metres",
+        "len11": "11 metres",
+        "len13_14": "13–14 metres",
+        "len18": "18 metres (articulated)",
+        "sz_midi_d": "Midi buses for city and suburban routes",
+        "sz8_d": "Main size: city and suburban",
+        "sz12_d": "Main size: intercity and tourist",
+        "sz13_d": "High capacity, long-distance routes",
+        "sz18_d": "Articulated city buses and BRT"
       },
       "parts": {
         "parts_h": "Parts categories",
@@ -801,7 +851,7 @@
         "contacts": "İletişim"
       },
       "nav": {
-        "nav_bus": "8 ve 12 m otobüsler",
+        "nav_bus": "6–18 m otobüsler",
         "nav_parts": "Kategoriler",
         "nav_cars": "Otomobiller",
         "nav_wholesale": "Toptancılar",
@@ -813,11 +863,11 @@
       "hero": {
         "hero_k": "Yalnızca toptan alıcılar · perakende sipariş yok",
         "hero_h": "Çin'den otobüs yedek parçaları — yalnızca toptan",
-        "hero_p": "8 ve 12 metrelik yolcu otobüsleri: şehir içi, şehirler arası, uluslararası ve turistik. Elektrikli, dizel, gazlı ve hibrit. Fiyat ve süreleri talebinize cevabımızda bildireceğiz.",
+        "hero_p": "Ana odağımız 8 ve 12 metrelik yolcu otobüsleri; ayrıca 6–7, 9–10, 11, 13–14 ve 18 metrelik körüklü otobüsler: şehir içi, şehirler arası, uluslararası ve turistik. Elektrikli, dizel, gazlı ve hibrit. Fiyat ve süreleri talebinize cevabımızda bildireceğiz.",
         "hero_b1": "Listeye göre fiyat iste",
         "hero_b2": "WhatsApp'tan yaz",
-        "stat1": "8 ve 12 m",
-        "stat1t": "yolcu otobüsleri",
+        "stat1": "6–18 m",
+        "stat1t": "ana ölçüler: 8 ve 12 m",
         "stat2": "4 ülke",
         "stat2t": "Özbekistan, Tacikistan, Kazakistan, Rusya",
         "stat3": "SWIFT",
@@ -825,7 +875,7 @@
       },
       "buses": {
         "bus_h": "Otobüsler ana odağımız",
-        "bus_p": "Otobüs filoları, taşımacılar, yedek parça mağazaları ve servisler için marka, model, VIN ve ürün listesine göre parça tedarik ediyoruz.",
+        "bus_p": "Ana ölçüler 8 ve 12 metre; 6–7, 9–10, 11, 13–14 ve 18 metrelik (körüklü) otobüslerle de çalışıyoruz. Otobüs filoları, taşımacılar, yedek parça mağazaları ve servisler için marka, model, VIN ve ürün listesine göre parça tedarik ediyoruz.",
         "length": "Uzunluk",
         "drive": "Tahrik",
         "purpose": "Kullanım",
@@ -840,7 +890,17 @@
         "intercity": "Şehirler arası",
         "international": "Uluslararası",
         "tourist": "Turistik",
-        "brands": "Otobüs markaları"
+        "brands": "Otobüs markaları",
+        "len6_7": "6–7 metre (midi)",
+        "len9_10": "9–10 metre",
+        "len11": "11 metre",
+        "len13_14": "13–14 metre",
+        "len18": "18 metre (körüklü)",
+        "sz_midi_d": "Şehir ve banliyö için midi otobüsler",
+        "sz8_d": "Ana ölçü: şehir içi ve banliyö",
+        "sz12_d": "Ana ölçü: şehirler arası ve turistik",
+        "sz13_d": "Yüksek kapasite, uzun mesafe hatları",
+        "sz18_d": "Körüklü şehir otobüsleri ve BRT"
       },
       "parts": {
         "parts_h": "Yedek parça kategorileri",
