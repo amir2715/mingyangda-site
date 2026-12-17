@@ -1,8 +1,7 @@
 {
   "contacts": {
     "phone_display": "+86 132 0250 8171",
-    "phone_digits": "8613202508171",
-    "wechat_id": "+8613202508171"
+    "phone_digits": "8613202508171"
   },
   "brands": {
     "bus": [
@@ -216,7 +215,7 @@
       },
       "form": {
         "form_h": "Оптовая заявка",
-        "form_p": "Заполните форму — заявка сохранится у нас, а готовое сообщение можно сразу отправить в WhatsApp или Telegram.",
+        "form_p": "Заполните форму — заявка сохранится у нас, а готовое сообщение можно сразу отправить в WhatsApp Business.",
         "company": "Компания *",
         "contact": "Контактное лицо и телефон *",
         "city_label": "Страна и город доставки *",
@@ -232,12 +231,8 @@
         "comment": "Комментарий",
         "submit": "Отправить заявку",
         "send_wa": "Готовое сообщение в WhatsApp",
-        "send_tg": "Готовое сообщение в Telegram",
-        "copy_tg": "Текст скопирован. Откройте Telegram и вставьте сообщение.",
-        "wechat": "WeChat",
-        "wechat_copied": "Номер скопирован. Найдите его в WeChat.",
         "success": "Заявка отправлена. Мы ответим с ценами и сроками по вашему списку.",
-        "error": "Не удалось отправить форму. Отправьте готовое сообщение в WhatsApp или Telegram.",
+        "error": "Не удалось отправить форму. Отправьте готовое сообщение в WhatsApp Business.",
         "required": "Заполните обязательные поля: компания, контакт, город, список деталей и объём заказа.",
         "msg_title": "Оптовая заявка — Минянда",
         "vin_label": "VIN или номер детали (если есть)",
@@ -260,7 +255,12 @@
         "wh2p": "Коробки и паллеты маркируем под получателя и город доставки.",
         "wh3t": "Фотоотчёт и отгрузка",
         "wh3p": "Перед отправкой присылаем фото упакованного груза; несколько заказов можно консолидировать в одну отправку.",
-        "wh_note": "Фотографии показывают этапы работы с запчастями и грузом."
+        "wh_note": "Фотографии показывают этапы работы с запчастями и грузом.",
+        "gal_h": "Фото поставок и склада",
+        "gal_p": "Реальные фотографии запчастей, упаковки и отгрузки.",
+        "gal1": "Аккумулятор в фирменной упаковке",
+        "gal2": "Форсунки топливной системы",
+        "gal3": "Осушитель воздуха с крепежом"
       },
       "routes": {
         "routes_h": "Маршруты доставки",
@@ -459,7 +459,7 @@
       },
       "form": {
         "form_h": "Ulgurji ariza",
-        "form_p": "Formani to‘ldiring — ariza bizda saqlanadi, tayyor xabarni esa darhol WhatsApp yoki Telegramga yuborishingiz mumkin.",
+        "form_p": "Formani to‘ldiring — ariza bizda saqlanadi, tayyor xabarni esa darhol WhatsApp Businessga yuborishingiz mumkin.",
         "company": "Kompaniya *",
         "contact": "Aloqa shaxsi va telefon *",
         "city_label": "Yetkazib berish davlati va shahri *",
@@ -475,12 +475,8 @@
         "comment": "Izoh",
         "submit": "Arizani yuborish",
         "send_wa": "WhatsAppga tayyor xabar",
-        "send_tg": "Telegramga tayyor xabar",
-        "copy_tg": "Matn nusxalandi. Telegramni ochib xabarni joylashtiring.",
-        "wechat": "WeChat",
-        "wechat_copied": "Raqam nusxalandi. Uni WeChatda toping.",
         "success": "Ariza yuborildi. Ro‘yxatingiz bo‘yicha narx va muddatlar bilan javob beramiz.",
-        "error": "Formani yuborib bo‘lmadi. Tayyor xabarni WhatsApp yoki Telegramga yuboring.",
+        "error": "Formani yuborib bo‘lmadi. Tayyor xabarni WhatsApp Businessga yuboring.",
         "required": "Majburiy maydonlarni to‘ldiring: kompaniya, aloqa, shahar, ehtiyot qismlar ro‘yxati va buyurtma hajmi.",
         "msg_title": "Ulgurji ariza — Minyanda",
         "vin_label": "VIN yoki detal raqami (boʻlsa)",
@@ -503,7 +499,12 @@
         "wh2p": "Qutilar va palletlarni qabul qiluvchi va yetkazish shahri uchun belgilaymiz.",
         "wh3t": "Foto hisobot va joʻnatish",
         "wh3p": "Joʻnatishdan oldin qadoqlangan yuk fotosini yuboramiz; bir nechta buyurtmani bitta joʻnatmaga birlashtirish mumkin.",
-        "wh_note": "Fotolar ehtiyot qismlar va yuk bilan ishlash bosqichlarini koʻrsatadi."
+        "wh_note": "Fotolar ehtiyot qismlar va yuk bilan ishlash bosqichlarini koʻrsatadi.",
+        "gal_h": "Yetkazib berish va ombor fotolari",
+        "gal_p": "Ehtiyot qismlar, qadoqlash va jo‘natishning haqiqiy fotolari.",
+        "gal1": "Akkumulyator firma qadog‘ida",
+        "gal2": "Yoqilg‘i tizimi forsunkalari",
+        "gal3": "Mahkamlagichlar bilan havo quritgich"
       },
       "routes": {
         "routes_h": "Yetkazib berish yoʻnalishlari",
@@ -702,7 +703,7 @@
       },
       "form": {
         "form_h": "Көтерме өтінім",
-        "form_p": "Форманы толтырыңыз — өтінім бізде сақталады, дайын хабарламаны WhatsApp немесе Telegram-ға бірден жібере аласыз.",
+        "form_p": "Форманы толтырыңыз — өтінім бізде сақталады, дайын хабарламаны WhatsApp Business-қа бірден жібере аласыз.",
         "company": "Компания *",
         "contact": "Байланыс адамы және телефон *",
         "city_label": "Жеткізу елі мен қаласы *",
@@ -718,12 +719,8 @@
         "comment": "Пікір",
         "submit": "Өтінімді жіберу",
         "send_wa": "WhatsApp-қа дайын хабарлама",
-        "send_tg": "Telegram-ға дайын хабарлама",
-        "copy_tg": "Мәтін көшірілді. Telegram-ды ашып хабарламаны қойыңыз.",
-        "wechat": "WeChat",
-        "wechat_copied": "Нөмір көшірілді. Оны WeChat-тан табыңыз.",
         "success": "Өтінім жіберілді. Тізіміңіз бойынша баға мен мерзіммен жауап береміз.",
-        "error": "Форманы жіберу мүмкін болмады. Дайын хабарламаны WhatsApp немесе Telegram-ға жіберіңіз.",
+        "error": "Форманы жіберу мүмкін болмады. Дайын хабарламаны WhatsApp Business-қа жіберіңіз.",
         "required": "Міндетті өрістерді толтырыңыз: компания, байланыс, қала, бөлшектер тізімі және тапсырыс көлемі.",
         "msg_title": "Көтерме өтінім — Минянда",
         "vin_label": "VIN немесе бөлшек нөмірі (болса)",
@@ -746,7 +743,12 @@
         "wh2p": "Қораптар мен паллеттерді алушы мен жеткізу қаласы үшін таңбалаймыз.",
         "wh3t": "Фотоесеп және жөнелту",
         "wh3p": "Жіберу алдында қапталған жүктің фотосын жібереміз; бірнеше тапсырысты бір жөнелтілімге біріктіруге болады.",
-        "wh_note": "Фотосуреттер қосалқы бөлшектермен және жүкпен жұмыс кезеңдерін көрсетеді."
+        "wh_note": "Фотосуреттер қосалқы бөлшектермен және жүкпен жұмыс кезеңдерін көрсетеді.",
+        "gal_h": "Жеткізу және қойма фотосуреттері",
+        "gal_p": "Қосалқы бөлшектер, қаптама және жөнелтудің нақты фотосуреттері.",
+        "gal1": "Аккумулятор фирмалық қаптамада",
+        "gal2": "Отын жүйесінің форсункалары",
+        "gal3": "Бекіткіштерімен ауа кептіргіш"
       },
       "routes": {
         "routes_h": "Жеткізу бағыттары",
@@ -945,7 +947,7 @@
       },
       "form": {
         "form_h": "Дархости яклухт",
-        "form_p": "Форманаро пур кунед — дархост назди мо сабт мешавад ва паёми тайёрро фавран ба WhatsApp ё Telegram фиристода метавонед.",
+        "form_p": "Форманаро пур кунед — дархост назди мо сабт мешавад ва паёми тайёрро фавран ба WhatsApp Business фиристода метавонед.",
         "company": "Ширкат *",
         "contact": "Шахси алоқа ва телефон *",
         "city_label": "Кишвар ва шаҳри расонидан *",
@@ -961,12 +963,8 @@
         "comment": "Эзоҳ",
         "submit": "Фиристодани дархост",
         "send_wa": "Паёми тайёр ба WhatsApp",
-        "send_tg": "Паёми тайёр ба Telegram",
-        "copy_tg": "Матн нусхабардорӣ шуд. Telegram-ро кушоед ва паёмро гузоред.",
-        "wechat": "WeChat",
-        "wechat_copied": "Рақам нусхабардорӣ шуд. Онро дар WeChat ёбед.",
         "success": "Дархост фиристода шуд. Бо нарх ва мӯҳлат аз рӯйи рӯйхати шумо ҷавоб медиҳем.",
-        "error": "Форма фиристода нашуд. Паёми тайёрро ба WhatsApp ё Telegram фиристед.",
+        "error": "Форма фиристода нашуд. Паёми тайёрро ба WhatsApp Business фиристед.",
         "required": "Майдонҳои ҳатмиро пур кунед: ширкат, алоқа, шаҳр, рӯйхати қисмҳо ва ҳаҷми фармоиш.",
         "msg_title": "Дархости яклухт — Минянда",
         "vin_label": "VIN ё рақами қисм (агар ҳаст)",
@@ -989,7 +987,12 @@
         "wh2p": "Қуттиҳо ва паллетҳоро барои гиранда ва шаҳри расонидан нишон мегузорем.",
         "wh3t": "Ҳисоботи аксӣ ва фиристодан",
         "wh3p": "Пеш аз фиристодан акси бори бастабандишударо мефиристем; якчанд фармоишро метавон дар як фиристодан муттаҳид кард.",
-        "wh_note": "Аксҳо марҳилаҳои кор бо қисмҳои эҳтиётӣ ва борро нишон медиҳанд."
+        "wh_note": "Аксҳо марҳилаҳои кор бо қисмҳои эҳтиётӣ ва борро нишон медиҳанд.",
+        "gal_h": "Аксҳои таъминот ва анбор",
+        "gal_p": "Аксҳои воқеии қисмҳо, бастабандӣ ва фиристодан.",
+        "gal1": "Аккумулятор дар бастабандии фирмавӣ",
+        "gal2": "Форсункаҳои системаи сӯзишворӣ",
+        "gal3": "Хушккунаки ҳаво бо маҳкамкунакҳо"
       },
       "routes": {
         "routes_h": "Масирҳои расонидан",
@@ -1188,7 +1191,7 @@
       },
       "form": {
         "form_h": "Wholesale inquiry",
-        "form_p": "Complete the form — your inquiry will be saved with us, and you can immediately send a ready message via WhatsApp or Telegram.",
+        "form_p": "Complete the form — your inquiry will be saved with us, and you can immediately send a ready message via WhatsApp Business.",
         "company": "Company *",
         "contact": "Contact person and phone *",
         "city_label": "Delivery country and city *",
@@ -1204,12 +1207,8 @@
         "comment": "Comment",
         "submit": "Send inquiry",
         "send_wa": "Ready message to WhatsApp",
-        "send_tg": "Ready message to Telegram",
-        "copy_tg": "Text copied. Open Telegram and paste the message.",
-        "wechat": "WeChat",
-        "wechat_copied": "Number copied. Find it in WeChat.",
         "success": "Inquiry sent. We will reply with prices and lead times for your list.",
-        "error": "The form could not be sent. Send the ready message via WhatsApp or Telegram.",
+        "error": "The form could not be sent. Send the ready message via WhatsApp Business.",
         "required": "Complete the required fields: company, contact, city, parts list and order volume.",
         "msg_title": "Wholesale inquiry — Mingyangda",
         "vin_label": "VIN or part number (if available)",
@@ -1232,7 +1231,12 @@
         "wh2p": "Boxes and pallets are labelled for the recipient and destination city.",
         "wh3t": "Photo report and dispatch",
         "wh3p": "Before shipping we send photos of the packed cargo; several orders can be consolidated into one shipment.",
-        "wh_note": "The photos show the stages of working with parts and cargo."
+        "wh_note": "The photos show the stages of working with parts and cargo.",
+        "gal_h": "Supply and warehouse photos",
+        "gal_p": "Real photos of parts, packing and shipping.",
+        "gal1": "Battery in branded packaging",
+        "gal2": "Fuel system injectors",
+        "gal3": "Air dryer with fittings"
       },
       "routes": {
         "routes_h": "Delivery routes",
@@ -1431,7 +1435,7 @@
       },
       "form": {
         "form_h": "Toptan talep",
-        "form_p": "Formu doldurun — talebiniz bizde kaydedilir, hazır mesajı WhatsApp veya Telegram ile hemen gönderebilirsiniz.",
+        "form_p": "Formu doldurun — talebiniz bizde kaydedilir, hazır mesajı WhatsApp Business ile hemen gönderebilirsiniz.",
         "company": "Şirket *",
         "contact": "İlgili kişi ve telefon *",
         "city_label": "Teslimat ülkesi ve şehri *",
@@ -1447,12 +1451,8 @@
         "comment": "Yorum",
         "submit": "Talebi gönder",
         "send_wa": "WhatsApp'a hazır mesaj",
-        "send_tg": "Telegram'a hazır mesaj",
-        "copy_tg": "Metin kopyalandı. Telegram'ı açıp mesajı yapıştırın.",
-        "wechat": "WeChat",
-        "wechat_copied": "Numara kopyalandı. WeChat'ta bulun.",
         "success": "Talep gönderildi. Listeniz için fiyat ve sürelerle cevap vereceğiz.",
-        "error": "Form gönderilemedi. Hazır mesajı WhatsApp veya Telegram ile gönderin.",
+        "error": "Form gönderilemedi. Hazır mesajı WhatsApp Business ile gönderin.",
         "required": "Zorunlu alanları doldurun: şirket, ilgili kişi, şehir, parça listesi ve sipariş hacmi.",
         "msg_title": "Toptan talep — Mingyangda",
         "vin_label": "VIN veya parça numarası (varsa)",
@@ -1475,7 +1475,12 @@
         "wh2p": "Kutular ve paletler alıcı ve varış şehri için etiketlenir.",
         "wh3t": "Fotoğraf raporu ve sevkiyat",
         "wh3p": "Gönderimden önce paketlenmiş yükün fotoğraflarını göndeririz; birkaç sipariş tek sevkiyatta birleştirilebilir.",
-        "wh_note": "Fotoğraflar parça ve yükle çalışma aşamalarını gösterir."
+        "wh_note": "Fotoğraflar parça ve yükle çalışma aşamalarını gösterir.",
+        "gal_h": "Sevkiyat ve depo fotoğrafları",
+        "gal_p": "Parçaların, paketlemenin ve sevkiyatın gerçek fotoğrafları.",
+        "gal1": "Markalı ambalajında akü",
+        "gal2": "Yakıt sistemi enjektörleri",
+        "gal3": "Bağlantı parçalarıyla hava kurutucu"
       },
       "routes": {
         "routes_h": "Teslimat rotaları",

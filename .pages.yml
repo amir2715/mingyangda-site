@@ -19,11 +19,7 @@ content:
       type: string
       required: true
     - name: phone_digits
-      label: Телефон цифрами для WhatsApp и Telegram (без + и пробелов)
-      type: string
-      required: true
-    - name: wechat_id
-      label: WeChat ID или номер для поиска в WeChat
+      label: Телефон цифрами для WhatsApp Business (без + и пробелов)
       type: string
       required: true
   - name: brands
@@ -594,6 +590,21 @@ content:
         - name: wh_note
           label: Примечание к фото
           type: text
+        - name: gal_h
+          label: 'Галерея: заголовок'
+          type: string
+        - name: gal_p
+          label: 'Галерея: текст'
+          type: text
+        - name: gal1
+          label: 'Галерея: подпись фото аккумулятора'
+          type: string
+        - name: gal2
+          label: 'Галерея: подпись фото форсунок'
+          type: string
+        - name: gal3
+          label: 'Галерея: подпись фото осушителя воздуха'
+          type: string
       - name: routes
         label: Маршруты доставки (сроки редактируемые)
         type: object
@@ -722,18 +733,6 @@ content:
           type: string
         - name: send_wa
           label: Кнопка WhatsApp в форме
-          type: string
-        - name: send_tg
-          label: Кнопка Telegram в форме
-          type: string
-        - name: copy_tg
-          label: 'Сообщение: текст скопирован для Telegram'
-          type: string
-        - name: wechat
-          label: WeChat
-          type: string
-        - name: wechat_copied
-          label: 'Сообщение: номер WeChat скопирован'
           type: string
         - name: success
           label: 'Сообщение: заявка отправлена'
@@ -1289,6 +1288,21 @@ content:
         - name: wh_note
           label: Примечание к фото
           type: text
+        - name: gal_h
+          label: 'Галерея: заголовок'
+          type: string
+        - name: gal_p
+          label: 'Галерея: текст'
+          type: text
+        - name: gal1
+          label: 'Галерея: подпись фото аккумулятора'
+          type: string
+        - name: gal2
+          label: 'Галерея: подпись фото форсунок'
+          type: string
+        - name: gal3
+          label: 'Галерея: подпись фото осушителя воздуха'
+          type: string
       - name: routes
         label: Маршруты доставки (сроки редактируемые)
         type: object
@@ -1417,18 +1431,6 @@ content:
           type: string
         - name: send_wa
           label: Кнопка WhatsApp в форме
-          type: string
-        - name: send_tg
-          label: Кнопка Telegram в форме
-          type: string
-        - name: copy_tg
-          label: 'Сообщение: текст скопирован для Telegram'
-          type: string
-        - name: wechat
-          label: WeChat
-          type: string
-        - name: wechat_copied
-          label: 'Сообщение: номер WeChat скопирован'
           type: string
         - name: success
           label: 'Сообщение: заявка отправлена'
@@ -1984,6 +1986,21 @@ content:
         - name: wh_note
           label: Примечание к фото
           type: text
+        - name: gal_h
+          label: 'Галерея: заголовок'
+          type: string
+        - name: gal_p
+          label: 'Галерея: текст'
+          type: text
+        - name: gal1
+          label: 'Галерея: подпись фото аккумулятора'
+          type: string
+        - name: gal2
+          label: 'Галерея: подпись фото форсунок'
+          type: string
+        - name: gal3
+          label: 'Галерея: подпись фото осушителя воздуха'
+          type: string
       - name: routes
         label: Маршруты доставки (сроки редактируемые)
         type: object
@@ -2112,18 +2129,6 @@ content:
           type: string
         - name: send_wa
           label: Кнопка WhatsApp в форме
-          type: string
-        - name: send_tg
-          label: Кнопка Telegram в форме
-          type: string
-        - name: copy_tg
-          label: 'Сообщение: текст скопирован для Telegram'
-          type: string
-        - name: wechat
-          label: WeChat
-          type: string
-        - name: wechat_copied
-          label: 'Сообщение: номер WeChat скопирован'
           type: string
         - name: success
           label: 'Сообщение: заявка отправлена'
@@ -2679,6 +2684,21 @@ content:
         - name: wh_note
           label: Примечание к фото
           type: text
+        - name: gal_h
+          label: 'Галерея: заголовок'
+          type: string
+        - name: gal_p
+          label: 'Галерея: текст'
+          type: text
+        - name: gal1
+          label: 'Галерея: подпись фото аккумулятора'
+          type: string
+        - name: gal2
+          label: 'Галерея: подпись фото форсунок'
+          type: string
+        - name: gal3
+          label: 'Галерея: подпись фото осушителя воздуха'
+          type: string
       - name: routes
         label: Маршруты доставки (сроки редактируемые)
         type: object
@@ -2807,18 +2827,6 @@ content:
           type: string
         - name: send_wa
           label: Кнопка WhatsApp в форме
-          type: string
-        - name: send_tg
-          label: Кнопка Telegram в форме
-          type: string
-        - name: copy_tg
-          label: 'Сообщение: текст скопирован для Telegram'
-          type: string
-        - name: wechat
-          label: WeChat
-          type: string
-        - name: wechat_copied
-          label: 'Сообщение: номер WeChat скопирован'
           type: string
         - name: success
           label: 'Сообщение: заявка отправлена'
@@ -3374,6 +3382,21 @@ content:
         - name: wh_note
           label: Примечание к фото
           type: text
+        - name: gal_h
+          label: 'Галерея: заголовок'
+          type: string
+        - name: gal_p
+          label: 'Галерея: текст'
+          type: text
+        - name: gal1
+          label: 'Галерея: подпись фото аккумулятора'
+          type: string
+        - name: gal2
+          label: 'Галерея: подпись фото форсунок'
+          type: string
+        - name: gal3
+          label: 'Галерея: подпись фото осушителя воздуха'
+          type: string
       - name: routes
         label: Маршруты доставки (сроки редактируемые)
         type: object
@@ -3502,18 +3525,6 @@ content:
           type: string
         - name: send_wa
           label: Кнопка WhatsApp в форме
-          type: string
-        - name: send_tg
-          label: Кнопка Telegram в форме
-          type: string
-        - name: copy_tg
-          label: 'Сообщение: текст скопирован для Telegram'
-          type: string
-        - name: wechat
-          label: WeChat
-          type: string
-        - name: wechat_copied
-          label: 'Сообщение: номер WeChat скопирован'
           type: string
         - name: success
           label: 'Сообщение: заявка отправлена'
@@ -4069,6 +4080,21 @@ content:
         - name: wh_note
           label: Примечание к фото
           type: text
+        - name: gal_h
+          label: 'Галерея: заголовок'
+          type: string
+        - name: gal_p
+          label: 'Галерея: текст'
+          type: text
+        - name: gal1
+          label: 'Галерея: подпись фото аккумулятора'
+          type: string
+        - name: gal2
+          label: 'Галерея: подпись фото форсунок'
+          type: string
+        - name: gal3
+          label: 'Галерея: подпись фото осушителя воздуха'
+          type: string
       - name: routes
         label: Маршруты доставки (сроки редактируемые)
         type: object
@@ -4197,18 +4223,6 @@ content:
           type: string
         - name: send_wa
           label: Кнопка WhatsApp в форме
-          type: string
-        - name: send_tg
-          label: Кнопка Telegram в форме
-          type: string
-        - name: copy_tg
-          label: 'Сообщение: текст скопирован для Telegram'
-          type: string
-        - name: wechat
-          label: WeChat
-          type: string
-        - name: wechat_copied
-          label: 'Сообщение: номер WeChat скопирован'
           type: string
         - name: success
           label: 'Сообщение: заявка отправлена'
