@@ -11,7 +11,8 @@
       "King Long",
       "Zhongtong",
       "Golden Dragon",
-      "Ankai"
+      "Ankai",
+      "AKIA Avesto"
     ],
     "cars": [
       "BYD",
@@ -63,7 +64,9 @@
         "nav_cities": "Города доставки",
         "nav_pay": "Оплата · SWIFT",
         "nav_faq": "Вопросы",
-        "cta": "Отправить заявку"
+        "cta": "Отправить заявку",
+        "nav_warehouse": "Склад",
+        "nav_vin": "Проверка по VIN"
       },
       "hero": {
         "hero_k": "Только для оптовиков · розница не принимается",
@@ -105,7 +108,8 @@
         "sz8_d": "Главный размер: городские и пригородные",
         "sz12_d": "Главный размер: междугородние и туристические",
         "sz13_d": "Большая вместимость, дальние маршруты",
-        "sz18_d": "Сочленённые городские автобусы и BRT"
+        "sz18_d": "Сочленённые городские автобусы и BRT",
+        "akia_note": "Также работаем с автобусами AKIA Avesto (производство в Душанбе): Ultra LF12 — 12 м, Ultra LE8 / Akia Oriyo — 8 м, электробус Akia Neru."
       },
       "parts": {
         "parts_h": "Категории запчастей",
@@ -119,7 +123,15 @@
         "cat7": "Электропривод и тяговая батарея",
         "cat8": "Топливная и газовая система",
         "cat9": "Фильтры и расходные материалы",
-        "cat10": "Пневматика и тормозная система"
+        "cat10": "Пневматика и тормозная система",
+        "parts_click": "Нажмите на категорию — она подставится в форму заявки.",
+        "pc_engine": "Двигатель и навесное",
+        "pc_gearbox": "Коробка передач",
+        "pc_suspension": "Подвеска и рулевое",
+        "pc_brakes": "Тормоза",
+        "pc_electric": "Электрика и электроника",
+        "pc_body": "Кузов и оптика",
+        "pc_cooling": "Охлаждение и кондиционер"
       },
       "cars": {
         "cars_h": "Легковые автомобили для оптовиков",
@@ -156,14 +168,20 @@
       },
       "steps": {
         "steps_h": "Как сделать заказ",
-        "s1t": "Отправьте список",
+        "s1t": "Заявка со списком",
         "s1p": "Компания, город доставки, техника и список деталей с объёмом заказа.",
-        "s2t": "Получите ответ",
-        "s2p": "Назовём цены, сроки и условия по вашему списку.",
-        "s3t": "Согласуйте оплату",
-        "s3p": "Договор, SWIFT и документы для таможни.",
-        "s4t": "Получите груз",
-        "s4p": "Доставка в Ташкент, Душанбе, Алматы, Астану или Москву."
+        "s2t": "Проверка по VIN и номерам",
+        "s2p": "Проверяем применимость, наличие, цены и сроки по каждой позиции.",
+        "s3t": "Счёт и оплата SWIFT",
+        "s3p": "Согласуем счёт и условия, работаем по договору.",
+        "s4t": "Закупка и фотоотчёт",
+        "s4p": "Собираем заказ и присылаем фото позиций перед упаковкой.",
+        "s5t": "Упаковка и отгрузка",
+        "s5p": "Маркируем коробки и паллеты и отправляем груз по маршруту.",
+        "s6t": "Документы для таможни",
+        "s6p": "Предоставляем документы, нужные для таможенного оформления.",
+        "s7t": "Получение в городе доставки",
+        "s7p": "Груз прибывает в Ташкент, Душанбе, Алматы, Астану или Москву."
       },
       "faq": {
         "faq_h": "Частые вопросы",
@@ -203,7 +221,54 @@
         "success": "Заявка отправлена. Мы ответим с ценами и сроками по вашему списку.",
         "error": "Не удалось отправить форму. Отправьте готовое сообщение в WhatsApp или Telegram.",
         "required": "Заполните обязательные поля: компания, контакт, город, список деталей и объём заказа.",
-        "msg_title": "Оптовая заявка — Минянда"
+        "msg_title": "Оптовая заявка — Минянда",
+        "vin_label": "VIN или номер детали (если есть)",
+        "vin_ph": "Например: VIN автобуса или номер детали",
+        "vin_hint": "Можно также прислать фото детали или таблички в WhatsApp."
+      },
+      "vin": {
+        "vin_h": "Проверка по VIN и номеру детали",
+        "vin_p": "Пришлите VIN автобуса или автомобиля, номер детали или фото таблички — проверим применимость, наличие и цену по вашему списку, чтобы не ошибиться с позицией.",
+        "vin_b1": "Проверить деталь",
+        "vin_b2": "Прислать фото в WhatsApp",
+        "vin_note": "Фото детали, таблички или старого узла можно отправить в WhatsApp вместе с заявкой."
+      },
+      "warehouse": {
+        "wh_h": "Склад, упаковка и отгрузка",
+        "wh_p": "Собираем заказ по списку, проверяем позиции перед упаковкой и готовим груз к отправке в ваш город.",
+        "wh1t": "Сборка по списку",
+        "wh1p": "Позиции сверяем с заявкой, VIN и номерами деталей.",
+        "wh2t": "Упаковка и маркировка",
+        "wh2p": "Коробки и паллеты маркируем под получателя и город доставки.",
+        "wh3t": "Фотоотчёт и отгрузка",
+        "wh3p": "Перед отправкой присылаем фото упакованного груза; несколько заказов можно консолидировать в одну отправку.",
+        "wh_note": "Фотографии показывают этапы работы с запчастями и грузом."
+      },
+      "routes": {
+        "routes_h": "Маршруты доставки",
+        "routes_p": "Отправляем из Гуанчжоу. Срок и стоимость рассчитываем по списку, весу, объёму и маршруту — назовём их в ответе на заявку.",
+        "route_from": "Гуанчжоу",
+        "route_time": "Срок",
+        "route_note": "Точный срок и стоимость подтвердим после проверки списка и веса груза.",
+        "rt_tashkent": "уточняйте",
+        "rt_dushanbe": "уточняйте",
+        "rt_almaty": "уточняйте",
+        "rt_astana": "уточняйте",
+        "rt_moscow": "уточняйте"
+      },
+      "trust": {
+        "trust_h": "Кому поставляем",
+        "trust_p": "Работаем только с бизнесом и принимаем заказы по списку позиций.",
+        "trust1": "Магазины запчастей",
+        "trust2": "СТО и сервисные центры",
+        "trust3": "Автопарки и перевозчики",
+        "trust4": "Торговые компании",
+        "rev_h": "Отзывы клиентов",
+        "rev1_text": "",
+        "rev1_author": "",
+        "rev2_text": "",
+        "rev2_author": "",
+        "clients_label": ""
       }
     },
     "uz": {
@@ -222,7 +287,9 @@
         "nav_cities": "Yetkazib berish shaharlari",
         "nav_pay": "To‘lov · SWIFT",
         "nav_faq": "Savollar",
-        "cta": "Ariza yuborish"
+        "cta": "Ariza yuborish",
+        "nav_warehouse": "Ombor",
+        "nav_vin": "VIN tekshiruvi"
       },
       "hero": {
         "hero_k": "Faqat ulgurji xaridorlar uchun · chakana savdo yo‘q",
@@ -264,7 +331,8 @@
         "sz8_d": "Asosiy o‘lcham: shahar va shahar atrofi",
         "sz12_d": "Asosiy o‘lcham: shaharlararo va turistik",
         "sz13_d": "Katta sig‘im, uzoq marshrutlar",
-        "sz18_d": "Bo‘g‘inli shahar avtobuslari va BRT"
+        "sz18_d": "Bo‘g‘inli shahar avtobuslari va BRT",
+        "akia_note": "AKIA Avesto avtobuslari bilan ham ishlaymiz (Dushanbeda ishlab chiqariladi): Ultra LF12 — 12 m, Ultra LE8 / Akia Oriyo — 8 m, Akia Neru elektrobus."
       },
       "parts": {
         "parts_h": "Ehtiyot qismlar kategoriyalari",
@@ -278,7 +346,15 @@
         "cat7": "Elektr yuritma va tortish batareyasi",
         "cat8": "Yoqilg‘i va gaz tizimi",
         "cat9": "Filtrlar va sarf materiallari",
-        "cat10": "Pnevmatika va tormoz tizimi"
+        "cat10": "Pnevmatika va tormoz tizimi",
+        "parts_click": "Kategoriyani bosing — u ariza shakliga qoʻshiladi.",
+        "pc_engine": "Dvigatel va qoʻshimcha jihozlar",
+        "pc_gearbox": "Uzatmalar qutisi",
+        "pc_suspension": "Osma va rul boshqaruvi",
+        "pc_brakes": "Tormozlar",
+        "pc_electric": "Elektr va elektronika",
+        "pc_body": "Kuzov va optika",
+        "pc_cooling": "Sovutish va konditsioner"
       },
       "cars": {
         "cars_h": "Ulgurji xaridorlar uchun yengil avtomobillar",
@@ -315,14 +391,20 @@
       },
       "steps": {
         "steps_h": "Buyurtma qanday beriladi",
-        "s1t": "Ro‘yxatni yuboring",
-        "s1p": "Kompaniya, yetkazib berish shahri, texnika va buyurtma hajmi bilan ehtiyot qismlar ro‘yxati.",
-        "s2t": "Javob oling",
-        "s2p": "Ro‘yxatingiz bo‘yicha narx, muddat va shartlarni aytamiz.",
-        "s3t": "To‘lovni kelishing",
-        "s3p": "Shartnoma, SWIFT va bojxona hujjatlari.",
-        "s4t": "Yukni qabul qiling",
-        "s4p": "Toshkent, Dushanbe, Olmaota, Ostona yoki Moskvaga yetkazib berish."
+        "s1t": "Roʻyxat bilan ariza",
+        "s1p": "Kompaniya, yetkazish shahri, texnika va buyurtma hajmi bilan detallar roʻyxati.",
+        "s2t": "VIN va raqamlar boʻyicha tekshiruv",
+        "s2p": "Har bir pozitsiya boʻyicha moslik, mavjudlik, narx va muddatni tekshiramiz.",
+        "s3t": "Hisob va SWIFT toʻlovi",
+        "s3p": "Hisob va shartlarni kelishamiz, shartnoma boʻyicha ishlaymiz.",
+        "s4t": "Xarid va foto hisobot",
+        "s4p": "Buyurtmani yigʻamiz va qadoqlashdan oldin pozitsiyalar fotosini yuboramiz.",
+        "s5t": "Qadoqlash va joʻnatish",
+        "s5p": "Qutilar va palletlarni belgilab, yukni yoʻnalish boʻyicha joʻnatamiz.",
+        "s6t": "Bojxona hujjatlari",
+        "s6p": "Bojxona rasmiylashtiruvi uchun kerakli hujjatlarni beramiz.",
+        "s7t": "Yetkazish shahrida qabul qilish",
+        "s7p": "Yuk Toshkent, Dushanbe, Olmaota, Ostona yoki Moskvaga yetib keladi."
       },
       "faq": {
         "faq_h": "Ko‘p beriladigan savollar",
@@ -362,7 +444,54 @@
         "success": "Ariza yuborildi. Ro‘yxatingiz bo‘yicha narx va muddatlar bilan javob beramiz.",
         "error": "Formani yuborib bo‘lmadi. Tayyor xabarni WhatsApp yoki Telegramga yuboring.",
         "required": "Majburiy maydonlarni to‘ldiring: kompaniya, aloqa, shahar, ehtiyot qismlar ro‘yxati va buyurtma hajmi.",
-        "msg_title": "Ulgurji ariza — Minyanda"
+        "msg_title": "Ulgurji ariza — Minyanda",
+        "vin_label": "VIN yoki detal raqami (boʻlsa)",
+        "vin_ph": "Masalan: avtobus VIN raqami yoki detal raqami",
+        "vin_hint": "Detal yoki yorliq fotosini WhatsAppga ham yuborishingiz mumkin."
+      },
+      "vin": {
+        "vin_h": "VIN va detal raqami boʻyicha tekshiruv",
+        "vin_p": "Avtobus yoki avtomobil VIN raqamini, detal raqamini yoki yorliq fotosini yuboring — roʻyxatingiz boʻyicha moslik, mavjudlik va narxni tekshiramiz.",
+        "vin_b1": "Detalni tekshirish",
+        "vin_b2": "WhatsAppga foto yuborish",
+        "vin_note": "Detal, yorliq yoki eski uzel fotosini ariza bilan birga WhatsAppga yuborishingiz mumkin."
+      },
+      "warehouse": {
+        "wh_h": "Ombor, qadoqlash va joʻnatish",
+        "wh_p": "Buyurtmani roʻyxat boʻyicha yigʻamiz, qadoqlashdan oldin pozitsiyalarni tekshiramiz va yukni shahringizga joʻnatishga tayyorlaymiz.",
+        "wh1t": "Roʻyxat boʻyicha yigʻish",
+        "wh1p": "Pozitsiyalarni ariza, VIN va detal raqamlari bilan solishtiramiz.",
+        "wh2t": "Qadoqlash va markirovka",
+        "wh2p": "Qutilar va palletlarni qabul qiluvchi va yetkazish shahri uchun belgilaymiz.",
+        "wh3t": "Foto hisobot va joʻnatish",
+        "wh3p": "Joʻnatishdan oldin qadoqlangan yuk fotosini yuboramiz; bir nechta buyurtmani bitta joʻnatmaga birlashtirish mumkin.",
+        "wh_note": "Fotolar ehtiyot qismlar va yuk bilan ishlash bosqichlarini koʻrsatadi."
+      },
+      "routes": {
+        "routes_h": "Yetkazib berish yoʻnalishlari",
+        "routes_p": "Guangzhoudan joʻnatamiz. Muddat va narxni roʻyxat, vazn, hajm va yoʻnalish boʻyicha hisoblaymiz — arizaga javobda aytamiz.",
+        "route_from": "Guangzhou",
+        "route_time": "Muddat",
+        "route_note": "Aniq muddat va narxni roʻyxat va yuk vaznini tekshirgandan keyin tasdiqlaymiz.",
+        "rt_tashkent": "soʻrang",
+        "rt_dushanbe": "soʻrang",
+        "rt_almaty": "soʻrang",
+        "rt_astana": "soʻrang",
+        "rt_moscow": "soʻrang"
+      },
+      "trust": {
+        "trust_h": "Kimlarga yetkazib beramiz",
+        "trust_p": "Faqat biznes bilan ishlaymiz va buyurtmalarni pozitsiyalar roʻyxati boʻyicha qabul qilamiz.",
+        "trust1": "Ehtiyot qismlar doʻkonlari",
+        "trust2": "Servis markazlari",
+        "trust3": "Avtoparklar va tashuvchilar",
+        "trust4": "Savdo kompaniyalari",
+        "rev_h": "Mijozlar fikrlari",
+        "rev1_text": "",
+        "rev1_author": "",
+        "rev2_text": "",
+        "rev2_author": "",
+        "clients_label": ""
       }
     },
     "kk": {
@@ -381,7 +510,9 @@
         "nav_cities": "Жеткізу қалалары",
         "nav_pay": "Төлем · SWIFT",
         "nav_faq": "Сұрақтар",
-        "cta": "Өтінім жіберу"
+        "cta": "Өтінім жіберу",
+        "nav_warehouse": "Қойма",
+        "nav_vin": "VIN тексеру"
       },
       "hero": {
         "hero_k": "Тек көтерме сатып алушыларға · бөлшек сауда жоқ",
@@ -423,7 +554,8 @@
         "sz8_d": "Негізгі өлшем: қалалық және қала маңы",
         "sz12_d": "Негізгі өлшем: қалааралық және туристік",
         "sz13_d": "Сыйымдылығы үлкен, алыс бағыттар",
-        "sz18_d": "Буынды қала автобустары және BRT"
+        "sz18_d": "Буынды қала автобустары және BRT",
+        "akia_note": "AKIA Avesto автобустарымен де жұмыс істейміз (Душанбеде өндіріледі): Ultra LF12 — 12 м, Ultra LE8 / Akia Oriyo — 8 м, Akia Neru электробусы."
       },
       "parts": {
         "parts_h": "Қосалқы бөлшектер санаттары",
@@ -437,7 +569,15 @@
         "cat7": "Электржетек және тарту батареясы",
         "cat8": "Отын және газ жүйесі",
         "cat9": "Сүзгілер және шығын материалдары",
-        "cat10": "Пневматика және тежегіш жүйесі"
+        "cat10": "Пневматика және тежегіш жүйесі",
+        "parts_click": "Санатты басыңыз — ол өтінім формасына қосылады.",
+        "pc_engine": "Қозғалтқыш және қосымша жабдық",
+        "pc_gearbox": "Беріліс қорабы",
+        "pc_suspension": "Аспа және рульдік басқару",
+        "pc_brakes": "Тежегіштер",
+        "pc_electric": "Электрика және электроника",
+        "pc_body": "Шанақ және оптика",
+        "pc_cooling": "Салқындату және кондиционер"
       },
       "cars": {
         "cars_h": "Көтерме сатып алушыларға жеңіл көліктер",
@@ -474,14 +614,20 @@
       },
       "steps": {
         "steps_h": "Тапсырыс қалай беріледі",
-        "s1t": "Тізімді жіберіңіз",
+        "s1t": "Тізіммен өтінім",
         "s1p": "Компания, жеткізу қаласы, техника және тапсырыс көлемімен бөлшектер тізімі.",
-        "s2t": "Жауап алыңыз",
-        "s2p": "Тізіміңіз бойынша баға, мерзім және шарттарды айтамыз.",
-        "s3t": "Төлемді келісіңіз",
-        "s3p": "Шарт, SWIFT және кеден құжаттары.",
-        "s4t": "Жүкті қабылдаңыз",
-        "s4p": "Ташкент, Душанбе, Алматы, Астана немесе Мәскеуге жеткізу."
+        "s2t": "VIN және нөмірлер бойынша тексеру",
+        "s2p": "Әр позиция бойынша сәйкестікті, бар-жоғын, баға мен мерзімді тексереміз.",
+        "s3t": "Шот және SWIFT төлемі",
+        "s3p": "Шот пен шарттарды келісеміз, келісімшарт бойынша жұмыс істейміз.",
+        "s4t": "Сатып алу және фотоесеп",
+        "s4p": "Тапсырысты жинаймыз және қаптау алдында позициялардың фотосын жібереміз.",
+        "s5t": "Қаптау және жөнелту",
+        "s5p": "Қораптар мен паллеттерді таңбалап, жүкті бағыт бойынша жібереміз.",
+        "s6t": "Кеден құжаттары",
+        "s6p": "Кедендік рәсімдеуге қажет құжаттарды береміз.",
+        "s7t": "Жеткізу қаласында алу",
+        "s7p": "Жүк Ташкентке, Душанбеге, Алматыға, Астанаға немесе Мәскеуге жетеді."
       },
       "faq": {
         "faq_h": "Жиі сұрақтар",
@@ -521,7 +667,54 @@
         "success": "Өтінім жіберілді. Тізіміңіз бойынша баға мен мерзіммен жауап береміз.",
         "error": "Форманы жіберу мүмкін болмады. Дайын хабарламаны WhatsApp немесе Telegram-ға жіберіңіз.",
         "required": "Міндетті өрістерді толтырыңыз: компания, байланыс, қала, бөлшектер тізімі және тапсырыс көлемі.",
-        "msg_title": "Көтерме өтінім — Минянда"
+        "msg_title": "Көтерме өтінім — Минянда",
+        "vin_label": "VIN немесе бөлшек нөмірі (болса)",
+        "vin_ph": "Мысалы: автобус VIN нөмірі немесе бөлшек нөмірі",
+        "vin_hint": "Бөлшектің немесе тақтайшаның фотосын WhatsApp-қа да жібере аласыз."
+      },
+      "vin": {
+        "vin_h": "VIN және бөлшек нөмірі бойынша тексеру",
+        "vin_p": "Автобус немесе автомобильдің VIN нөмірін, бөлшек нөмірін немесе тақтайша фотосын жіберіңіз — тізіміңіз бойынша сәйкестікті, бар-жоғын және бағаны тексереміз.",
+        "vin_b1": "Бөлшекті тексеру",
+        "vin_b2": "WhatsApp-қа фото жіберу",
+        "vin_note": "Бөлшектің, тақтайшаның немесе ескі тораптың фотосын өтініммен бірге WhatsApp-қа жібере аласыз."
+      },
+      "warehouse": {
+        "wh_h": "Қойма, қаптау және жөнелту",
+        "wh_p": "Тапсырысты тізім бойынша жинаймыз, қаптау алдында позицияларды тексереміз және жүкті қалаңызға жіберуге дайындаймыз.",
+        "wh1t": "Тізім бойынша жинау",
+        "wh1p": "Позицияларды өтініммен, VIN және бөлшек нөмірлерімен салыстырамыз.",
+        "wh2t": "Қаптау және таңбалау",
+        "wh2p": "Қораптар мен паллеттерді алушы мен жеткізу қаласы үшін таңбалаймыз.",
+        "wh3t": "Фотоесеп және жөнелту",
+        "wh3p": "Жіберу алдында қапталған жүктің фотосын жібереміз; бірнеше тапсырысты бір жөнелтілімге біріктіруге болады.",
+        "wh_note": "Фотосуреттер қосалқы бөлшектермен және жүкпен жұмыс кезеңдерін көрсетеді."
+      },
+      "routes": {
+        "routes_h": "Жеткізу бағыттары",
+        "routes_p": "Гуанчжоудан жібереміз. Мерзім мен құнды тізім, салмақ, көлем және бағыт бойынша есептейміз — өтінімге жауапта айтамыз.",
+        "route_from": "Гуанчжоу",
+        "route_time": "Мерзім",
+        "route_note": "Нақты мерзім мен құнды тізім мен жүк салмағын тексергеннен кейін растаймыз.",
+        "rt_tashkent": "нақтылаңыз",
+        "rt_dushanbe": "нақтылаңыз",
+        "rt_almaty": "нақтылаңыз",
+        "rt_astana": "нақтылаңыз",
+        "rt_moscow": "нақтылаңыз"
+      },
+      "trust": {
+        "trust_h": "Кімдерге жеткіземіз",
+        "trust_p": "Тек бизнеспен жұмыс істейміз және тапсырыстарды позициялар тізімі бойынша қабылдаймыз.",
+        "trust1": "Қосалқы бөлшектер дүкендері",
+        "trust2": "Сервис орталықтары",
+        "trust3": "Автопарктер және тасымалдаушылар",
+        "trust4": "Сауда компаниялары",
+        "rev_h": "Клиенттер пікірлері",
+        "rev1_text": "",
+        "rev1_author": "",
+        "rev2_text": "",
+        "rev2_author": "",
+        "clients_label": ""
       }
     },
     "tg": {
@@ -540,7 +733,9 @@
         "nav_cities": "Шаҳрҳои расонидан",
         "nav_pay": "Пардохт · SWIFT",
         "nav_faq": "Саволҳо",
-        "cta": "Фиристодани дархост"
+        "cta": "Фиристодани дархост",
+        "nav_warehouse": "Анбор",
+        "nav_vin": "Санҷиши VIN"
       },
       "hero": {
         "hero_k": "Танҳо барои харидорони яклухт · чакана қабул намешавад",
@@ -582,7 +777,8 @@
         "sz8_d": "Андозаи асосӣ: шаҳрӣ ва атрофи шаҳр",
         "sz12_d": "Андозаи асосӣ: байнишаҳрӣ ва сайёҳӣ",
         "sz13_d": "Ғунҷоиши калон, масирҳои дур",
-        "sz18_d": "Автобусҳои шаҳрии буғумдор ва BRT"
+        "sz18_d": "Автобусҳои шаҳрии буғумдор ва BRT",
+        "akia_note": "Бо автобусҳои AKIA Avesto низ кор мекунем (истеҳсол дар Душанбе): Ultra LF12 — 12 м, Ultra LE8 / Akia Oriyo — 8 м, электробуси Akia Neru."
       },
       "parts": {
         "parts_h": "Категорияҳои қисмҳои эҳтиётӣ",
@@ -596,7 +792,15 @@
         "cat7": "Ҳаракатдиҳандаи барқӣ ва батареяи кашиш",
         "cat8": "Системаи сӯзишворӣ ва газ",
         "cat9": "Филтрҳо ва маводи масрафӣ",
-        "cat10": "Пневматика ва системаи тормоз"
+        "cat10": "Пневматика ва системаи тормоз",
+        "parts_click": "Категорияро пахш кунед — он ба шакли дархост илова мешавад.",
+        "pc_engine": "Муҳаррик ва таҷҳизоти иловагӣ",
+        "pc_gearbox": "Қуттии суръат",
+        "pc_suspension": "Овеза ва идоракунии рул",
+        "pc_brakes": "Тормозҳо",
+        "pc_electric": "Электрика ва электроника",
+        "pc_body": "Кузов ва оптика",
+        "pc_cooling": "Хунуккунӣ ва кондиционер"
       },
       "cars": {
         "cars_h": "Автомобилҳои сабук барои харидорони яклухт",
@@ -633,14 +837,20 @@
       },
       "steps": {
         "steps_h": "Фармоиш чӣ тавр дода мешавад",
-        "s1t": "Рӯйхатро фиристед",
+        "s1t": "Дархост бо рӯйхат",
         "s1p": "Ширкат, шаҳри расонидан, техника ва рӯйхати қисмҳо бо ҳаҷми фармоиш.",
-        "s2t": "Ҷавоб гиред",
-        "s2p": "Нарх, мӯҳлат ва шартҳоро аз рӯйи рӯйхати шумо мегӯем.",
-        "s3t": "Пардохтро мувофиқа кунед",
-        "s3p": "Шартнома, SWIFT ва ҳуҷҷатҳои гумрукӣ.",
-        "s4t": "Борро қабул кунед",
-        "s4p": "Расонидан ба Тошканд, Душанбе, Алмаато, Остона ё Маскав."
+        "s2t": "Санҷиш аз рӯи VIN ва рақамҳо",
+        "s2p": "Мувофиқат, мавҷудият, нарх ва мӯҳлатро барои ҳар мавқеъ месанҷем.",
+        "s3t": "Ҳисоб ва пардохти SWIFT",
+        "s3p": "Ҳисоб ва шартҳоро мувофиқа мекунем, аз рӯи шартнома кор мекунем.",
+        "s4t": "Харид ва ҳисоботи аксӣ",
+        "s4p": "Фармоишро ҷамъ мекунем ва пеш аз бастабандӣ акси мавқеъҳоро мефиристем.",
+        "s5t": "Бастабандӣ ва фиристодан",
+        "s5p": "Қуттиҳо ва паллетҳоро нишон гузошта, борро аз рӯи масир мефиристем.",
+        "s6t": "Ҳуҷҷатҳои гумрукӣ",
+        "s6p": "Ҳуҷҷатҳои барои барасмиятдарории гумрукӣ заруриро медиҳем.",
+        "s7t": "Қабул дар шаҳри расонидан",
+        "s7p": "Бор ба Тошканд, Душанбе, Алмаато, Остона ё Москва мерасад."
       },
       "faq": {
         "faq_h": "Саволҳои маъмул",
@@ -680,7 +890,54 @@
         "success": "Дархост фиристода шуд. Бо нарх ва мӯҳлат аз рӯйи рӯйхати шумо ҷавоб медиҳем.",
         "error": "Форма фиристода нашуд. Паёми тайёрро ба WhatsApp ё Telegram фиристед.",
         "required": "Майдонҳои ҳатмиро пур кунед: ширкат, алоқа, шаҳр, рӯйхати қисмҳо ва ҳаҷми фармоиш.",
-        "msg_title": "Дархости яклухт — Минянда"
+        "msg_title": "Дархости яклухт — Минянда",
+        "vin_label": "VIN ё рақами қисм (агар ҳаст)",
+        "vin_ph": "Масалан: VIN-и автобус ё рақами қисм",
+        "vin_hint": "Акси қисм ё лавҳаро низ метавонед ба WhatsApp фиристед."
+      },
+      "vin": {
+        "vin_h": "Санҷиш аз рӯи VIN ва рақами қисм",
+        "vin_p": "VIN-и автобус ё автомобил, рақами қисм ё акси лавҳаро фиристед — мувофиқат, мавҷудият ва нархро аз рӯи рӯйхати шумо месанҷем.",
+        "vin_b1": "Санҷидани қисм",
+        "vin_b2": "Фиристодани акс ба WhatsApp",
+        "vin_note": "Акси қисм, лавҳа ё узели кӯҳнаро метавонед ҳамроҳи дархост ба WhatsApp фиристед."
+      },
+      "warehouse": {
+        "wh_h": "Анбор, бастабандӣ ва фиристодан",
+        "wh_p": "Фармоишро аз рӯи рӯйхат ҷамъ мекунем, пеш аз бастабандӣ мавқеъҳоро месанҷем ва борро барои фиристодан ба шаҳри шумо омода мекунем.",
+        "wh1t": "Ҷамъкунӣ аз рӯи рӯйхат",
+        "wh1p": "Мавқеъҳоро бо дархост, VIN ва рақамҳои қисмҳо муқоиса мекунем.",
+        "wh2t": "Бастабандӣ ва нишонгузорӣ",
+        "wh2p": "Қуттиҳо ва паллетҳоро барои гиранда ва шаҳри расонидан нишон мегузорем.",
+        "wh3t": "Ҳисоботи аксӣ ва фиристодан",
+        "wh3p": "Пеш аз фиристодан акси бори бастабандишударо мефиристем; якчанд фармоишро метавон дар як фиристодан муттаҳид кард.",
+        "wh_note": "Аксҳо марҳилаҳои кор бо қисмҳои эҳтиётӣ ва борро нишон медиҳанд."
+      },
+      "routes": {
+        "routes_h": "Масирҳои расонидан",
+        "routes_p": "Аз Гуанчжоу мефиристем. Мӯҳлат ва арзишро аз рӯи рӯйхат, вазн, ҳаҷм ва масир ҳисоб мекунем — дар ҷавоби дархост мегӯем.",
+        "route_from": "Гуанчжоу",
+        "route_time": "Мӯҳлат",
+        "route_note": "Мӯҳлат ва арзиши дақиқро пас аз санҷидани рӯйхат ва вазни бор тасдиқ мекунем.",
+        "rt_tashkent": "пурсед",
+        "rt_dushanbe": "пурсед",
+        "rt_almaty": "пурсед",
+        "rt_astana": "пурсед",
+        "rt_moscow": "пурсед"
+      },
+      "trust": {
+        "trust_h": "Ба кӣ мерасонем",
+        "trust_p": "Танҳо бо тиҷорат кор мекунем ва фармоишҳоро аз рӯи рӯйхати мавқеъҳо қабул мекунем.",
+        "trust1": "Мағозаҳои қисмҳои эҳтиётӣ",
+        "trust2": "Марказҳои хидматрасонӣ",
+        "trust3": "Автопаркҳо ва интиқолдиҳандагон",
+        "trust4": "Ширкатҳои тиҷоратӣ",
+        "rev_h": "Шарҳҳои муштариён",
+        "rev1_text": "",
+        "rev1_author": "",
+        "rev2_text": "",
+        "rev2_author": "",
+        "clients_label": ""
       }
     },
     "en": {
@@ -699,7 +956,9 @@
         "nav_cities": "Delivery cities",
         "nav_pay": "Payment · SWIFT",
         "nav_faq": "FAQ",
-        "cta": "Send inquiry"
+        "cta": "Send inquiry",
+        "nav_warehouse": "Warehouse",
+        "nav_vin": "VIN check"
       },
       "hero": {
         "hero_k": "Wholesale buyers only · no retail orders",
@@ -741,7 +1000,8 @@
         "sz8_d": "Main size: city and suburban",
         "sz12_d": "Main size: intercity and tourist",
         "sz13_d": "High capacity, long-distance routes",
-        "sz18_d": "Articulated city buses and BRT"
+        "sz18_d": "Articulated city buses and BRT",
+        "akia_note": "We also work with AKIA Avesto buses (produced in Dushanbe): Ultra LF12 — 12 m, Ultra LE8 / Akia Oriyo — 8 m, and the Akia Neru electric bus."
       },
       "parts": {
         "parts_h": "Parts categories",
@@ -755,7 +1015,15 @@
         "cat7": "Electric drive and traction battery",
         "cat8": "Fuel and gas system",
         "cat9": "Filters and consumables",
-        "cat10": "Pneumatics and brake system"
+        "cat10": "Pneumatics and brake system",
+        "parts_click": "Click a category — it will be added to the inquiry form.",
+        "pc_engine": "Engine and attachments",
+        "pc_gearbox": "Gearbox",
+        "pc_suspension": "Suspension and steering",
+        "pc_brakes": "Brakes",
+        "pc_electric": "Electrics and electronics",
+        "pc_body": "Body and lighting",
+        "pc_cooling": "Cooling and air conditioning"
       },
       "cars": {
         "cars_h": "Cars for wholesale buyers",
@@ -792,14 +1060,20 @@
       },
       "steps": {
         "steps_h": "How to order",
-        "s1t": "Send your list",
-        "s1p": "Company, delivery city, vehicle and parts list with order volume.",
-        "s2t": "Get our reply",
-        "s2p": "We quote prices, lead times and terms for your list.",
-        "s3t": "Agree payment",
-        "s3p": "Contract, SWIFT and customs documents.",
-        "s4t": "Receive the goods",
-        "s4p": "Delivery to Tashkent, Dushanbe, Almaty, Astana or Moscow."
+        "s1t": "Inquiry with a list",
+        "s1p": "Company, delivery city, vehicle and a parts list with order volume.",
+        "s2t": "VIN and number check",
+        "s2p": "We check fitment, availability, prices and lead times for every item.",
+        "s3t": "Invoice and SWIFT payment",
+        "s3p": "We agree the invoice and terms and work under contract.",
+        "s4t": "Purchasing and photo report",
+        "s4p": "We assemble the order and send photos of the items before packing.",
+        "s5t": "Packing and dispatch",
+        "s5p": "Boxes and pallets are labelled and the cargo is shipped on its route.",
+        "s6t": "Customs documents",
+        "s6p": "We provide the documents needed for customs clearance.",
+        "s7t": "Delivery in your city",
+        "s7p": "The cargo arrives in Tashkent, Dushanbe, Almaty, Astana or Moscow."
       },
       "faq": {
         "faq_h": "Frequently asked questions",
@@ -839,7 +1113,54 @@
         "success": "Inquiry sent. We will reply with prices and lead times for your list.",
         "error": "The form could not be sent. Send the ready message via WhatsApp or Telegram.",
         "required": "Complete the required fields: company, contact, city, parts list and order volume.",
-        "msg_title": "Wholesale inquiry — Mingyangda"
+        "msg_title": "Wholesale inquiry — Mingyangda",
+        "vin_label": "VIN or part number (if available)",
+        "vin_ph": "For example: bus VIN or part number",
+        "vin_hint": "You can also send a photo of the part or plate on WhatsApp."
+      },
+      "vin": {
+        "vin_h": "Check by VIN and part number",
+        "vin_p": "Send the bus or car VIN, a part number or a photo of the plate — we will check fitment, availability and price against your list so the item is right.",
+        "vin_b1": "Check a part",
+        "vin_b2": "Send a photo on WhatsApp",
+        "vin_note": "You can send a photo of the part, plate or old unit on WhatsApp together with your inquiry."
+      },
+      "warehouse": {
+        "wh_h": "Warehouse, packing and dispatch",
+        "wh_p": "We assemble the order from your list, check the items before packing and prepare the cargo for shipment to your city.",
+        "wh1t": "Picking from the list",
+        "wh1p": "Items are checked against the inquiry, VIN and part numbers.",
+        "wh2t": "Packing and labelling",
+        "wh2p": "Boxes and pallets are labelled for the recipient and destination city.",
+        "wh3t": "Photo report and dispatch",
+        "wh3p": "Before shipping we send photos of the packed cargo; several orders can be consolidated into one shipment.",
+        "wh_note": "The photos show the stages of working with parts and cargo."
+      },
+      "routes": {
+        "routes_h": "Delivery routes",
+        "routes_p": "We ship from Guangzhou. Time and cost are calculated from the list, weight, volume and route — we will give them in reply to your inquiry.",
+        "route_from": "Guangzhou",
+        "route_time": "Transit time",
+        "route_note": "Exact time and cost will be confirmed after checking the list and cargo weight.",
+        "rt_tashkent": "ask us",
+        "rt_dushanbe": "ask us",
+        "rt_almaty": "ask us",
+        "rt_astana": "ask us",
+        "rt_moscow": "ask us"
+      },
+      "trust": {
+        "trust_h": "Who we supply",
+        "trust_p": "We work with businesses only and take orders from a list of items.",
+        "trust1": "Parts shops",
+        "trust2": "Service centres",
+        "trust3": "Bus fleets and carriers",
+        "trust4": "Trading companies",
+        "rev_h": "Customer reviews",
+        "rev1_text": "",
+        "rev1_author": "",
+        "rev2_text": "",
+        "rev2_author": "",
+        "clients_label": ""
       }
     },
     "tr": {
@@ -858,7 +1179,9 @@
         "nav_cities": "Teslimat şehirleri",
         "nav_pay": "Ödeme · SWIFT",
         "nav_faq": "Sorular",
-        "cta": "Talep gönder"
+        "cta": "Talep gönder",
+        "nav_warehouse": "Depo",
+        "nav_vin": "VIN kontrolü"
       },
       "hero": {
         "hero_k": "Yalnızca toptan alıcılar · perakende sipariş yok",
@@ -900,7 +1223,8 @@
         "sz8_d": "Ana ölçü: şehir içi ve banliyö",
         "sz12_d": "Ana ölçü: şehirler arası ve turistik",
         "sz13_d": "Yüksek kapasite, uzun mesafe hatları",
-        "sz18_d": "Körüklü şehir otobüsleri ve BRT"
+        "sz18_d": "Körüklü şehir otobüsleri ve BRT",
+        "akia_note": "AKIA Avesto otobüsleriyle de çalışıyoruz (Duşanbe'de üretilir): Ultra LF12 — 12 m, Ultra LE8 / Akia Oriyo — 8 m ve Akia Neru elektrikli otobüs."
       },
       "parts": {
         "parts_h": "Yedek parça kategorileri",
@@ -914,7 +1238,15 @@
         "cat7": "Elektrik tahriki ve çekiş bataryası",
         "cat8": "Yakıt ve gaz sistemi",
         "cat9": "Filtreler ve sarf malzemeleri",
-        "cat10": "Pnömatik ve fren sistemi"
+        "cat10": "Pnömatik ve fren sistemi",
+        "parts_click": "Bir kategoriye tıklayın — talep formuna eklenecektir.",
+        "pc_engine": "Motor ve yardımcı ekipman",
+        "pc_gearbox": "Şanzıman",
+        "pc_suspension": "Süspansiyon ve direksiyon",
+        "pc_brakes": "Frenler",
+        "pc_electric": "Elektrik ve elektronik",
+        "pc_body": "Karoser ve aydınlatma",
+        "pc_cooling": "Soğutma ve klima"
       },
       "cars": {
         "cars_h": "Toptan alıcılar için otomobiller",
@@ -951,14 +1283,20 @@
       },
       "steps": {
         "steps_h": "Nasıl sipariş verilir",
-        "s1t": "Listenizi gönderin",
+        "s1t": "Listeli talep",
         "s1p": "Şirket, teslimat şehri, araç ve sipariş hacmiyle parça listesi.",
-        "s2t": "Cevabımızı alın",
-        "s2p": "Listeniz için fiyat, süre ve şartları bildiririz.",
-        "s3t": "Ödemeyi kararlaştırın",
-        "s3p": "Sözleşme, SWIFT ve gümrük belgeleri.",
-        "s4t": "Malları teslim alın",
-        "s4p": "Taşkent, Duşanbe, Almatı, Astana veya Moskova'ya teslimat."
+        "s2t": "VIN ve numara kontrolü",
+        "s2p": "Her kalem için uyumu, stok durumunu, fiyat ve süreleri kontrol ederiz.",
+        "s3t": "Fatura ve SWIFT ödemesi",
+        "s3p": "Fatura ve koşulları kararlaştırır, sözleşmeyle çalışırız.",
+        "s4t": "Satın alma ve fotoğraf raporu",
+        "s4p": "Siparişi toplar ve paketlemeden önce kalemlerin fotoğraflarını göndeririz.",
+        "s5t": "Paketleme ve sevkiyat",
+        "s5p": "Kutular ve paletler etiketlenir, yük rotasında gönderilir.",
+        "s6t": "Gümrük belgeleri",
+        "s6p": "Gümrük işlemleri için gerekli belgeleri sağlarız.",
+        "s7t": "Teslimat şehrinde teslim alma",
+        "s7p": "Yük Taşkent, Duşanbe, Almatı, Astana veya Moskova'ya ulaşır."
       },
       "faq": {
         "faq_h": "Sık sorulan sorular",
@@ -998,7 +1336,54 @@
         "success": "Talep gönderildi. Listeniz için fiyat ve sürelerle cevap vereceğiz.",
         "error": "Form gönderilemedi. Hazır mesajı WhatsApp veya Telegram ile gönderin.",
         "required": "Zorunlu alanları doldurun: şirket, ilgili kişi, şehir, parça listesi ve sipariş hacmi.",
-        "msg_title": "Toptan talep — Mingyangda"
+        "msg_title": "Toptan talep — Mingyangda",
+        "vin_label": "VIN veya parça numarası (varsa)",
+        "vin_ph": "Örneğin: otobüs VIN numarası veya parça numarası",
+        "vin_hint": "Parça veya etiket fotoğrafını WhatsApp ile de gönderebilirsiniz."
+      },
+      "vin": {
+        "vin_h": "VIN ve parça numarasıyla kontrol",
+        "vin_p": "Otobüs veya otomobilin VIN numarasını, parça numarasını ya da etiket fotoğrafını gönderin — listenize göre uyumu, stok durumunu ve fiyatı kontrol edelim.",
+        "vin_b1": "Parçayı kontrol et",
+        "vin_b2": "WhatsApp ile fotoğraf gönder",
+        "vin_note": "Parça, etiket veya eski ünitenin fotoğrafını talebinizle birlikte WhatsApp üzerinden gönderebilirsiniz."
+      },
+      "warehouse": {
+        "wh_h": "Depo, paketleme ve sevkiyat",
+        "wh_p": "Siparişi listenize göre topluyor, paketlemeden önce kalemleri kontrol ediyor ve yükü şehrinize gönderilmeye hazırlıyoruz.",
+        "wh1t": "Listeye göre toplama",
+        "wh1p": "Kalemler talep, VIN ve parça numaralarıyla karşılaştırılır.",
+        "wh2t": "Paketleme ve etiketleme",
+        "wh2p": "Kutular ve paletler alıcı ve varış şehri için etiketlenir.",
+        "wh3t": "Fotoğraf raporu ve sevkiyat",
+        "wh3p": "Gönderimden önce paketlenmiş yükün fotoğraflarını göndeririz; birkaç sipariş tek sevkiyatta birleştirilebilir.",
+        "wh_note": "Fotoğraflar parça ve yükle çalışma aşamalarını gösterir."
+      },
+      "routes": {
+        "routes_h": "Teslimat rotaları",
+        "routes_p": "Guangzhou'dan gönderiyoruz. Süre ve maliyet liste, ağırlık, hacim ve rotaya göre hesaplanır — talebinize cevapta bildiririz.",
+        "route_from": "Guangzhou",
+        "route_time": "Süre",
+        "route_note": "Kesin süre ve maliyet, liste ve yük ağırlığı kontrol edildikten sonra onaylanır.",
+        "rt_tashkent": "sorunuz",
+        "rt_dushanbe": "sorunuz",
+        "rt_almaty": "sorunuz",
+        "rt_astana": "sorunuz",
+        "rt_moscow": "sorunuz"
+      },
+      "trust": {
+        "trust_h": "Kimlere tedarik ediyoruz",
+        "trust_p": "Yalnızca işletmelerle çalışıyor ve siparişleri kalem listesiyle alıyoruz.",
+        "trust1": "Parça mağazaları",
+        "trust2": "Servis merkezleri",
+        "trust3": "Otobüs filoları ve taşımacılar",
+        "trust4": "Ticaret şirketleri",
+        "rev_h": "Müşteri yorumları",
+        "rev1_text": "",
+        "rev1_author": "",
+        "rev2_text": "",
+        "rev2_author": "",
+        "clients_label": ""
       }
     }
   }
