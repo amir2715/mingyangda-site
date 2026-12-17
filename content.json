@@ -109,7 +109,7 @@
         "sz12_d": "Главный размер: междугородние и туристические",
         "sz13_d": "Большая вместимость, дальние маршруты",
         "sz18_d": "Сочленённые городские автобусы и BRT",
-        "akia_note": "Также работаем с автобусами AKIA Avesto (производство в Душанбе): Ultra LF12 — 12 м, Ultra LE8 / Akia Oriyo — 8 м, электробус Akia Neru."
+        "akia_note": "AKIA Avesto — автобусы таджикского производства: 12-метровый Ultra LF12, 8-метровый Ultra LE8 (Akia Oriyo) и электробус Akia Neru. Все необходимые комплектующие и запчасти для них поставляем напрямую из Китая — оптом, по списку и по VIN."
       },
       "parts": {
         "parts_h": "Категории запчастей",
@@ -332,7 +332,7 @@
         "sz12_d": "Asosiy o‘lcham: shaharlararo va turistik",
         "sz13_d": "Katta sig‘im, uzoq marshrutlar",
         "sz18_d": "Bo‘g‘inli shahar avtobuslari va BRT",
-        "akia_note": "AKIA Avesto avtobuslari bilan ham ishlaymiz (Dushanbeda ishlab chiqariladi): Ultra LF12 — 12 m, Ultra LE8 / Akia Oriyo — 8 m, Akia Neru elektrobus."
+        "akia_note": "AKIA Avesto — Tojikistonda ishlab chiqariladigan avtobuslar: 12 metrlik Ultra LF12, 8 metrlik Ultra LE8 (Akia Oriyo) va Akia Neru elektrobus. Ular uchun kerakli barcha butlovchi va ehtiyot qismlarni to'g'ridan-to'g'ri Xitoydan yetkazamiz — ulgurji, ro'yxat va VIN bo'yicha."
       },
       "parts": {
         "parts_h": "Ehtiyot qismlar kategoriyalari",
@@ -555,7 +555,7 @@
         "sz12_d": "Негізгі өлшем: қалааралық және туристік",
         "sz13_d": "Сыйымдылығы үлкен, алыс бағыттар",
         "sz18_d": "Буынды қала автобустары және BRT",
-        "akia_note": "AKIA Avesto автобустарымен де жұмыс істейміз (Душанбеде өндіріледі): Ultra LF12 — 12 м, Ultra LE8 / Akia Oriyo — 8 м, Akia Neru электробусы."
+        "akia_note": "AKIA Avesto — Тәжікстанда өндірілетін автобустар: 12 метрлік Ultra LF12, 8 метрлік Ultra LE8 (Akia Oriyo) және Akia Neru электробусы. Оларға қажетті барлық жинақтаушы және қосалқы бөлшектерді тікелей Қытайдан жеткіземіз — көтерме, тізім және VIN бойынша."
       },
       "parts": {
         "parts_h": "Қосалқы бөлшектер санаттары",
@@ -778,7 +778,7 @@
         "sz12_d": "Андозаи асосӣ: байнишаҳрӣ ва сайёҳӣ",
         "sz13_d": "Ғунҷоиши калон, масирҳои дур",
         "sz18_d": "Автобусҳои шаҳрии буғумдор ва BRT",
-        "akia_note": "Бо автобусҳои AKIA Avesto низ кор мекунем (истеҳсол дар Душанбе): Ultra LF12 — 12 м, Ultra LE8 / Akia Oriyo — 8 м, электробуси Akia Neru."
+        "akia_note": "AKIA Avesto — автобусҳои истеҳсоли Тоҷикистон: Ultra LF12-и 12-метра, Ultra LE8 (Akia Oriyo)-и 8-метра ва электробуси Akia Neru. Ҳамаи қисмҳои зарурӣ ва эҳтиётиро барои онҳо мустақиман аз Чин мерасонем — яклухт, аз рӯи рӯйхат ва VIN."
       },
       "parts": {
         "parts_h": "Категорияҳои қисмҳои эҳтиётӣ",
@@ -1001,7 +1001,7 @@
         "sz12_d": "Main size: intercity and tourist",
         "sz13_d": "High capacity, long-distance routes",
         "sz18_d": "Articulated city buses and BRT",
-        "akia_note": "We also work with AKIA Avesto buses (produced in Dushanbe): Ultra LF12 — 12 m, Ultra LE8 / Akia Oriyo — 8 m, and the Akia Neru electric bus."
+        "akia_note": "AKIA Avesto buses are built in Tajikistan: the 12-metre Ultra LF12, the 8-metre Ultra LE8 (Akia Oriyo) and the Akia Neru electric bus. We supply every component and spare part they need straight from China — wholesale, by parts list and VIN."
       },
       "parts": {
         "parts_h": "Parts categories",
@@ -1224,7 +1224,7 @@
         "sz12_d": "Ana ölçü: şehirler arası ve turistik",
         "sz13_d": "Yüksek kapasite, uzun mesafe hatları",
         "sz18_d": "Körüklü şehir otobüsleri ve BRT",
-        "akia_note": "AKIA Avesto otobüsleriyle de çalışıyoruz (Duşanbe'de üretilir): Ultra LF12 — 12 m, Ultra LE8 / Akia Oriyo — 8 m ve Akia Neru elektrikli otobüs."
+        "akia_note": "AKIA Avesto, Tacikistan'da üretilen otobüslerdir: 12 metrelik Ultra LF12, 8 metrelik Ultra LE8 (Akia Oriyo) ve Akia Neru elektrikli otobüs. Bunlar için gereken tüm bileşen ve yedek parçaları doğrudan Çin'den gönderiyoruz — toptan, liste ve VIN ile."
       },
       "parts": {
         "parts_h": "Yedek parça kategorileri",
