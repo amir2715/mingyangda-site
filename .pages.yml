@@ -1,6 +1,6 @@
 # Pages CMS: админка для правки текстов сайта «Минянда» без кода.
 # Редактируется файл content.json; после сохранения Pages CMS делает коммит в GitHub,
-# а Netlify автоматически публикует обновлённый сайт.
+# а Cloudflare Pages автоматически публикует обновлённый сайт.
 # Сроки маршрутов (routes) и отзывы (trust) заполняются здесь; пустые отзывы на сайте скрыты.
 content:
 - name: site_content
@@ -729,16 +729,13 @@ content:
           label: 'Поле: комментарий'
           type: string
         - name: submit
-          label: Кнопка отправки заявки
-          type: string
-        - name: send_wa
-          label: Кнопка WhatsApp в форме
+          label: Кнопка отправки заявки в WhatsApp
           type: string
         - name: success
-          label: 'Сообщение: заявка отправлена'
+          label: 'Сообщение: WhatsApp открыт с готовым текстом'
           type: string
         - name: error
-          label: 'Сообщение: ошибка отправки'
+          label: 'Сообщение: не удалось открыть WhatsApp'
           type: text
         - name: required
           label: 'Сообщение: заполните обязательные поля'
@@ -1427,16 +1424,13 @@ content:
           label: 'Поле: комментарий'
           type: string
         - name: submit
-          label: Кнопка отправки заявки
-          type: string
-        - name: send_wa
-          label: Кнопка WhatsApp в форме
+          label: Кнопка отправки заявки в WhatsApp
           type: string
         - name: success
-          label: 'Сообщение: заявка отправлена'
+          label: 'Сообщение: WhatsApp открыт с готовым текстом'
           type: string
         - name: error
-          label: 'Сообщение: ошибка отправки'
+          label: 'Сообщение: не удалось открыть WhatsApp'
           type: text
         - name: required
           label: 'Сообщение: заполните обязательные поля'
@@ -2125,16 +2119,13 @@ content:
           label: 'Поле: комментарий'
           type: string
         - name: submit
-          label: Кнопка отправки заявки
-          type: string
-        - name: send_wa
-          label: Кнопка WhatsApp в форме
+          label: Кнопка отправки заявки в WhatsApp
           type: string
         - name: success
-          label: 'Сообщение: заявка отправлена'
+          label: 'Сообщение: WhatsApp открыт с готовым текстом'
           type: string
         - name: error
-          label: 'Сообщение: ошибка отправки'
+          label: 'Сообщение: не удалось открыть WhatsApp'
           type: text
         - name: required
           label: 'Сообщение: заполните обязательные поля'
@@ -2823,16 +2814,13 @@ content:
           label: 'Поле: комментарий'
           type: string
         - name: submit
-          label: Кнопка отправки заявки
-          type: string
-        - name: send_wa
-          label: Кнопка WhatsApp в форме
+          label: Кнопка отправки заявки в WhatsApp
           type: string
         - name: success
-          label: 'Сообщение: заявка отправлена'
+          label: 'Сообщение: WhatsApp открыт с готовым текстом'
           type: string
         - name: error
-          label: 'Сообщение: ошибка отправки'
+          label: 'Сообщение: не удалось открыть WhatsApp'
           type: text
         - name: required
           label: 'Сообщение: заполните обязательные поля'
@@ -3521,16 +3509,13 @@ content:
           label: 'Поле: комментарий'
           type: string
         - name: submit
-          label: Кнопка отправки заявки
-          type: string
-        - name: send_wa
-          label: Кнопка WhatsApp в форме
+          label: Кнопка отправки заявки в WhatsApp
           type: string
         - name: success
-          label: 'Сообщение: заявка отправлена'
+          label: 'Сообщение: WhatsApp открыт с готовым текстом'
           type: string
         - name: error
-          label: 'Сообщение: ошибка отправки'
+          label: 'Сообщение: не удалось открыть WhatsApp'
           type: text
         - name: required
           label: 'Сообщение: заполните обязательные поля'
@@ -4219,16 +4204,13 @@ content:
           label: 'Поле: комментарий'
           type: string
         - name: submit
-          label: Кнопка отправки заявки
-          type: string
-        - name: send_wa
-          label: Кнопка WhatsApp в форме
+          label: Кнопка отправки заявки в WhatsApp
           type: string
         - name: success
-          label: 'Сообщение: заявка отправлена'
+          label: 'Сообщение: WhatsApp открыт с готовым текстом'
           type: string
         - name: error
-          label: 'Сообщение: ошибка отправки'
+          label: 'Сообщение: не удалось открыть WhatsApp'
           type: text
         - name: required
           label: 'Сообщение: заполните обязательные поля'
