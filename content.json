@@ -1,9 +1,7 @@
 {
   "contacts": {
     "phone_display": "+86 132 0250 8171",
-    "phone_digits": "8613202508171",
-    "tj_phone_display": "+992 75 099 6006",
-    "tj_phone_digits": "992750996006"
+    "phone_digits": "8613202508171"
   },
   "brands": {
     "bus": [
@@ -53,8 +51,7 @@
         "brand": "Минянда",
         "tag": "Mingyangda · оптовые запчасти из Китая",
         "footer": "Минянда · Mingyangda — оптовые запчасти из Китая. Только для оптовиков.",
-        "contacts": "Контакты",
-        "tj_call": "Таджикистан (звонок)"
+        "contacts": "Контакты"
       },
       "nav": {
         "nav_bus": "Автобусы 6–18 м",
@@ -297,8 +294,7 @@
         "brand": "Minyanda",
         "tag": "Mingyangda · Xitoydan ulgurji ehtiyot qismlar",
         "footer": "Minyanda · Mingyangda — Xitoydan ulgurji ehtiyot qismlar. Faqat ulgurji xaridorlar uchun.",
-        "contacts": "Aloqalar",
-        "tj_call": "Tojikiston (qo‘ng‘iroq)"
+        "contacts": "Aloqalar"
       },
       "nav": {
         "nav_bus": "6–18 m avtobuslar",
@@ -541,8 +537,7 @@
         "brand": "Минянда",
         "tag": "Mingyangda · Қытайдан көтерме қосалқы бөлшектер",
         "footer": "Минянда · Mingyangda — Қытайдан көтерме қосалқы бөлшектер. Тек көтерме сатып алушыларға.",
-        "contacts": "Байланыстар",
-        "tj_call": "Тәжікстан (қоңырау)"
+        "contacts": "Байланыстар"
       },
       "nav": {
         "nav_bus": "6–18 м автобустар",
@@ -785,8 +780,7 @@
         "brand": "Минянда",
         "tag": "Mingyangda · қисмҳои эҳтиётии яклухт аз Чин",
         "footer": "Минянда · Mingyangda — қисмҳои эҳтиётии яклухт аз Чин. Танҳо барои харидорони яклухт.",
-        "contacts": "Алоқаҳо",
-        "tj_call": "Тоҷикистон (занг)"
+        "contacts": "Алоқаҳо"
       },
       "nav": {
         "nav_bus": "Автобусҳои 6–18 м",
@@ -1029,8 +1023,7 @@
         "brand": "Mingyangda",
         "tag": "Mingyangda · wholesale parts from China",
         "footer": "Mingyangda — wholesale parts from China. Wholesale buyers only.",
-        "contacts": "Contacts",
-        "tj_call": "Tajikistan (call)"
+        "contacts": "Contacts"
       },
       "nav": {
         "nav_bus": "6–18 m buses",
@@ -1273,8 +1266,7 @@
         "brand": "Mingyangda",
         "tag": "Mingyangda · Çin'den toptan yedek parça",
         "footer": "Mingyangda — Çin'den toptan yedek parça. Yalnızca toptan alıcılar.",
-        "contacts": "İletişim",
-        "tj_call": "Tacikistan (arama)"
+        "contacts": "İletişim"
       },
       "nav": {
         "nav_bus": "6–18 m otobüsler",

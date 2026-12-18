@@ -22,12 +22,6 @@ content:
       label: Телефон цифрами для WhatsApp Business (без + и пробелов)
       type: string
       required: true
-    - name: tj_phone_display
-      label: Телефон для звонков по Таджикистану, как показывать на сайте
-      type: string
-    - name: tj_phone_digits
-      label: 'Телефон Таджикистана цифрами для ссылки tel: (без + и пробелов)'
-      type: string
   - name: brands
     label: Марки техники
     type: object
@@ -85,9 +79,6 @@ content:
           type: text
         - name: contacts
           label: Заголовок «Контакты»
-          type: string
-        - name: tj_call
-          label: Подпись телефона Таджикистана (звонок)
           type: string
       - name: nav
         label: Меню
@@ -784,9 +775,6 @@ content:
         - name: contacts
           label: Заголовок «Контакты»
           type: string
-        - name: tj_call
-          label: Подпись телефона Таджикистана (звонок)
-          type: string
       - name: nav
         label: Меню
         type: object
@@ -1481,9 +1469,6 @@ content:
           type: text
         - name: contacts
           label: Заголовок «Контакты»
-          type: string
-        - name: tj_call
-          label: Подпись телефона Таджикистана (звонок)
           type: string
       - name: nav
         label: Меню
@@ -2180,9 +2165,6 @@ content:
         - name: contacts
           label: Заголовок «Контакты»
           type: string
-        - name: tj_call
-          label: Подпись телефона Таджикистана (звонок)
-          type: string
       - name: nav
         label: Меню
         type: object
@@ -2878,9 +2860,6 @@ content:
         - name: contacts
           label: Заголовок «Контакты»
           type: string
-        - name: tj_call
-          label: Подпись телефона Таджикистана (звонок)
-          type: string
       - name: nav
         label: Меню
         type: object
@@ -3575,9 +3554,6 @@ content:
           type: text
         - name: contacts
           label: Заголовок «Контакты»
-          type: string
-        - name: tj_call
-          label: Подпись телефона Таджикистана (звонок)
           type: string
       - name: nav
         label: Меню
