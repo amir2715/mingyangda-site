@@ -108,10 +108,10 @@
         "sz18_d": "Сочленённые городские автобусы и BRT",
         "akia_note": "AKIA Avesto — автобусы таджикского производства: 12-метровый Ultra LF12, 8-метровый Ultra LE8 (Akia Oriyo) и электробус Akia Neru. Все необходимые комплектующие и запчасти для них поставляем напрямую из Китая — оптом, по списку и по VIN.",
         "jinlong_family": "семейство Jinlong — нажмите, чтобы раскрыть",
-        "jinlong_note": "Jinlong (金龙, «золотой дракон») — одна группа, но три разных завода и линейки моделей. Запчасти подбираем по конкретной модели и VIN.",
-        "jinlong_kinglong": "King Long — Сямынь, модели XMQ",
-        "jinlong_golden": "Golden Dragon — Сямынь, модели XML",
-        "jinlong_higer": "Higer — Сучжоу, модели KLQ"
+        "jinlong_note": "Jinlong (金龙) — семейство из трёх марок. Запчасти подбираем по конкретной модели и VIN.",
+        "jinlong_kinglong": "King Long — модели XMQ",
+        "jinlong_golden": "Golden Dragon — модели XML",
+        "jinlong_higer": "Higer — модели KLQ"
       },
       "parts": {
         "parts_h": "Категории запчастей",
@@ -351,10 +351,10 @@
         "sz18_d": "Bo‘g‘inli shahar avtobuslari va BRT",
         "akia_note": "AKIA Avesto — Tojikistonda ishlab chiqariladigan avtobuslar: 12 metrlik Ultra LF12, 8 metrlik Ultra LE8 (Akia Oriyo) va Akia Neru elektrobus. Ular uchun kerakli barcha butlovchi va ehtiyot qismlarni to'g'ridan-to'g'ri Xitoydan yetkazamiz — ulgurji, ro'yxat va VIN bo'yicha.",
         "jinlong_family": "Jinlong oilasi — ochish uchun bosing",
-        "jinlong_note": "Jinlong (金龙, «oltin ajdar») — bitta guruh, lekin uchta alohida zavod va model qatori. Ehtiyot qismlarni aniq model va VIN bo'yicha tanlaymiz.",
-        "jinlong_kinglong": "King Long — Syamin, XMQ modellari",
-        "jinlong_golden": "Golden Dragon — Syamin, XML modellari",
-        "jinlong_higer": "Higer — Suchjou, KLQ modellari"
+        "jinlong_note": "Jinlong (金龙) — uchta markadan iborat oila. Ehtiyot qismlarni aniq model va VIN bo'yicha tanlaymiz.",
+        "jinlong_kinglong": "King Long — XMQ modellari",
+        "jinlong_golden": "Golden Dragon — XML modellari",
+        "jinlong_higer": "Higer — KLQ modellari"
       },
       "parts": {
         "parts_h": "Ehtiyot qismlar kategoriyalari",
@@ -594,10 +594,10 @@
         "sz18_d": "Буынды қала автобустары және BRT",
         "akia_note": "AKIA Avesto — Тәжікстанда өндірілетін автобустар: 12 метрлік Ultra LF12, 8 метрлік Ultra LE8 (Akia Oriyo) және Akia Neru электробусы. Оларға қажетті барлық жинақтаушы және қосалқы бөлшектерді тікелей Қытайдан жеткіземіз — көтерме, тізім және VIN бойынша.",
         "jinlong_family": "Jinlong отбасы — ашу үшін басыңыз",
-        "jinlong_note": "Jinlong (金龙, «алтын айдаһар») — бір топ, бірақ үш бөлек зауыт пен модель қатары. Бөлшектерді нақты модель мен VIN бойынша таңдаймыз.",
-        "jinlong_kinglong": "King Long — Сямынь, XMQ модельдері",
-        "jinlong_golden": "Golden Dragon — Сямынь, XML модельдері",
-        "jinlong_higer": "Higer — Сучжоу, KLQ модельдері"
+        "jinlong_note": "Jinlong (金龙) — үш маркадан тұратын отбасы. Бөлшектерді нақты модель мен VIN бойынша таңдаймыз.",
+        "jinlong_kinglong": "King Long — XMQ модельдері",
+        "jinlong_golden": "Golden Dragon — XML модельдері",
+        "jinlong_higer": "Higer — KLQ модельдері"
       },
       "parts": {
         "parts_h": "Қосалқы бөлшектер санаттары",
@@ -837,10 +837,10 @@
         "sz18_d": "Автобусҳои шаҳрии буғумдор ва BRT",
         "akia_note": "AKIA Avesto — автобусҳои истеҳсоли Тоҷикистон: Ultra LF12-и 12-метра, Ultra LE8 (Akia Oriyo)-и 8-метра ва электробуси Akia Neru. Ҳамаи қисмҳои зарурӣ ва эҳтиётиро барои онҳо мустақиман аз Чин мерасонем — яклухт, аз рӯи рӯйхат ва VIN.",
         "jinlong_family": "оилаи Jinlong — барои кушодан пахш кунед",
-        "jinlong_note": "Jinlong (金龙, «аждаҳои тиллоӣ») — як гурӯҳ, вале се заводи алоҳида ва қатори моделҳо. Қисмҳоро аз рӯи модели мушаххас ва VIN интихоб мекунем.",
-        "jinlong_kinglong": "King Long — Сямен, моделҳои XMQ",
-        "jinlong_golden": "Golden Dragon — Сямен, моделҳои XML",
-        "jinlong_higer": "Higer — Сучжоу, моделҳои KLQ"
+        "jinlong_note": "Jinlong (金龙) — оилаи се марка. Қисмҳоро аз рӯи модели мушаххас ва VIN интихоб мекунем.",
+        "jinlong_kinglong": "King Long — моделҳои XMQ",
+        "jinlong_golden": "Golden Dragon — моделҳои XML",
+        "jinlong_higer": "Higer — моделҳои KLQ"
       },
       "parts": {
         "parts_h": "Категорияҳои қисмҳои эҳтиётӣ",
@@ -1080,10 +1080,10 @@
         "sz18_d": "Articulated city buses and BRT",
         "akia_note": "AKIA Avesto buses are built in Tajikistan: the 12-metre Ultra LF12, the 8-metre Ultra LE8 (Akia Oriyo) and the Akia Neru electric bus. We supply every component and spare part they need straight from China — wholesale, by parts list and VIN.",
         "jinlong_family": "the Jinlong family — tap to expand",
-        "jinlong_note": "Jinlong (金龙, “golden dragon”) is one group with three separate plants and model lines. We match parts by the exact model and VIN.",
-        "jinlong_kinglong": "King Long — Xiamen, XMQ models",
-        "jinlong_golden": "Golden Dragon — Xiamen, XML models",
-        "jinlong_higer": "Higer — Suzhou, KLQ models"
+        "jinlong_note": "Jinlong (金龙) is a family of three brands. We match parts by the exact model and VIN.",
+        "jinlong_kinglong": "King Long — XMQ models",
+        "jinlong_golden": "Golden Dragon — XML models",
+        "jinlong_higer": "Higer — KLQ models"
       },
       "parts": {
         "parts_h": "Parts categories",
@@ -1323,10 +1323,10 @@
         "sz18_d": "Körüklü şehir otobüsleri ve BRT",
         "akia_note": "AKIA Avesto, Tacikistan'da üretilen otobüslerdir: 12 metrelik Ultra LF12, 8 metrelik Ultra LE8 (Akia Oriyo) ve Akia Neru elektrikli otobüs. Bunlar için gereken tüm bileşen ve yedek parçaları doğrudan Çin'den gönderiyoruz — toptan, liste ve VIN ile.",
         "jinlong_family": "Jinlong ailesi — açmak için dokunun",
-        "jinlong_note": "Jinlong (金龙, “altın ejderha”) tek bir gruptur; ancak üç ayrı fabrika ve model serisi vardır. Parçaları tam model ve VIN'e göre seçiyoruz.",
-        "jinlong_kinglong": "King Long — Xiamen, XMQ modelleri",
-        "jinlong_golden": "Golden Dragon — Xiamen, XML modelleri",
-        "jinlong_higer": "Higer — Suzhou, KLQ modelleri"
+        "jinlong_note": "Jinlong (金龙), üç markadan oluşan bir ailedir. Parçaları tam model ve VIN'e göre seçiyoruz.",
+        "jinlong_kinglong": "King Long — XMQ modelleri",
+        "jinlong_golden": "Golden Dragon — XML modelleri",
+        "jinlong_higer": "Higer — KLQ modelleri"
       },
       "parts": {
         "parts_h": "Yedek parça kategorileri",
